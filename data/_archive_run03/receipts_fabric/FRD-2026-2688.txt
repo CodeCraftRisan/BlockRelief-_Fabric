@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2688
+  Victim ID       : V168
+  NID             : e6bb8f43bb1acd00a12e9ee6bd61bbd7c14adbacdccb14b3c66826df82dbfb05
+  Account Holder  : Shahin Mondal
+  Account Number  : ACC00168
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,412.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x448b5997c056c42ccd83ccbdd8bacec84d8d6b4cdd06d6b0ee657a8333af04c2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

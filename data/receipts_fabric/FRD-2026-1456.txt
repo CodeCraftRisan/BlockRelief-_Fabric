@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1456
+  Victim ID       : V1072
+  NID             : 11425fc9e06b5e3f49a303f37cded1ef60d342fd678aeef8a532e3703a029201
+  Account Holder  : Saleha Bhuiyan
+  Account Number  : ACC01072
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 380.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8da059f5071e420b8fceb55119ec0688aab49e91f07aa9ff4ac07c10a604f12d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

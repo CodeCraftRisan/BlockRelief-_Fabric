@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0764
+  Victim ID       : V359
+  NID             : 7d23b1394e93f2b77f3391aa198698aefa2251fa501db81cc0d1f9f5a81b1936
+  Account Holder  : Shohag Khan
+  Account Number  : ACC00359
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 708.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x985a545d880c467133b8b142f9a7dd980652a8e2a01676950dff01083a81ef2c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

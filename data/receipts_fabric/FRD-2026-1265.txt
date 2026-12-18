@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1265
+  Victim ID       : V879
+  NID             : 88c9eb70eecd30a3d07af5478343e8b8bfeea69581b47eb954b5d7719727bdd1
+  Account Holder  : Jalal Chowdhury
+  Account Number  : ACC00879
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 738.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7c1af132b3e3384652a75afa0612f55178dec922b351fb33567180cc322d6a92
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

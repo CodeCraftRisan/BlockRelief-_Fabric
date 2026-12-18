@@ -1,0 +1,47 @@
+[
+  {
+    "distributed": true,
+    "regionID": "FENI",
+    "regionName": "Feni",
+    "reservePoolBDT": 10000,
+    "targetFundBDT": 100000,
+    "totalDonatedBDT": 100000,
+    "victimCount": 84
+  },
+  {
+    "distributed": true,
+    "regionID": "KURIGRAM",
+    "regionName": "Kurigram",
+    "reservePoolBDT": 25000,
+    "targetFundBDT": 250000,
+    "totalDonatedBDT": 250000,
+    "victimCount": 84
+  },
+  {
+    "distributed": true,
+    "regionID": "NETROKONA",
+    "regionName": "Netrokona",
+    "reservePoolBDT": 15000,
+    "targetFundBDT": 150000,
+    "totalDonatedBDT": 150000,
+    "victimCount": 84
+  },
+  {
+    "distributed": true,
+    "regionID": "SUNAMGANJ",
+    "regionName": "Sunamganj",
+    "reservePoolBDT": 20000,
+    "targetFundBDT": 200000,
+    "totalDonatedBDT": 200000,
+    "victimCount": 84
+  },
+  {
+    "distributed": true,
+    "regionID": "SYLHET",
+    "regionName": "Sylhet",
+    "reservePoolBDT": 30000,
+    "targetFundBDT": 300000,
+    "totalDonatedBDT": 300000,
+    "victimCount": 84
+  }
+]

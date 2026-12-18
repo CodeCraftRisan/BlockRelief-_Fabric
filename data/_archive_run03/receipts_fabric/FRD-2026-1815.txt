@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1815
+  Victim ID       : 135
+  NID             : f09b39de4ab0b6e6d554063ef0b09e9e7faa9dff1c92fcccc73a243809ac3c15
+  Account Holder  : Aklima Ali
+  Account Number  : ACC00135
+  MFS Linked      : MFS-P00815
+  Mobile          : +88015
+
+  Amount Paid     : 2,378.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf1db6b0f27079f5d71851837bc141e9d3da212671298cd9a9ba7bbd3eb24560b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

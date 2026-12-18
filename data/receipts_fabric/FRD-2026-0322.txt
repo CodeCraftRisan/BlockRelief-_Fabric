@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0322
+  Victim ID       : V323
+  NID             : 506f15296a5824514ca3d1775d8c326f0144799a8d3945a48a4c1362ee5e40d4
+  Account Holder  : Rakib Molla
+  Account Number  : ACC00323
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,445.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4221f25173a13ea1c5089437d34474002193c81a817f36b4cfcfc098560c3061
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

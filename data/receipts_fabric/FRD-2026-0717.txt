@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0717
+  Victim ID       : V309
+  NID             : 7eeb3f547d993ef8fa29b55fbe3ea5f17b824ede3663e9361bb7ddcae52347d6
+  Account Holder  : Mahbub Biswas
+  Account Number  : ACC00309
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 319.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf6ffd10f5ca9aed90076fae877a0905a8838ce5a2d337cd65a67e60e12113e1e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

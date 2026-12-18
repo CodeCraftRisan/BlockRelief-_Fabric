@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1684
+  Victim ID       : V1315
+  NID             : 6f6e6892d424b925d137fb071699ef56028d10dbdd209cbaf71d082dbccb9fbd
+  Account Holder  : Jubayer Ahmed
+  Account Number  : ACC01315
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 246.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x17d31609952c3c67f5ae17566e47d2278064a6ab89f2a50bc9e23a7e01001f08
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2662
+  Victim ID       : V142
+  NID             : a0bcfb1c533fb549a18798b83906f8568cb83f25d930b21e897df4c1b2322310
+  Account Holder  : Shafiq Haque
+  Account Number  : ACC00142
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,443.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0464be78f1c49b6f4a9115bfb58dbc753d02a416e1c0ed060e4f9e84b50794f2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

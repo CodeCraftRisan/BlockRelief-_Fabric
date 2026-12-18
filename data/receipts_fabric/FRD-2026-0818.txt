@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0818
+  Victim ID       : V419
+  NID             : 6f5b8a2435b361f1cf09aae0a92b46b6a3f08d470ad93ce6df7a297eff70045a
+  Account Holder  : Nazrul Talukder
+  Account Number  : ACC00419
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 670.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xebbf7f1911aeb3780581c5fa6db92f220a8eee47d203ff05cdccd3ec4dfe34e4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

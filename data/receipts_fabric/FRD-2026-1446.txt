@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1446
+  Victim ID       : V1062
+  NID             : 0b849bede2473f20dd3fcf72014362c0a04c4cbb6e97b1bc51ee208b261f41a6
+  Account Holder  : Saleha Sheikh
+  Account Number  : ACC01062
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 416.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8752859e01e46d8f8ba2e4b1d77be27e6e6994919a7c00aa59a14a8e84c794e3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1232
+  Victim ID       : V846
+  NID             : 95edf2910774b140e94e3882ba06020789a94215a8fe5f7972462b643e265ac7
+  Account Holder  : Milon Kabir
+  Account Number  : ACC00846
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 362.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0e95ed86375399b49cc1d8c44f3c4431935d5589fb91fdce212f681741cbb3c9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,100 @@
+{
+  "benchmark": "synthetic-labeled (8% injected fraud patterns)",
+  "split": "5-fold stratified CV",
+  "seed": 42,
+  "isof": {
+    "accuracy": {
+      "mean": 0.983,
+      "std": 0.0068
+    },
+    "precision": {
+      "mean": 0.8949,
+      "std": 0.0672
+    },
+    "recall": {
+      "mean": 0.9,
+      "std": 0.075
+    },
+    "f1": {
+      "mean": 0.894,
+      "std": 0.0429
+    },
+    "roc_auc": {
+      "mean": 0.9978,
+      "std": 0.0017
+    }
+  },
+  "zscore": {
+    "accuracy": {
+      "mean": 0.997,
+      "std": 0.0024
+    },
+    "precision": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "recall": {
+      "mean": 0.9625,
+      "std": 0.0306
+    },
+    "f1": {
+      "mean": 0.9806,
+      "std": 0.0158
+    },
+    "roc_auc": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  },
+  "lof": {
+    "accuracy": {
+      "mean": 0.879,
+      "std": 0.0159
+    },
+    "precision": {
+      "mean": 0.2768,
+      "std": 0.0867
+    },
+    "recall": {
+      "mean": 0.325,
+      "std": 0.1275
+    },
+    "f1": {
+      "mean": 0.2964,
+      "std": 0.1009
+    },
+    "roc_auc": {
+      "mean": 0.5503,
+      "std": 0.0879
+    }
+  },
+  "random_forest_upper_bound": {
+    "accuracy": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "precision": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "recall": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "f1": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "roc_auc": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  },
+  "feature_ablation_f1": {
+    "all": 0.894,
+    "drop_score": 0.9306,
+    "drop_registration_hour": 0.69,
+    "drop_name_length": 0.9217,
+    "drop_region_victim_count": 0.5867
+  }
+}

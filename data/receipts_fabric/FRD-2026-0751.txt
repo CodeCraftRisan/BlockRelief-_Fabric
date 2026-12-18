@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0751
+  Victim ID       : V346
+  NID             : ac78bbf46e37dede87868a895431455b84665fb691d53dedbfa4e12d3d3da50b
+  Account Holder  : Naim Molla
+  Account Number  : ACC00346
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 408.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdd18f089d74a3a90fca4c2d807eb783fbb701a79299227f3d6f21ffa2b6ae5a9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

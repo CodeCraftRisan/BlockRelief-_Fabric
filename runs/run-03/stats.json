@@ -1,0 +1,9 @@
+{
+  "distributed": true,
+  "finalized": true,
+  "reservePool": 100000,
+  "targetFundBDT": 1000000,
+  "totalDistributed": 900000,
+  "totalDonatedBDT": 1000000,
+  "victimCount": 420
+}

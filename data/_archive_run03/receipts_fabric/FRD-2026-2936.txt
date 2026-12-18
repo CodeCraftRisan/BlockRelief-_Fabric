@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2936
+  Victim ID       : V416
+  NID             : 74c4b75ccccb9b0144a9efe607d9d3c6829700a0a337d483e211d9632d86dd08
+  Account Holder  : Naim Khandaker
+  Account Number  : ACC00416
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 749.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:06:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc92c4e3ab6b1b53827436f62055ff297c24e6bb7baa2bfae6a8d3dd646800de7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

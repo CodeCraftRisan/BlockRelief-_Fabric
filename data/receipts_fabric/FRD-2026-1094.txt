@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1094
+  Victim ID       : V700
+  NID             : c9d8c77eb0955ac31a02b34b1e21ddbe12f9325f234f1cef41428db0d7c8b0ae
+  Account Holder  : Naim Haque
+  Account Number  : ACC00700
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 617.36 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xff07deee7c16f59cd34fa5bdefe612a4ad74ef8d1e9d58270408facae0757257
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

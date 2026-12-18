@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1780
+  Victim ID       : 100
+  NID             : 362d645aaf6ac812f4d6ccd07d80720079d247e439cc8961ef743d6e8eaee986
+  Account Holder  : Aklima Khatun
+  Account Number  : ACC00100
+  MFS Linked      : MFS-P00237
+  Mobile          : +88017
+
+  Amount Paid     : 2,487.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdfcacd024e7b67db37b78a3d08a5ae336a28ab9ed30117810355e48053303e49
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

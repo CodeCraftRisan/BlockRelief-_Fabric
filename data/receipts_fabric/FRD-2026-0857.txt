@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0857
+  Victim ID       : V458
+  NID             : c3358e181d5fc18ae931957b29d1010f43c5fea0ad4dbc6690038bfdf7e835ac
+  Account Holder  : Shahnaz Talukder
+  Account Number  : ACC00458
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 719.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6757c75b0b594c45786475c747a14524504a14021952097e531745278912a79d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

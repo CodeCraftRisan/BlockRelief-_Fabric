@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1751
+  Victim ID       : V1384
+  NID             : 2989baaa8a0466e660eb93c08754adf4f793c92f88ffbc8f79ce8125e2415e92
+  Account Holder  : Hasina Talukder
+  Account Number  : ACC01384
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 379.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcca237dd62882673225f55c4fd3411cdfcd3fa0f3a0d8051421b1f981727af87
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0367
+  Victim ID       : V368
+  NID             : d82f3adef5883ade933b23418097b5bfb9534995fe7660920787eed02aff55e8
+  Account Holder  : Rekha Bhuiyan
+  Account Number  : ACC00368
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,308.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x83ce3d0d1cb3b357ff1e6745085d12daa4f18b5133ccdc05b7264668b5dad462
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

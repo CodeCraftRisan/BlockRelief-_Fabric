@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1927
+  Victim ID       : V1563
+  NID             : bd9d7d4f80f692ee0e4a5bda159b5e2634546489b20fd568bd954439de497396
+  Account Holder  : Rasel Gazi
+  Account Number  : ACC01563
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 342.61 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9dcff79678f36e60c9c52df6e776e65146f521a2114d8503cb160f516c68f4b4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

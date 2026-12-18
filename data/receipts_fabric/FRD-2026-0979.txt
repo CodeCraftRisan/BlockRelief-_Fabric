@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0979
+  Victim ID       : V583
+  NID             : 09f5e1b7700349cbfd477ef59a0bde63a22e982c63482974716b2bb20dcd9ea2
+  Account Holder  : Ayesha Hossain
+  Account Number  : ACC00583
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 236.03 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:25
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa3e95b1f106ed19155922eaf043a811f6cbf27a5a2f1da25443bf41bf958d170
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

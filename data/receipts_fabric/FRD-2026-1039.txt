@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1039
+  Victim ID       : V644
+  NID             : d923497194b557f49b10cc97bf57486c15b45f2d7668c299d864d8c3ccb79823
+  Account Holder  : Nargis Kabir
+  Account Number  : ACC00644
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 337.61 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6020f1157f267cd39ee1a4d74fec983debe7e49bfd26f071f563714d43e271c5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

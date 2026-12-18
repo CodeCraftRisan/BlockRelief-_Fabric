@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2928
+  Victim ID       : V408
+  NID             : ff0a4ac2995e30ece2016d36580aa06857877b555f21587756e1b3709638f635
+  Account Holder  : Shafiq Molla
+  Account Number  : ACC00408
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 802.36 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:06:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa64c677c405cb7b924a64b89a3ccc3ea0b8c46759ee6d6f9b74e2b7c279d1aee
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

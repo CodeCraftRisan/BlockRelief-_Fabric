@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0110
+  Victim ID       : V111
+  NID             : 91f68231dc41e3468714436ba695fcab2b83b86a4c5173f0c7d43d8164f6133e
+  Account Holder  : Sabina Haldar
+  Account Number  : ACC00111
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,461.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa26b7dec5de657310ea15886b42cb29874556bf87d762a60f16bc60afdbf3dc0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

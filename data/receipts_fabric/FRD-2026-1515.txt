@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1515
+  Victim ID       : V1135
+  NID             : c30ff98fa06340add053873fe4c67be9dfdf49df90903828cd756087af27896a
+  Account Holder  : Mizanur Aktar
+  Account Number  : ACC01135
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 518.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x34f7574084189b4c9234e4c4809d23b4307b045543c8d8eb3a61306ccd0da2b3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

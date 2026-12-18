@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0268
+  Victim ID       : V269
+  NID             : 4437da89fbf071a7a44fd00feb2c9d7e4732bf5122be18fea6ef77a8da121b91
+  Account Holder  : Rafi Chowdhury
+  Account Number  : ACC00269
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,663.83 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x03205bfad2ad4e92799ea7d7f5763cdc8fb9a2dbfcd9b8fbb585df2f248c0942
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

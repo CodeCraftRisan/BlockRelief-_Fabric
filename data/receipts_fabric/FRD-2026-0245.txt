@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0245
+  Victim ID       : V246
+  NID             : c7e24f9bb47788c5a528d3c4218496f10e5881dd2cddb57abcab9e9ccb404598
+  Account Holder  : Rashed Bhuiyan
+  Account Number  : ACC00246
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,505.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x78b8da278028dcb47e142190620fedcb2972be876078bc17ce7f026a67870e18
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

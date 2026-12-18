@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2008
+  Victim ID       : V1650
+  NID             : 3156455d34892817ed59b6e7118c7f535de41b8d16882d96c9d82b6eee48e1e2
+  Account Holder  : Shirin Sarker
+  Account Number  : ACC01650
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 123.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x88301010fc441af9464b1d4f538b663b1ae705b4712fdd6a0d2e0756a3ca65cd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

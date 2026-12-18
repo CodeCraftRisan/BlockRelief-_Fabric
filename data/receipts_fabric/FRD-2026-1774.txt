@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1774
+  Victim ID       : V1407
+  NID             : 3ccfb2255aa24434e2fff5dc82d538241d0f6bbbb17e036ccc4e974cfe933742
+  Account Holder  : Rakib Biswas
+  Account Number  : ACC01407
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 388.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5fd17aa86eedd3dfa416ac58f2ce42d1941292e8fb42260acce4ca2f99ff3fe0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

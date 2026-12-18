@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2876
+  Victim ID       : V356
+  NID             : d15e98452ae13b301881dbb3f9b1ddd1ef4f2fe2bf9c22e12a0e5c7f9994af6a
+  Account Holder  : Selina Haldar
+  Account Number  : ACC00356
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,001.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf444057b675e5cbb487c3d2d40211ef436ac10f8dfa8d922b3214ae0872de836
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

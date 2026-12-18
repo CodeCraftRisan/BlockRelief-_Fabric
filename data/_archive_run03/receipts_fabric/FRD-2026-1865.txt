@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1865
+  Victim ID       : 185
+  NID             : 7a34a06760902e081f34ed72424ee509d2f9aee5de184a999d8cb0d7d1f42ff5
+  Account Holder  : Babul Uddin
+  Account Number  : ACC00185
+  MFS Linked      : MFS-P00939
+  Mobile          : +88019
+
+  Amount Paid     : 2,204.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x96e4a11ceaa232630e3065462e439303b9ffe3b6fb005ea9edbba5eb5cc7598c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1319
+  Victim ID       : V933
+  NID             : 5a8bbfa59dc0b26a03f8a0b1db65ca7fb26d6672514ccc6e891b96f4e084c1db
+  Account Holder  : Asif Islam
+  Account Number  : ACC00933
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 283.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x21196eddec691ff4d278e0d45497a6eb5b3983312781e45cf505ad3d7994fd3e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

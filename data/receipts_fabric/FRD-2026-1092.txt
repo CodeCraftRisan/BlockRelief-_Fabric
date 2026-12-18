@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1092
+  Victim ID       : V698
+  NID             : f83920815f8c9d4c64e93c319e6491b16f3ebe37b7ae41dc3940ec18c40abda7
+  Account Holder  : Zahura Kabir
+  Account Number  : ACC00698
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 474.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6408285beca3f96b71f824da6e7825f50ac11d0c58f80e9c49c83fc829e14933
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

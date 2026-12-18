@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2344
+  Victim ID       : V1996
+  NID             : cc863190cb4c9e0424ae4613363e901e0269d49991b72e36e4605e0e7cfd9a7e
+  Account Holder  : Tanvir Molla
+  Account Number  : ACC01996
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 174.95 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbbf62b49b34677fb531ba16a27b927a86416f37a02fc0c1372461992ed3deca1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

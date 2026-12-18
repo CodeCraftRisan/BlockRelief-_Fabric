@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1935
+  Victim ID       : V1571
+  NID             : e15ff001234b6f0c0dfe2bd09cc0ef3b7fcd832c40728f044538c47ef2b31ea9
+  Account Holder  : Runa Aktar
+  Account Number  : ACC01571
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 271.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1dd0d96c6a21c7eb5ce2647394a77172e4761dd955094d3b43d43029c609bf9c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

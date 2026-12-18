@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0822
+  Victim ID       : V423
+  NID             : 155d29db6909f08d6c31a5aff157d08ae96c5c131bff5d3c059951cd0f07aa8a
+  Account Holder  : Nargis Talukder
+  Account Number  : ACC00423
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 712.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xae332c91fbefeb578cc6c79d0aa1def59c6f6e362ab540905b033f4957cf66c6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

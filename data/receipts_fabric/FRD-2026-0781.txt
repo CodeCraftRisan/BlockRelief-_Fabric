@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0781
+  Victim ID       : V378
+  NID             : ba5e6b76ddca7de6854a2730cd18d4dc16bf9ef4fb3a7f38afbebedd011c5d35
+  Account Holder  : Halima Talukder
+  Account Number  : ACC00378
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 537.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x12d090d8f5492f4a2a23d5ed90f94fc2dfb52d6df9fe131c497cde2f9be755e3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

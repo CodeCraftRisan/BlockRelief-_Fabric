@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0738
+  Victim ID       : V331
+  NID             : e9e7a643f8f8628d701b4a23666b80cd84db16f4914180d4eeca0d91fc87305b
+  Account Holder  : Imran Talukder
+  Account Number  : ACC00331
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 390.98 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc48e7a8db63afadf7ffae87de8511aec74671e32271ae7e44674e56cda92e943
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

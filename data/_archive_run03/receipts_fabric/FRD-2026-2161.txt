@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2161
+  Victim ID       : 61
+  NID             : 93237b24170376d3d4e876ee34dec2421bb286fb955ec94cb69274f102f33fd1
+  Account Holder  : Rahima Islam
+  Account Number  : ACC00061
+  MFS Linked      : MFS-P00343
+  Mobile          : +88013
+
+  Amount Paid     : 2,747.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd907d8d17160f8b8caedada9ca45a155e8a20bf301319fe07b104770d2ae974d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

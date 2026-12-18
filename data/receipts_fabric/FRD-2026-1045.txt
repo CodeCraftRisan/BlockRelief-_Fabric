@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1045
+  Victim ID       : V650
+  NID             : 5e33410d9d3d9850b29323d442a3e02318be06daf572c5e4d0aec09ef2218dd6
+  Account Holder  : Abdul Sheikh
+  Account Number  : ACC00650
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 677.56 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc35d9600e46e4065bfd9949424546476208f130e011dc155190427f35c50e508
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

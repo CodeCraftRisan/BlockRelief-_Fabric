@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2540
+  Victim ID       : V020
+  NID             : 63bd5cf1f3df578f92b7d1f0b34e69ea9065e159beb4bb7d005e59e820d476d8
+  Account Holder  : Rashed Gazi
+  Account Number  : ACC00020
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 4,856.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:31
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb709ee338163e50a1d3522559b0df28d312c0e269536338d5528f7c6370c5cd9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

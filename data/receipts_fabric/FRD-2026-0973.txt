@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0973
+  Victim ID       : V577
+  NID             : da773d41b1d8ab773ccba30ec624d55efb1eeb6c996f8e8a4d8b5b7d5d8cdbdb
+  Account Holder  : Naim Ahmed
+  Account Number  : ACC00577
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 422.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x922d708df187acc90cab9b17b192cb9475baa4d52f21197cd990f3df0f0a5621
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

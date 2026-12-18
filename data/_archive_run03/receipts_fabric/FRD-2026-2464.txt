@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2464
+  Victim ID       : 364
+  NID             : f1c22c38ad5c5a8e70fb4230108f2d418970ec30f945e341349732f98cfc9346
+  Account Holder  : Rokeya Akter
+  Account Number  : ACC00364
+  MFS Linked      : MFS-P00198
+  Mobile          : +88018
+
+  Amount Paid     : 1,570.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x560df53f71d9c36bef0b738c2b4c202f169fa8440129fcb47a8085d732198fe2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

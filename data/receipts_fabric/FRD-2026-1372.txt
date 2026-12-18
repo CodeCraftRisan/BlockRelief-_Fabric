@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1372
+  Victim ID       : V987
+  NID             : 5b084bec6d20170dcb33ea4522309617c6087962bc6e063cdf9a26b7770a19dd
+  Account Holder  : Salam Molla
+  Account Number  : ACC00987
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 548.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x16383025ab1f5de24be06acc90bdd90251b88efc3d030ae22e41edb93f80d6aa
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

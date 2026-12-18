@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1063
+  Victim ID       : V668
+  NID             : 55e224c4e385cabb5c6b01187c0ab39d18edb836c73d571a19c109b44b1b167e
+  Account Holder  : Sajid Sarker
+  Account Number  : ACC00668
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 291.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4998333e31a04fb8b41797a328d6163d471597af9a373f2a4a1e4f764e502933
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

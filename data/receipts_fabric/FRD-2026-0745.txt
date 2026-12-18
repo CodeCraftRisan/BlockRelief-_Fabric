@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0745
+  Victim ID       : V340
+  NID             : 97dacd63442fded8953001b9f3b15f802d15056843a985b4d856a41abb9244b1
+  Account Holder  : Nazrul Uddin
+  Account Number  : ACC00340
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 840.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xffc6b6b062a3359c8adfced7cb2be34d0ebf82acabf1b224375585540d46ff51
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0911
+  Victim ID       : V512
+  NID             : 10924721ae7d434a2a2475954352fe397d766418fee3af8a37723f908df1cdf3
+  Account Holder  : Arif Bhuiyan
+  Account Number  : ACC00512
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 514.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7c024aef40dc424558acbfd627039b637e9dc5d53f13d3a3a47ff1531e963ddb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

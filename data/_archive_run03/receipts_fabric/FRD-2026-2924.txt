@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2924
+  Victim ID       : V404
+  NID             : 99208a5ce9d799e7526e33ff9f4710f221d6fdf0752fb5cc090e92ca093bac76
+  Account Holder  : Saleha Molla
+  Account Number  : ACC00404
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,544.17 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:06:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd89ff225cd382b0ceb19004a51521109934cb01f86a00296c735d24bde5e0eed
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

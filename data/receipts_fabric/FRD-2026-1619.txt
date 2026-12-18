@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1619
+  Victim ID       : V1249
+  NID             : 634da6d1169b6d981a3a3fe304b19786940dd5d57d18365f339f2557fde3f39b
+  Account Holder  : Rekha Kabir
+  Account Number  : ACC01249
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 478.14 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb3a30467092f9999e286b810840e75ff99895b9263c20a1c12c92ad8435f21b4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

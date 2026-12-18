@@ -1,0 +1,13 @@
+# Crypto-config for Org3 (Bank) peer
+OrdererOrgs: []
+
+PeerOrgs:
+  - Name: Org3
+    Domain: org3.example.com
+    EnableNodeOUs: true
+    Template:
+      Count: 1
+      SANS:
+        - localhost
+    Users:
+      Count: 1

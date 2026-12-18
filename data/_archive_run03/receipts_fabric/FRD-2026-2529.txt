@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2529
+  Victim ID       : V009
+  NID             : 0a068436ebe9835b1b56fe6bcadd07f32c2bc2298af0ac055533d8b3b1ba23d6
+  Account Holder  : Rasel Miah
+  Account Number  : ACC00009
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,638.02 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xed25588ef1a67869560179f829196fdd4a17287da77068136f2515e64e72a5a4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

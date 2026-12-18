@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1400
+  Victim ID       : V1016
+  NID             : 677bfbe655674f67a247932d82d579379a6d6296f5fd3014143591d187616f0b
+  Account Holder  : Rahima Gazi
+  Account Number  : ACC01016
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 448.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x24b0fa14715ba9d83914a36a83b07199465208210106085366ea8c6a114bd50f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

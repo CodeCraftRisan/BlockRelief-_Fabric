@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1329
+  Victim ID       : V943
+  NID             : 86bdfd0edd337cf113cb7792e72212ed4adc894f13288a3d5415fb348570e517
+  Account Holder  : Jalal Hossain
+  Account Number  : ACC00943
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 448.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xba50298af41dc7b35bbc988f92ed39af1c139893218f110774f12956b03d5393
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1743
+  Victim ID       : V1376
+  NID             : 6c3c754620b64269a2d67fa721b2be6d314f516db182e89ccf587b2ead596ee1
+  Account Holder  : Salam Khandaker
+  Account Number  : ACC01376
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 242.55 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8ffa9c390706e8d1736d9948035ec91cb43b143180d6d51ec8e7a07410070219
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

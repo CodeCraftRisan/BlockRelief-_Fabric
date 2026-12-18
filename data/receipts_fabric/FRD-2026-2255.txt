@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2255
+  Victim ID       : V1899
+  NID             : bbd69d23f9bd8a97ae0e123bb5e1677c36eb19cc602c5b0463dd27cf7a789a27
+  Account Holder  : Runa Gazi
+  Account Number  : ACC01899
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 273.17 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc78947bc7edd1437868eb1cfdd5581c59e8bfb360febf1d9e9c1feb069285c41
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

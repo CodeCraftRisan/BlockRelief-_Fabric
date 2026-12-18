@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0803
+  Victim ID       : V404
+  NID             : 99208a5ce9d799e7526e33ff9f4710f221d6fdf0752fb5cc090e92ca093bac76
+  Account Holder  : Momena Mondal
+  Account Number  : ACC00404
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 381.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5b3a06b07967d9b886ee66292bddfeabbc9f55befdb0515124703a42d270de59
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1209
+  Victim ID       : V823
+  NID             : 8dad21104fbdf3f9e267752001b63d5115a548fbdff27a52126dea66cdd200dc
+  Account Holder  : Naim Aktar
+  Account Number  : ACC00823
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 782.66 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb8fc2af6908b4e57337a197268c15fa5ae6b4163e2286b49e10c53738e8f4657
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

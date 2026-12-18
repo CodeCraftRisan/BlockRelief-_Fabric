@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1384
+  Victim ID       : V1000
+  NID             : 1ba079921e39947851a263f9e4475a60657ba5fd85b7587cef6ad3a1d73091d1
+  Account Holder  : Taslima Haldar
+  Account Number  : ACC01000
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 496.99 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe97680e20a36153a3b99d760254f1065a9687870ed31aaf42a60d27264e90c49
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

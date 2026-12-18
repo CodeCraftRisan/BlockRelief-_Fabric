@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2433
+  Victim ID       : 333
+  NID             : 7d99208006744fc7ea3b5ef3143fe451ddf37495f233f259081bc1ab2a354713
+  Account Holder  : Salma Mia
+  Account Number  : ACC00333
+  MFS Linked      : MFS-P00744
+  Mobile          : +88014
+
+  Amount Paid     : 1,693.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x31008663fa64189855fee657f902bc82ea883db3729d35f701e630d5e9bfc432
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

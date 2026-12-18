@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1475
+  Victim ID       : V1092
+  NID             : 86fdd2aa943ee961b51f19f4dbeaad3aa9b4fca131f9758328cb3810d55064b8
+  Account Holder  : Shahin Talukder
+  Account Number  : ACC01092
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 262.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x272acabe5a68855089f345f6ff29877328c5e02d1b6314351107e8c5d8bdc9dc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2554
+  Victim ID       : V034
+  NID             : 66fa29ffa1032f8586ace982397e696943602155d02a1c62e7aa21d2e9bb05c3
+  Account Holder  : Rahima Sarker
+  Account Number  : ACC00034
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,326.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8d97bc26f43edfba1157ea02435af93173be74d5969a57d755ed0e4bc98f8c71
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

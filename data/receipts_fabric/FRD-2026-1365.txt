@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1365
+  Victim ID       : V980
+  NID             : 0527eaa7da8524076ad97c09f40b570d5c7c584018ac1c7a59555626ff535841
+  Account Holder  : Sabina Bhuiyan
+  Account Number  : ACC00980
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 316.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5584795dfa64ca42ed3089be13b39887150eabc27f79ae493f212cb165389e90
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

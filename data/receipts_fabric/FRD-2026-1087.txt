@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1087
+  Victim ID       : V693
+  NID             : e69b5e9360d139f4f3087a2d7c81b416f044bd715751e70d57137891eeb115d5
+  Account Holder  : Tarek Talukder
+  Account Number  : ACC00693
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 632.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xafb1e455c389fb80f7676a34af0edf0042022c1a9ce0f3070f3cc89c952ec0b3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

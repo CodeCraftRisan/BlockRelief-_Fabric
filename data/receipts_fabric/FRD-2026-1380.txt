@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1380
+  Victim ID       : V996
+  NID             : 28d2efa4b281e78d7cece4a3d91da2260a81a36171c7eec93be64cf3f356fa3d
+  Account Holder  : Tarek Uddin
+  Account Number  : ACC00996
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 294.28 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xabf1c24fcdcb915e311b4b0cc2e2728359e950f6a84a1eb9446679b8afe7e31d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

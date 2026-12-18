@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1672
+  Victim ID       : V1303
+  NID             : 222bd14baa776f839df6770c29056bebb1a5735a7d393c793ecd1594dda114e0
+  Account Holder  : Anwara Khandaker
+  Account Number  : ACC01303
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 502.94 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x954b0c6e05c8912b1f5c28a92076703ccd67ecf86b1c38d1e9c5e033dde8fdb2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

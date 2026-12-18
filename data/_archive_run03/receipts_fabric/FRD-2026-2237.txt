@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2237
+  Victim ID       : 137
+  NID             : 8024350e29d1a3db16d8d218d6be890021d06a97793d2347af946f9edaa20fe8
+  Account Holder  : Aklima Ali
+  Account Number  : ACC00137
+  MFS Linked      : MFS-P00756
+  Mobile          : +88016
+
+  Amount Paid     : 2,378.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc149127d6ebd752c08b2299d4b8571ed72f42c3921584ae9229f4fcf03ba6fac
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

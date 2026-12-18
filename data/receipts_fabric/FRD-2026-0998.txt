@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0998
+  Victim ID       : V603
+  NID             : dea15eee5b931115070abea97bea1b1a9dd7e0b821ade89002ca8470e0295e6a
+  Account Holder  : Taslima Talukder
+  Account Number  : ACC00603
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 458.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa63d0c68c7aa44f8c3b9ba6a262a5e5f31fc03603fa8903a679628cbd1be6727
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

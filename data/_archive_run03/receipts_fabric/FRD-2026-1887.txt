@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1887
+  Victim ID       : 207
+  NID             : 2dc7f44f932c61414da7a91dfc5df54fc51741b29c3729d7d4c3f516f5b0847e
+  Account Holder  : Rokeya Uddin
+  Account Number  : ACC00207
+  MFS Linked      : MFS-P00275
+  Mobile          : +88015
+
+  Amount Paid     : 2,154.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x56746e3c0c10751c12529ca2b6d57b9926885dea2b21411f1b7c15accf4ddcad
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

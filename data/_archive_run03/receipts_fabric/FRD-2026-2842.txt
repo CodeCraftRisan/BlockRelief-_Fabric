@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2842
+  Victim ID       : V322
+  NID             : d163c287bfff3e2dd9af092f5a256eec4296d7a470b53eac45bf9f78dc1fabe6
+  Account Holder  : Mizanur Islam
+  Account Number  : ACC00322
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,074.10 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x288314bce57b2506620be9e7e0d587954f4fde26cfcc2a0bdad6fd895a50619e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

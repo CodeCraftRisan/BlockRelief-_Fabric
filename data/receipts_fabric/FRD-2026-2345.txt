@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2345
+  Victim ID       : V1997
+  NID             : de874d757bb5b8e5f36145971c56383f3baf64bb7f563de1d0c045d7fe7af2dd
+  Account Holder  : Shirin Biswas
+  Account Number  : ACC01997
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 206.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2dd8be2a154e98796f44d84af1a2bfea1127ff613a442415bf5375cfd6d493f8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

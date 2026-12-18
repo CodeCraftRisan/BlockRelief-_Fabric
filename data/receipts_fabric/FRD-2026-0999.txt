@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0999
+  Victim ID       : V604
+  NID             : 4955ffa207967102f20303773c425b6b2fac0cdefa789f7c6271284f726c57d7
+  Account Holder  : Jahangir Mondal
+  Account Number  : ACC00604
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 699.56 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x835b90f422ba6ff935818c9d535835d03fcf17ff6063e0a256786e198b807be4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

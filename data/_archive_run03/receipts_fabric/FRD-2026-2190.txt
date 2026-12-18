@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2190
+  Victim ID       : 90
+  NID             : 661155a39b2644b9e2ee5a454159d3599f34f96feecfa1550ed9f8c8eb187fc6
+  Account Holder  : Salma Islam
+  Account Number  : ACC00090
+  MFS Linked      : MFS-P00555
+  Mobile          : +88015
+
+  Amount Paid     : 2,524.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x662d9a2a906a279b662aceb36cf0b0c804b1ba4b387802bd8947aef014ab41a9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

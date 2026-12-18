@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2456
+  Victim ID       : V2113
+  NID             : 0c33cba68752209602964afaae8b9819bac65aed51c2dd0a4801d718b78445a9
+  Account Holder  : Shohag Molla
+  Account Number  : ACC02113
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 224.17 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:54:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8854cdd42ff1af96a0e2137c3c1f59a45e3ce009163226f3765a07c732225b75
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

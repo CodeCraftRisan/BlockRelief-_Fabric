@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1596
+  Victim ID       : V1226
+  NID             : 07d913b997ee7fcb0c91ec541b51cd862719d7d369c2979b9337dfea385cfd99
+  Account Holder  : Abdul Khan
+  Account Number  : ACC01226
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 517.95 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdeff53892c757e83470d177c3ced77253c092c1b9be6c5170c4194b47761b068
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1323
+  Victim ID       : V937
+  NID             : 489d4c6e4d8d766ef3b72b324fad90e5b729d88725cf98a9dd5189abc175d74c
+  Account Holder  : Jalal Sarker
+  Account Number  : ACC00937
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 561.18 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe595e8cec4561151305ac8992300daef99356e725923a68ab24476650876e776
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

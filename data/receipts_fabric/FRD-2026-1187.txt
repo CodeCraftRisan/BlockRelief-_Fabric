@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1187
+  Victim ID       : V797
+  NID             : 053096b1a36cb13829d0c0e3cf47258fabbd77135a937f19b594c116c8de7786
+  Account Holder  : Mizanur Khan
+  Account Number  : ACC00797
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 452.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:21
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbfa51a88361a3cb858496f64ad96ea99102d7840eef417ffe469d4a1acf7e48b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

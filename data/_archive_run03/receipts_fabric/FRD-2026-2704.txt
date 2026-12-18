@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2704
+  Victim ID       : V184
+  NID             : 2d086c4a2d2dcd7724f849100f5d7de1580256e95d9680f5bae1cb2de89edf06
+  Account Holder  : Saiful Haque
+  Account Number  : ACC00184
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,255.53 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x63554c3bd1720b9fc4f2f91d5ea45319891f0b28900f5d4c7d7782f62985b1e7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

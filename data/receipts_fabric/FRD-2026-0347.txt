@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0347
+  Victim ID       : V348
+  NID             : 5f433176a48232623a4e9fcf80f65f25998cd700fd2145bdf23976cfb73c0287
+  Account Holder  : Imran Salim
+  Account Number  : ACC00348
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,029.03 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8f2fea0c8ff5d806f8ff036fd4424766ae7db72dd68426bae17e199b73332a85
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

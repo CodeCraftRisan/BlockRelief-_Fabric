@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1268
+  Victim ID       : V882
+  NID             : c8e78966fd63b8d8bfb69d44536086712c8a7e2593a46cc6b022309e39cae3bb
+  Account Holder  : Milon Miah
+  Account Number  : ACC00882
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 555.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x41b1326b586a873f0b9c940dfd4f91f16a101822d8fae5107d9e2318cf9ed9b7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

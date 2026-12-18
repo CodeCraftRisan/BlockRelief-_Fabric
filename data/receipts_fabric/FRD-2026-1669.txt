@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1669
+  Victim ID       : V1300
+  NID             : 2cf329ea86143422b13c9bcaa653157ce25e5adaac982ead0718396c70915ea0
+  Account Holder  : Rahima Biswas
+  Account Number  : ACC01300
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 466.47 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4b4ebb6967cde33f259950c455451a2bf9be1cf9d691d054d76cd667902c445a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

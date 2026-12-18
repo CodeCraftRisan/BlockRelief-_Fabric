@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2619
+  Victim ID       : V099
+  NID             : 120eb782906fec117bbf342574331bde4249b2b29bf1bf046ca824faeb446fa4
+  Account Holder  : Selina Khandaker
+  Account Number  : ACC00099
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,593.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd61baf8e79008a4fe89e10de840cf8dba9bb2182d64c48e76ce53c39245d7cf8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

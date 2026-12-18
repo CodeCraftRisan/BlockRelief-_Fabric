@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0561
+  Victim ID       : V146
+  NID             : a95bffcf83648f8535fe19834101190830379b13e8e31e287244f64f553bbf1b
+  Account Holder  : Anwara Das
+  Account Number  : ACC00146
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 670.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x09f65229ecbbe1a6a8522b3905585439bf25ee45b60dc039a4bf004c8e47b53b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

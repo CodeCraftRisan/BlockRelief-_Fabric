@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0364
+  Victim ID       : V365
+  NID             : 6e40621df4296dcbc223a321c702a9852bca25339c405d24014a1eacf1900a6a
+  Account Holder  : Imran Talukder
+  Account Number  : ACC00365
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,206.14 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x356049a61ecd7f588cdaeeb5e5837c06f16dbb45b0d1a3d307fe50c8aa009afc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

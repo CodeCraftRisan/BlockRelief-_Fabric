@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0601
+  Victim ID       : V189
+  NID             : c7d238e4d76f5df146ec4d804ec4b59f33782d09ec3cb6cf3faf81eadf0936f3
+  Account Holder  : Tanvir Haldar
+  Account Number  : ACC00189
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 696.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x87489ea9d9d45ec1dcf45f458af9c88aeaec92214021e10a818dd155192ef99a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

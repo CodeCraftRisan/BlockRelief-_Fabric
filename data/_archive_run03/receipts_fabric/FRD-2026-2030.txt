@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2030
+  Victim ID       : 350
+  NID             : c06f5a9268663dc08c7804323e4a197d5aa1fef40adf89f5fe55492cec3cdc40
+  Account Holder  : Karim Begum
+  Account Number  : ACC00350
+  MFS Linked      : MFS-P00717
+  Mobile          : +88017
+
+  Amount Paid     : 1,629.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:39:40
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5de24b8e1803a0e608058f2c68c81143b73bc5618c70f30a7558f6449e192d3a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

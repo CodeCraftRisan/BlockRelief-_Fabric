@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0387
+  Victim ID       : V388
+  NID             : 186df20a0ace9eed599def4c1c81e6d145536c0e8f63d17425ea6a80cfbec7ab
+  Account Holder  : Mahbub Gazi
+  Account Number  : ACC00388
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,172.73 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xeadd359102b7343741b903e36a57bb7827dca882ce08c2bbb5389436f558b034
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

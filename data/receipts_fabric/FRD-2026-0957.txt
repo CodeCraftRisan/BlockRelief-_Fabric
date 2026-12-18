@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0957
+  Victim ID       : V559
+  NID             : 84e077a9b33e71b884e7c419042bb032a0d581b93c2641211b60e99b99f9af0c
+  Account Holder  : Ayesha Kabir
+  Account Number  : ACC00559
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 331.55 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd7d94fbfd6d817c5cddad14278ec1602bb5aa64d84b2df946ebe2cc6f57ec46d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

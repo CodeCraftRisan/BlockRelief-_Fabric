@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2773
+  Victim ID       : V253
+  NID             : de791b6bb1f388f6fe238eed3bf3bcf4f8372a660f8199a683878fd6d347196e
+  Account Holder  : Rokeya Gazi
+  Account Number  : ACC00253
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,070.29 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xeabcd64d90dfad2cb56ab892e533c3ba00effaee878b799d7e92b46e68d8c533
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2278
+  Victim ID       : V1922
+  NID             : c0c76653819871644fe6356e3f01ffbd509451d0c053408379e8054128be4230
+  Account Holder  : Runa Uddin
+  Account Number  : ACC01922
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 93.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x550b7a2ca37eefee03f72f1d03b4cfb6df348d5e5343ed7e3af9dc9a47f1804b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

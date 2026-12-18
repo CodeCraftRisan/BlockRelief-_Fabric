@@ -1,0 +1,33 @@
+===== STATE BEFORE =====
+{"distributed":true,"finalized":true,"reservePool":100000,"targetFundBDT":1000000,"totalDistributed":900000,"totalDonatedBDT":1000000,"victimCount":420}
+[]
+
+################ (a) V001: propose -> Org1 + Org2 approve -> execute ################
+[34m2026-09-12 12:51:05.462 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+Proposal ID: PAY-V001-1789195865
+[34m2026-09-12 12:51:08.979 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+[34m2026-09-12 12:51:12.058 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+{"proposalID":"PAY-V001-1789195865","victimID":"V001","regionID":"SYLHET","amountBDT":3880.07,"approvals":{"Org1MSP":true,"Org2MSP":true},"approvalCount":2,"status":"APPROVED","proposedAt":"2026-09-12T06:51:05Z","proposedBy":"eDUwOTo6Q049QWRtaW5Ab3JnMS5leGFtcGxlLmNvbSxPVT1hZG1pbixMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVTOjpDTj1jYS5vcmcxLmV4YW1wbGUuY29tLE89b3JnMS5leGFtcGxlLmNvbSxMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVT","executedAt":"","rejectionReason":""}
+[34m2026-09-12 12:51:15.469 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+--- V001 after execute:
+{"victimID":"V001","regionID":"SYLHET","identityHash":"2469f52c3207071bfa9b1afa59af46a92858f30e18b18ac149ae7640db924334","name":"Momena Haldar","score":0.74,"allocatedAmountBDT":3880.07,"reliefAmountBDT":3880.07,"paid":true,"registered":true,"paymentReference":"PAY-V001-1789195865","receiptHash":"490ece4f5fa1c60910a15efbcc0d3688d0b06211e524c6da41d7c028b2f21bc6","fraudStatus":"VALID","reviewedByAdmin":false}
+
+################ (b) V002: Org2 approve -> Org2 REJECT ################
+[34m2026-09-12 12:51:18.806 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+[34m2026-09-12 12:51:22.003 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+[34m2026-09-12 12:51:25.142 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+{"proposalID":"PAY-V002-1789195878","victimID":"V002","regionID":"SYLHET","amountBDT":1912.4,"approvals":{"Org2MSP":true},"approvalCount":1,"status":"REJECTED","proposedAt":"2026-09-12T06:51:18Z","proposedBy":"eDUwOTo6Q049QWRtaW5Ab3JnMS5leGFtcGxlLmNvbSxPVT1hZG1pbixMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVTOjpDTj1jYS5vcmcxLmV4YW1wbGUuY29tLE89b3JnMS5leGFtcGxlLmNvbSxMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVT","executedAt":"","rejectionReason":"manual admin review required"}
+
+################ (c) V003: 1 approval only -> stays PENDING ################
+[34m2026-09-12 12:51:28.272 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+[34m2026-09-12 12:51:31.405 +06 0001 INFO[0m [chaincodeCmd] [34;1mchaincodeInvokeOrQuery[0m -> Chaincode invoke successful. result: status:200 
+{"proposalID":"PAY-V003-1789195888","victimID":"V003","regionID":"SYLHET","amountBDT":1500,"approvals":{"Org1MSP":true},"approvalCount":1,"status":"PENDING","proposedAt":"2026-09-12T06:51:28Z","proposedBy":"eDUwOTo6Q049QWRtaW5Ab3JnMS5leGFtcGxlLmNvbSxPVT1hZG1pbixMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVTOjpDTj1jYS5vcmcxLmV4YW1wbGUuY29tLE89b3JnMS5leGFtcGxlLmNvbSxMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVT","executedAt":"","rejectionReason":""}
+
+################ (d) V003: same-org double approve -> error expected ################
+>>> Org1 approve AGAIN on PAY-V003-1789195888 (expect 'already approved'):
+Error: endorsement failure during invoke. response: status:500 message:"Org1MSP already approved this proposal" 
+
+===== STATE AFTER =====
+{"distributed":true,"finalized":true,"reservePool":100000,"targetFundBDT":1000000,"totalDistributed":900000,"totalDonatedBDT":1000000,"victimCount":420}
+[{"proposalID":"PAY-V003-1789195888","victimID":"V003","regionID":"SYLHET","amountBDT":1500,"approvals":{"Org1MSP":true},"approvalCount":1,"status":"PENDING","proposedAt":"2026-09-12T06:51:28Z","proposedBy":"eDUwOTo6Q049QWRtaW5Ab3JnMS5leGFtcGxlLmNvbSxPVT1hZG1pbixMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVTOjpDTj1jYS5vcmcxLmV4YW1wbGUuY29tLE89b3JnMS5leGFtcGxlLmNvbSxMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVT","executedAt":"","rejectionReason":""}]
+===== MULTI-SIG DEMO DONE =====

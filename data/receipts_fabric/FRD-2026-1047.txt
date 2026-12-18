@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1047
+  Victim ID       : V652
+  NID             : 0ce423c9b79bf1fc7d3fc5f23124a4a86eed75765aef70d748f9aaea88bcf668
+  Account Holder  : Tarek Chowdhury
+  Account Number  : ACC00652
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 363.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd4ba15ea1e420368b4fe69783d7b3387c604aa947dca47b221f516ce64c9d93a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

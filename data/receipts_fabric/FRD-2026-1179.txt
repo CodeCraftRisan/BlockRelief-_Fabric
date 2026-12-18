@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1179
+  Victim ID       : V788
+  NID             : 9441e234d8d3458857db431f2d499401efe93256569bb4e592b34e533a7da7c7
+  Account Holder  : Rakib Rahman
+  Account Number  : ACC00788
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 548.14 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6f86fb6e4e8ae12ec99b8a404591a68f55dc1576bcecd345722ec59e69993851
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

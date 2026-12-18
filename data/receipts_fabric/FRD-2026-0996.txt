@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0996
+  Victim ID       : V600
+  NID             : 9a5334af1dc00421fb9eebbb03f691c7c8382a4e8f381ba1bb5c565da9c24d2c
+  Account Holder  : Milon Khandaker
+  Account Number  : ACC00600
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 370.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x327e962ae4840b02cbc2e4f1eee50ec30416bde90674ee6e66c4b22652a09cfb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

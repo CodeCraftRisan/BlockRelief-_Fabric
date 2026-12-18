@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0332
+  Victim ID       : V333
+  NID             : 343b4e04c37684140737bafabdba3b0bc5dd57ec9a3c19adaafaeb546cac5f04
+  Account Holder  : Nazrul Gazi
+  Account Number  : ACC00333
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,385.75 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x532c5489c201d0b3bdc2c9ac7c5559c0317578c75173a8797c1c248e92045578
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2441
+  Victim ID       : V2098
+  NID             : af890559955310ff9e9c6b9080b1b1d9249a5ac3e8a88ca1a36d48b28e15c498
+  Account Holder  : Jubayer Gazi
+  Account Number  : ACC02098
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 268.66 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:54:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4a08a581d70d23d10b0a7087022825caaabce799f83ef49de86d600ddc913851
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

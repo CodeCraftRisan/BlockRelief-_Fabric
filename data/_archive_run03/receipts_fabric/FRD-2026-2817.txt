@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2817
+  Victim ID       : V297
+  NID             : 1ed674eb6181cfbc71775d850df18f35c2fe49884eabb86d078886bf49b28c4f
+  Account Holder  : Rasel Uddin
+  Account Number  : ACC00297
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,152.15 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x136d1f30b8911191c796c80309da9ef96d86568167bd1ca7709246da3214563f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

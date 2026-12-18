@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2164
+  Victim ID       : V1806
+  NID             : 565b9e9d7a01a2683850b007aea6afa6d1cbe812025b625ecd98ec5bda59f2dd
+  Account Holder  : Saiful Bhuiyan
+  Account Number  : ACC01806
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 304.80 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3c32f9425a87b920f0e9b4068efa8fb672b8a93ae7d2d96eac876f1254e52345
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

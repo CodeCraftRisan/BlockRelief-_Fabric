@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0882
+  Victim ID       : V483
+  NID             : 9f4622efb00a4eeb06843433453a831dd5aa53d433f97fcd8efa4fcf4d5f4d75
+  Account Holder  : Selina Alam
+  Account Number  : ACC00483
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 371.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x77177596a73bcd4442b8cd9dd6dc8ab68d4bffe8f4d01cfdbe5e7fc29de1cddb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

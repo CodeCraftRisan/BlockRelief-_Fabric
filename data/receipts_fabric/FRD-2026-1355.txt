@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1355
+  Victim ID       : V970
+  NID             : a7da0d3cc6e677f4612d053fb6031fcc971f08ee2b8aa5a7c202d52655b4a5bc
+  Account Holder  : Sabbir Molla
+  Account Number  : ACC00970
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 397.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfa9291b3d33e8bb6964e67b357c86419c72a6a110fae9459e71fb4b0be5132d2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

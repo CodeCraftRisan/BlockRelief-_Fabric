@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1168
+  Victim ID       : V776
+  NID             : aefdc68ed8ae1f2d33c9519b6f29af6a1c79593bdfdb5cdddbe1ca14eb97f10b
+  Account Holder  : Rafi Aktar
+  Account Number  : ACC00776
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 488.46 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xaef3f9933576e537b241eba94bae0a3ac73b018950c1aedfc57f6d78778179fc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

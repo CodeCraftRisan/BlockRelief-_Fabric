@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2012
+  Victim ID       : 332
+  NID             : db6310ac6698a38c56dfbcfacac493837881f82322078fdec0ef95c4ff1c99a9
+  Account Holder  : Rahima Mia
+  Account Number  : ACC00332
+  MFS Linked      : MFS-P00461
+  Mobile          : +88011
+
+  Amount Paid     : 1,698.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:39:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc72f8afa455b54441e3bd92fd2522a058a8f7d9a5346b47b5dd35f171e55d79f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

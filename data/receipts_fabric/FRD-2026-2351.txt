@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2351
+  Victim ID       : V2008
+  NID             : 77942154c7b5659291f98b4566f0366c9d76ca8d0b11bc97adc600e491339943
+  Account Holder  : Rokeya Sarker
+  Account Number  : ACC02008
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 277.38 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa8a23de2dbad16f98a9c72bbaec2789d25cefbcf3616b9319bef9c477dc16924
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

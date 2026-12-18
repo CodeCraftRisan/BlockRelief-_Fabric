@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2338
+  Victim ID       : V1990
+  NID             : c2fde1ff81d79daaf9056fe1be259b9fc4ad02dcefbbbc0ddcfc605a98b3c8e4
+  Account Holder  : Rafi Das
+  Account Number  : ACC01990
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 242.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x59334a48f4fb37535d9552a23c3ce105fae8d9687bfa7b4fb669f1e5948f3163
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

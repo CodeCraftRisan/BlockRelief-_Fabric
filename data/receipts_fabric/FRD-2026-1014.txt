@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1014
+  Victim ID       : V619
+  NID             : b4d1b2d9201bbe08e9d1e856b5637b97dd5bfcf3f40110f6cd862ee821904b66
+  Account Holder  : Asif Biswas
+  Account Number  : ACC00619
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 563.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x810f04f5e77ba8ef1dfc81b9d7d4c5da2e7abd67c1d2606130eaa4ec83c221ab
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

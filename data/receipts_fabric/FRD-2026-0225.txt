@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0225
+  Victim ID       : V226
+  NID             : cdcc0d848c94ef042454877b5723b915a913741279b0ad6b9ae977384993471e
+  Account Holder  : Naim Rahman
+  Account Number  : ACC00226
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,063.69 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x86daa117343bc5840863bdebfa59c632e35fe8bc24377ba4ff968c4657aa7a41
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2576
+  Victim ID       : V056
+  NID             : 233423697b60864278d4c7e2c689a45bd1bbed3a2ff2b6a5c74daef837aa08ad
+  Account Holder  : Rokeya Molla
+  Account Number  : ACC00056
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,217.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x52c9ad9e0a5fd882488487e336b7fe9d58ea9f56ae9e9911b3b2c4134ff53eb2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

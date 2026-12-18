@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1894
+  Victim ID       : V1529
+  NID             : ede12432e48ae4e07511c5473d5be891f2211db277ab235bbd6f050a741b5de5
+  Account Holder  : Farida Mondal
+  Account Number  : ACC01529
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 315.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcbd2aa8557f70a33a55456bf5ad0e3c7d5161be91ace752a4e19a99a2d57f80d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

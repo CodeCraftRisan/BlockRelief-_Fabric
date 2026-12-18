@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1099
+  Victim ID       : V705
+  NID             : dd73d1b323979215c8fb702f540058b3be15163a52137d3c0cd51cb3126889c6
+  Account Holder  : Saiful Salim
+  Account Number  : ACC00705
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 365.56 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdbd922126bc9bf5f210028d781c7dc6cb38847e08bd47281d89293ae11511d04
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

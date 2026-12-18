@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1745
+  Victim ID       : V1378
+  NID             : 4811d16658fc1ad12440bafc559005744e6754dee89012974735e3511348b2eb
+  Account Holder  : Sajid Biswas
+  Account Number  : ACC01378
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 283.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6ad65cd4411fecc9df1910694f871b4b306f3eb8434c6bdb436886d7db9f095d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

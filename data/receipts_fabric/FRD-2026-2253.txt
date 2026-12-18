@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2253
+  Victim ID       : V1897
+  NID             : c3f679d91b7f9eee9548cf57a9b8c4fe32cc1e3479e7b5881f588e2232f789f1
+  Account Holder  : Imran Miah
+  Account Number  : ACC01897
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 248.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8a5bc57b77a5ac1279854a2040b960a5d649ca2e2d076ead10148586b9f4c828
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

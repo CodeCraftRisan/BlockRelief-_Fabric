@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0945
+  Victim ID       : V547
+  NID             : 201665c3efda806449683a308ca9c6331a7f139b710bc0781ed8fe5aeb3abdb9
+  Account Holder  : Hasan Alam
+  Account Number  : ACC00547
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 387.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa0190c8897399a694bd8d587d69b3a94f9912570586c3ca8da368e8edd9a5b1c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

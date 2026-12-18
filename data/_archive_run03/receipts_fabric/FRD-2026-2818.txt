@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2818
+  Victim ID       : V298
+  NID             : 2d1810d70d95752199dfd55331cc354ba0df6d173d45c05b70351964ed9d8d18
+  Account Holder  : Saleha Haldar
+  Account Number  : ACC00298
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,749.95 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd1d08ec90b37d25e1ddd7467afd63c309ac137813178c41b4f17cf7b878b408e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

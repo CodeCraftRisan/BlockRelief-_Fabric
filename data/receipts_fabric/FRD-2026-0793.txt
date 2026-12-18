@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0793
+  Victim ID       : V390
+  NID             : 1f3d187cbe378a7342b7064b3719152d72c0c1f697a3d8bb5ced87aadf0031c8
+  Account Holder  : Roksana Haldar
+  Account Number  : ACC00390
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 621.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdfb081ae2036c9c024799a16f8f1c074124b366b353968e807c9173efcbe79c5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

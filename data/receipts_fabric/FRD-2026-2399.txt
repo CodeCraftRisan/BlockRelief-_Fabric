@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2399
+  Victim ID       : V2056
+  NID             : 986fbdcfb9e0a5caa911405e7cb2b99ece9045fded8e055d5a1d7a201c0008a3
+  Account Holder  : Rasel Biswas
+  Account Number  : ACC02056
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 217.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49b80c987b21e548a3ef4b4709d0e1cc42019be1472f9e93f6213c18eb53c102
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

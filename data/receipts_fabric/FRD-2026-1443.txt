@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1443
+  Victim ID       : V1059
+  NID             : 1fb14be69e656b087f4242a8bd1165354b60356a86be917e2cab115240a0aec3
+  Account Holder  : Roksana Biswas
+  Account Number  : ACC01059
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 649.23 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x83c227a35c10770b8d330e12137d34283f4ec973c7adc4473d75e906ec224d35
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

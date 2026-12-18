@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1154
+  Victim ID       : V761
+  NID             : 204817d71cffd15abbf6f4268c458bc5593a2f162a68060868f5e9d74739c7f3
+  Account Holder  : Shafiq Uddin
+  Account Number  : ACC00761
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 488.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x667ea344b61684c29f69188cf813ec54eb1a78c7379f7f28eaaf498b049f7d33
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

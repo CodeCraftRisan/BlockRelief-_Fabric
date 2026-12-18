@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2364
+  Victim ID       : V2021
+  NID             : 423f94f4e48374b84cea08895994e38d9da2f9130999a8892e883b185269e8ec
+  Account Holder  : Shahnaz Molla
+  Account Number  : ACC02021
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 187.81 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xca302bacbbf7ec721cacedad6284cd310bcd02e73a3631b8a91f0cc930ced326
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

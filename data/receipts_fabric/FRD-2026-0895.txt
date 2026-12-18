@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0895
+  Victim ID       : V496
+  NID             : b874d44039d6e80b610e21d056cd39dee5a6eb7a6ee879f8863c9e513c15b3e0
+  Account Holder  : Roksana Uddin
+  Account Number  : ACC00496
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 669.81 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x46f2281eac513524685bcac7b2f70ab5057f8a6f2d3df14583001b1d93b670be
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

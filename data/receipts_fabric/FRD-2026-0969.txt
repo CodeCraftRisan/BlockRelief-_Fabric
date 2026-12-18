@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0969
+  Victim ID       : V572
+  NID             : 22346ee93d17adde5cd3769fb3c7aa6e409a387501cd79b8868a85c438d1270c
+  Account Holder  : Fahim Alam
+  Account Number  : ACC00572
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 519.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa6693c09f995fd16a37abe997ac9bb69b035593d4d5b84e8de2785599ca33acd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

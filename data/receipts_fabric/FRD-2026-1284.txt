@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1284
+  Victim ID       : V898
+  NID             : 2c50a7ed9c564923718aa7f3bd97b04b795dfd2b8159f8f59259ed38008ef4d9
+  Account Holder  : Khadija Molla
+  Account Number  : ACC00898
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 606.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x920f749fa52081c478d248ee2950a71d19c4e2c0d4f40cde2b5d8ebfd785a6fa
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

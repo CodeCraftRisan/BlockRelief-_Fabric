@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1442
+  Victim ID       : V1058
+  NID             : f2cb336f76e5167cbb1a17232ba27e53d681b62d58221ac427df0f3ed5cb5601
+  Account Holder  : Mizanur Hossain
+  Account Number  : ACC01058
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 255.88 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3b46e376e033f98f628fb6fb78c85ac59d2787435830908083485afe7048457d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

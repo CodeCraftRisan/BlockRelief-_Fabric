@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2627
+  Victim ID       : V107
+  NID             : 17cb4c13971274ea1932ed6b0fe52c87e89f4ccb91dbe10e1e24a3040f5c748d
+  Account Holder  : Rashed Chowdhury
+  Account Number  : ACC00107
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,249.72 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x711df42fc26c7e15d2da8302407f77db357a5376af6cbba7b15d84dc8d46c3b2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

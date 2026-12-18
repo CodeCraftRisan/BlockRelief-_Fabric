@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0353
+  Victim ID       : V354
+  NID             : 750951d81bfdca4ecfd8b37af51abd7c509dbcdbfaa9cce7825cc5fe1926c32f
+  Account Holder  : Halima Gazi
+  Account Number  : ACC00354
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 511.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf9c6bdebff9465c94aee275457d4d43b0b407b06256fabd732c88af01802e22a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

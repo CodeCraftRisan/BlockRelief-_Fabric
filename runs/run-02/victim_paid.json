@@ -1,0 +1,15 @@
+{
+  "victimID": "V001",
+  "regionID": "SYLHET",
+  "identityHash": "2469f52c3207071bfa9b1afa59af46a92858f30e18b18ac149ae7640db924334",
+  "name": "Momena Haldar",
+  "score": 0.74,
+  "allocatedAmountBDT": 3880.07,
+  "reliefAmountBDT": 3880.07,
+  "paid": true,
+  "registered": true,
+  "paymentReference": "PAY-V001-1789017509",
+  "receiptHash": "57e7c5a8ebc899a9890354ca59829b32936537f3fccd6f54358ea9d3c457dc10",
+  "fraudStatus": "VALID",
+  "reviewedByAdmin": false
+}

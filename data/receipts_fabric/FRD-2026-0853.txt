@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0853
+  Victim ID       : V454
+  NID             : 805b124fb3f462e76a0c1c681df2893ae4ba5b8629a4b24e728f17e46f5abeec
+  Account Holder  : Anwara Khan
+  Account Number  : ACC00454
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 699.80 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe35765fa4f3545098c76a47f0d29f2bcbc0f3a0beef3f0abbf39357fc99f55d6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

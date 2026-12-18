@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0042
+  Victim ID       : V043
+  NID             : e997a34b8de04a4b6281664a29ace3450db2899a180c4f577379a73eb0afc83f
+  Account Holder  : Halima Khandaker
+  Account Number  : ACC00043
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 4,360.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbf2c367904414f9079694957ccb96b8c7d7238f1d93e144f4c7f4cbb49995b11
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

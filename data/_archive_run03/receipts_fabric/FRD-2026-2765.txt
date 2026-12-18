@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2765
+  Victim ID       : V245
+  NID             : 27b7efe8437e27e976e7fab0a14b7afa7262d13f0605fd5aab93d5a751d9be11
+  Account Holder  : Sabina Talukder
+  Account Number  : ACC00245
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,047.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2393eba4e99af5359ca6117d142f4f35e95911da5170fa73bcf05a2f17f12444
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

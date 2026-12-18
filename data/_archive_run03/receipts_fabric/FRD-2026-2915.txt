@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2915
+  Victim ID       : V395
+  NID             : bbacfee14fd2c1f17783df4a750a777594ed850a78c01380a97ead44e898e848
+  Account Holder  : Milon Chowdhury
+  Account Number  : ACC00395
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,081.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xaffc0138bccb63ca26e0fb7c40098a2f60de25005182a2c341907c3ea6706d31
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

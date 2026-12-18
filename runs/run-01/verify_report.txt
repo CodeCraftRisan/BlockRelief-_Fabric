@@ -1,0 +1,20 @@
+﻿BLOCK-RELIEF : END-TO-END VERIFY (run-01 checks)
+============================================================
+  [PASS] stats.victimCount==420 ΓÇö got 420
+  [PASS] stats.totalDistributedΓëê900k ΓÇö got 900,000
+  [PASS] stats.reservePoolΓëê100k ΓÇö got 100,000
+  [PASS] stats.distributed==true
+  [PASS] distribution records==5 ΓÇö got 5
+  [PASS] all distribution finalized ΓÇö got 5/5
+  [PASS] all regions distributed
+  [PASS] region FENI donated>=target ΓÇö 100,000 vs 100,000
+  [PASS] region KURIGRAM donated>=target ΓÇö 250,000 vs 250,000
+  [PASS] region NETROKONA donated>=target ΓÇö 150,000 vs 150,000
+  [PASS] region SUNAMGANJ donated>=target ΓÇö 200,000 vs 200,000
+  [PASS] region SYLHET donated>=target ΓÇö 300,000 vs 300,000
+  [PASS] registration_log 420 REGISTERED ΓÇö got 420
+  [PASS] receipt hash match (10 sampled) ΓÇö 10/10 matched
+
+============================================================
+SUMMARY: 14 PASS | 0 FAIL | 0 SKIP
+============================================================

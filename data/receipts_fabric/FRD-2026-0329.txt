@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0329
+  Victim ID       : V330
+  NID             : b831746063c436aeea135d621f74fecc3296acea89b1b0e77d8cdde9a7efd2ba
+  Account Holder  : Ayesha Haque
+  Account Number  : ACC00330
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,558.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd0575fa58e10c731c099220d499b78c22505c64367e622b84cd36881ee0259ed
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

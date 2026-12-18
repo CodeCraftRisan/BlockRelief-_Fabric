@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1990
+  Victim ID       : V1632
+  NID             : 274c02608f17d7f4456ed05ce6ce393d2140a9eb8641449eb5ba04b9935cb308
+  Account Holder  : Taslima Gazi
+  Account Number  : ACC01632
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 288.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49f15e2a7def4cdc19560ba8b6f3fd4f9eebdcbdec52503a003f729e57f3371e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

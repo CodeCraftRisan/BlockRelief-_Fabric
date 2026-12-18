@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2643
+  Victim ID       : V123
+  NID             : 3e6e750b54161b0d70d2032aa5616616966c845e7a0271fdfe48746ab6a3ad44
+  Account Holder  : Zahura Biswas
+  Account Number  : ACC00123
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,579.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa0530e431647d2c0f59ee4ad8c6311220b58430921cdeffc9102e4704aa62cff
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

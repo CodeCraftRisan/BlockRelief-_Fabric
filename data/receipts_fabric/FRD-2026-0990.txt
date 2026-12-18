@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0990
+  Victim ID       : V594
+  NID             : 17e17eb47a0cd256c9bbbef98ce1497ce68e5aab9408b5e00dda2b9bbf6b3d0f
+  Account Holder  : Saleha Biswas
+  Account Number  : ACC00594
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 423.30 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x400667e9afe892b7bba0c2ebcc73040a9c1d7f465b11329249a0ff6b81490aea
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0888
+  Victim ID       : V489
+  NID             : b2d7e017d07864490cc60fe1fd217c29484dd60c758fd83707f6b8fb00e60d3c
+  Account Holder  : Karim Chowdhury
+  Account Number  : ACC00489
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 624.83 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbf3109006f96b86e6983abdc93654e9ecb5b4e47a2269b0cb1f6cd846f2db972
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

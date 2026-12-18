@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2468
+  Victim ID       : 368
+  NID             : 8541973d9af503ffce80a1e1aa43c69b40cd7c0a520bc604a3f53c89706f723f
+  Account Holder  : Babul Rahman
+  Account Number  : ACC00368
+  MFS Linked      : MFS-P00996
+  Mobile          : +88016
+
+  Amount Paid     : 1,561.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:25
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x50a7a5365cf86aa3bd28a5e2906d5c8518b098500a608517dcf0e6aa5178bb16
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

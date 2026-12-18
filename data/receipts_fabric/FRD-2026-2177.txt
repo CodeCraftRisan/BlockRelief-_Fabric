@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2177
+  Victim ID       : V1821
+  NID             : 7ce3a8ac3082d7d2464be83aa11defa77f67b9e06d4bc9d1ffbe674d8837d414
+  Account Holder  : Selina Khan
+  Account Number  : ACC01821
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 277.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd5b65a109dfb872126532e8b0e3346f2bda494957b83e655a19e4bf1bf9e87c0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

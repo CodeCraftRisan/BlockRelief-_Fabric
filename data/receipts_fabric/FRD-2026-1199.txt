@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1199
+  Victim ID       : V813
+  NID             : c961441ca6d3d034f626185f8c287258cea91d601260d14510ab61e08c0e09d1
+  Account Holder  : Rakib Bhuiyan
+  Account Number  : ACC00813
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 620.18 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x810176ddbf90f37164a86bd13fee6093a8ee7c91a7187e84cd5e0a6f18ea3b21
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

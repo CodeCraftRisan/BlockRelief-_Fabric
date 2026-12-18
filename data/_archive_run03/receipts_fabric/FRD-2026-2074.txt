@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2074
+  Victim ID       : 394
+  NID             : 5d18175e06d96e2ff4fad00e4071c8b97c370d64e918fef78510208f45977131
+  Account Holder  : Karim Khatun
+  Account Number  : ACC00394
+  MFS Linked      : MFS-P00021
+  Mobile          : +88011
+
+  Amount Paid     : 1,328.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:39:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1facea69b583d937c01857b9f0d520819b5c7434c195b5c283a23db15696c901
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

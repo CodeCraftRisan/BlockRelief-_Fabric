@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1914
+  Victim ID       : V1549
+  NID             : 6c3971ec928ed5030b5548a329a97999ba2c36714268f99f12f2c7feb31118a3
+  Account Holder  : Rasel Khandaker
+  Account Number  : ACC01549
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 270.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1067454815ec68299b9128168660cfafbc5dc00824e80607aa7d83b982c8040e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

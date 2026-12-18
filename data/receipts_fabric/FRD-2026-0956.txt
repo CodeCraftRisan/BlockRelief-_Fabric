@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0956
+  Victim ID       : V558
+  NID             : 296c870f7ea4b09f31a50522a5040ff5518d2d1ee451c9cbef0177e42009d7d4
+  Account Holder  : Sabina Khan
+  Account Number  : ACC00558
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 592.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x93d1f12eda92b752d7d578587d829fad4690e7674d77ebebc944f7001a143beb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

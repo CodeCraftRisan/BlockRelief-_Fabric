@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2254
+  Victim ID       : V1898
+  NID             : d5d1c087e0429af53619432c22525bb51699c47e135f49c456904df6ff1ce531
+  Account Holder  : Jahangir Bhuiyan
+  Account Number  : ACC01898
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 226.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x59dc8241c53188b19574ed8eac78842f76b19931d8c05fe3ae8a2103f038fd44
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

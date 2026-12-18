@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2300
+  Victim ID       : V1945
+  NID             : ad71a75c459c997b0a94abe8e929f1a7c38777964e6d018e4682650b16ca03dc
+  Account Holder  : Rahim Alam
+  Account Number  : ACC01945
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 228.65 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x241ad0ec35ad37142bfdd4140a3c88b92c5c2e76063cd748e2da7130ec580a7f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1708
+  Victim ID       : V1341
+  NID             : b88e88dceae67b1c3640942e0369629c9504bd119af164b7157ffac32accda0b
+  Account Holder  : Jalal Khandaker
+  Account Number  : ACC01341
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 271.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfaec5ee9d5f3679ae203c6d76ff983af6d7de52639403a331d27ceb661e82d72
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

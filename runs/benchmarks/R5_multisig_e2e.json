@@ -1,0 +1,8 @@
+﻿
+===== MULTI-SIG HARNESS RESULTS =====
+  flows        : 4/4
+  wall time    : 29.57s
+  e2e mean     : 13049 ms
+  e2e p95      : 13951 ms
+  throughput   : 0.14 e2e/s
+======================================

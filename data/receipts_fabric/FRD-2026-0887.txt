@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0887
+  Victim ID       : V488
+  NID             : 557df2caca61b5d5186a92df324fa1044f6d9c180adb6fa99d8598e89bf81e13
+  Account Holder  : Runa Chowdhury
+  Account Number  : ACC00488
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 735.65 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x512fe083783647b45112b3c08a70771dbc0b094ffd57ecff55fb08a77a6b881b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

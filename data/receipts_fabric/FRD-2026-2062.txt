@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2062
+  Victim ID       : V1704
+  NID             : b373843fa6d1d194e5428ba1ef06d989b528563429cf4dddcc38cead3fc5d8d9
+  Account Holder  : Rakib Sheikh
+  Account Number  : ACC01704
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 379.41 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5edd4730338c60ef3e674854c26141ef985269740e6d0c7b48b103b1f17cc7a9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

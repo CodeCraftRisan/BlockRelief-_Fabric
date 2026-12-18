@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2230
+  Victim ID       : 130
+  NID             : c338d3c02c6b917d6dc182caf55bdac9cb00c5d9cece17f8ca40b696ef2b02b7
+  Account Holder  : Aklima Akter
+  Account Number  : ACC00130
+  MFS Linked      : MFS-P00211
+  Mobile          : +88011
+
+  Amount Paid     : 2,387.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x86764c2b92e170d19c0f676c9b5c02a2fffb02c0aeeba8ec848f2d12d5e6363a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

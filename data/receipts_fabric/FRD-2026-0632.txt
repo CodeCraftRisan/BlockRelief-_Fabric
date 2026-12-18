@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0632
+  Victim ID       : V223
+  NID             : 9d0f1b82f07f28440be76c392dd5982f79d560ee21df062e46345c79f94a71d9
+  Account Holder  : Imran Sheikh
+  Account Number  : ACC00223
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 593.28 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdc58ced207a6248c01f66b5740094012e011229b1cd194fa98d853279ef03a73
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

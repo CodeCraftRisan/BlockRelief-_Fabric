@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1223
+  Victim ID       : V837
+  NID             : 37246e16673b5589cd49c9ce6f41cb9e6a0d158f76b9bca2d88b19b7939acc0c
+  Account Holder  : Fahim Rahman
+  Account Number  : ACC00837
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 242.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe5fe1ecd0bce79ccec3822e8f4f534218c85012e276bf58aa30b7a70a55ddd31
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

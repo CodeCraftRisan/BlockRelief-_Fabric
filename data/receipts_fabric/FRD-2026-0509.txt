@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0509
+  Victim ID       : V091
+  NID             : b714d312b8fdfa2659806ebba51b402ab77d827360ffb8155619601d591cade1
+  Account Holder  : Rafi Haque
+  Account Number  : ACC00091
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 459.98 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd09111bb83774cf5f9dc8de28b53f01680876b7f9e7533158b6ed3f97141c861
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

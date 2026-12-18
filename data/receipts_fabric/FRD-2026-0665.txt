@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0665
+  Victim ID       : V256
+  NID             : 33e2ed469fb61215647c971a54853e02fe5999739c027455a7a35b099a906e5c
+  Account Holder  : Saleha Uddin
+  Account Number  : ACC00256
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 611.67 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7769ad25a8350472359c8af1fccfa3c0d5c7c9330a1126e7a189d0d2052bbcb2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1495
+  Victim ID       : V1112
+  NID             : 1a5c4157574840713f8a2eae169ec63ba5af5f23a3cc574c7f7272aa65f505ab
+  Account Holder  : Imran Khan
+  Account Number  : ACC01112
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 553.61 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0e5c37dd8ae268251cee0c27c43cfc2f22ce1de864f4357a4b3bdebe84fd0774
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

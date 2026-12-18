@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1048
+  Victim ID       : V653
+  NID             : 80e39e36f36890b370b4933839b83f0924db48cf07ff092702f3770c2c9d6c63
+  Account Holder  : Asif Aktar
+  Account Number  : ACC00653
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 588.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x46f24f675fba32d4c9b0efce8b70b6f01c046266949d86e21029badcc4b06edd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

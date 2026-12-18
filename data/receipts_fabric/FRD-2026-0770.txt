@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0770
+  Victim ID       : V367
+  NID             : 678505228befd7944e25b0f408f43c7f4dd420cc44b2e8d7104af31aa92d8125
+  Account Holder  : Khadija Das
+  Account Number  : ACC00367
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 580.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe418f1c34d4a759cb88e622630630fc94f5a7fd3a8bceff7bbe56aef4998fc0d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0783
+  Victim ID       : V380
+  NID             : ad648f8dfc02f810d9afa298546fe2059e8b310540fcd97a707378ee08905366
+  Account Holder  : Saiful Hossain
+  Account Number  : ACC00380
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 775.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd1fee10084fce8a4f5c7530ddc4f9e0220372d69d7ba7b0e4110b406b0b24338
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

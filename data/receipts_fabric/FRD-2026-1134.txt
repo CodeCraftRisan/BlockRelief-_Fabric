@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1134
+  Victim ID       : V740
+  NID             : 904f8f8a414f7482252f95b303d2eec82327222cc0a6d077fdc9bfe259f71e8d
+  Account Holder  : Nasrin Mondal
+  Account Number  : ACC00740
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 498.92 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x754e3fa363c394bacfcd48befe2e06ad9d687bb0cec91819e5757de96539bd04
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

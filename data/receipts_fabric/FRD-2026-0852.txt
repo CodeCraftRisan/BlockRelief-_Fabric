@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0852
+  Victim ID       : V453
+  NID             : acb79f4374e7e00d0d1a865929266c14a0d424ee93399d8206b321a7172e3dd7
+  Account Holder  : Taslima Salim
+  Account Number  : ACC00453
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 733.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xebfb7a6a98c83ec3b0bca415b7b9c9b0007490cb9b1d8f38d7f3dd0c4359943e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1153
+  Victim ID       : V760
+  NID             : adae75b89624502b50a490aa3dd002a663ace8da8fe92771e319cddee3fdd2b2
+  Account Holder  : Arif Sheikh
+  Account Number  : ACC00760
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 794.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x72ba707a6c9b5218a326d0cc9b9797ea4b477cf400163544d5ce8a24ff09e0c7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

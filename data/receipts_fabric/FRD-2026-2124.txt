@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2124
+  Victim ID       : V1766
+  NID             : fa9608bbe909155373e08f9500522db24ffcac13a83b7a4d00918b57fb1dae50
+  Account Holder  : Runa Khandaker
+  Account Number  : ACC01766
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 307.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x14aef1904814573cbf08e53f9ce0a4bd41e9c004f191de3e79716aa03ec992e9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

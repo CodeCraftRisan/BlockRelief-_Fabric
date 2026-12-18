@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2441
+  Victim ID       : 341
+  NID             : 9042ddf23e3cf1c957b835e77423a3a1f3b34ebc0f186fb19ae0a8d5a4b58e18
+  Account Holder  : Nasima Khatun
+  Account Number  : ACC00341
+  MFS Linked      : MFS-P00492
+  Mobile          : +88012
+
+  Amount Paid     : 1,657.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa655d2804455e737c4d270f42e80918a391dbf1c08fc18851c62ef347531b0ab
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

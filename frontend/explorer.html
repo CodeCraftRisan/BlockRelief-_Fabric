@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlockRelief — Public Explorer | Hyperledger Fabric</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Monsoon Ledger shell — identical to index_fabric.html ===== */
+  :root {
+    --ink:#0c2226; --ink-2:#122f34; --ink-3:#173a40;
+    --line:#28494c; --line-soft:#1c3a3e;
+    --paper:#eef1e6; --muted:#9bb2ac; --faint:#5f7d78;
+    --gold:#caa04a; --gold-soft:rgba(202,160,74,.14);
+    --river:#3f9c93; --river-soft:rgba(63,156,147,.14);
+    --rust:#b1573c; --rust-soft:rgba(177,87,60,.16);
+    --verified:#5da77c; --verified-soft:rgba(93,167,124,.14);
+    --indigo:#7683b0;
+    --font-display:'Noto Serif Bengali','Fraunces',Georgia,serif;
+    --font-body:'Hind Siliguri','Inter',system-ui,sans-serif;
+    --font-mono:'JetBrains Mono','Noto Sans Mono',monospace;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family:var(--font-body); background:var(--ink); color:var(--paper);
+    min-height:100vh; line-height:1.65; font-size:15px;
+    background-image:
+      radial-gradient(circle at 12% -8%, rgba(63,156,147,.10), transparent 40%),
+      radial-gradient(circle at 92% 6%, rgba(202,160,74,.08), transparent 38%),
+      linear-gradient(180deg, var(--ink) 0%, #0a1c1f 100%);
+    position:relative;
+  }
+  body::before {
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  }
+  ::selection { background:var(--gold-soft); color:var(--paper); }
+  h1,h2,h3,h4 { font-family:var(--font-display); font-weight:700; letter-spacing:.1px; }
+  ::-webkit-scrollbar{width:10px;height:10px;} ::-webkit-scrollbar-track{background:var(--ink-2);}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;}
+  a, button { font-family:inherit; }
+  button:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+
+  .lg-topbar { background:rgba(12,34,38,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:14px 28px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; gap:16px; }
+  .lg-brand { display:flex; align-items:center; gap:11px; text-decoration:none; color:inherit; }
+  .lg-seal-mark { width:34px; height:34px; border-radius:50%; border:1.5px solid var(--gold); display:flex; align-items:center;
+    justify-content:center; flex-shrink:0; background:radial-gradient(circle at 35% 30%, rgba(202,160,74,.18), transparent 70%); }
+  .lg-brand-name { font-family:var(--font-display); font-weight:800; font-size:18.5px; letter-spacing:.2px; line-height:1.1; }
+  .lg-brand-name .dot { color:var(--gold); }
+  .lg-brand-tag { font-family:var(--font-mono); font-size:9.5px; color:var(--muted); letter-spacing:1.6px; text-transform:uppercase; margin-top:2px; }
+  .lg-nav { display:flex; gap:2px; align-items:center; }
+  .lg-tab { background:transparent; border:none; border-bottom:2px solid transparent; color:var(--muted); padding:9px 15px 12px;
+    cursor:pointer; font-weight:600; font-size:13.5px; font-family:var(--font-body); transition:color .18s, border-color .18s;
+    text-decoration:none; display:inline-block; }
+  .lg-tab:hover { color:var(--paper); }
+  .lg-tab.active { color:var(--gold); border-bottom-color:var(--gold); }
+  .lg-container { max-width:1220px; margin:0 auto; padding:26px 24px 10px; position:relative; z-index:1; }
+  .lg-footer { text-align:center; color:var(--faint); font-size:11.5px; padding:34px 0 24px; border-top:1px solid var(--line);
+    margin-top:46px; font-family:var(--font-mono); letter-spacing:.3px; }
+  .lg-footer a { color:var(--gold); text-decoration:underline; }
+  .lg-footer a:hover { color:var(--paper); }
+
+  .lg-section { margin:22px 0; }
+  .lg-section-title { font-size:17px; margin-bottom:5px; }
+  .lg-rule { height:1px; background:linear-gradient(90deg, var(--line), transparent); margin:6px 0 18px; }
+
+  .lg-stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:13px; }
+  .lg-stat { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:16px 17px; }
+  .lg-stat .label { color:var(--faint); font-size:10.5px; text-transform:uppercase; letter-spacing:.7px; font-family:var(--font-mono); }
+  .lg-stat .value { font-size:21px; font-weight:700; margin-top:7px; color:var(--river); font-family:var(--font-mono); }
+  .lg-stat .value.gold{color:var(--gold);} .lg-stat .value.verified{color:var(--verified);} .lg-stat .value.rust{color:var(--rust);} .lg-stat .value.indigo{color:var(--indigo);}
+  .lg-stat .sub { color:var(--faint); font-size:10.5px; margin-top:3px; }
+  .lg-card { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .lg-card h3 { font-size:14.5px; margin-bottom:14px; color:var(--gold); font-family:var(--font-display); display:flex; align-items:center; gap:8px; }
+
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th { text-align:left; color:var(--faint); font-weight:600; padding:9px 10px; border-bottom:1px solid var(--line);
+    font-family:var(--font-mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.4px; }
+  td { padding:9px 10px; border-bottom:1px solid var(--line-soft); }
+  tr:hover td { background:rgba(63,156,147,.05); }
+  .mono { font-family:var(--font-mono); font-size:11px; color:var(--muted); }
+  .lg-pill { padding:2px 10px; border-radius:12px; font-size:10.5px; font-weight:700; font-family:var(--font-mono); }
+  .lg-pill.yes { background:var(--verified-soft); color:var(--verified); }
+  .lg-pill.no { background:var(--rust-soft); color:var(--rust); }
+  .lg-pill.warn { background:rgba(245,180,80,.18); color:#f5b450; }
+  .lg-pill.danger { background:rgba(220,80,90,.18); color:#e05866; }
+  .lg-pill.info { background:rgba(118,131,176,.18); color:var(--indigo); }
+  .lg-table-wrap { max-height:460px; overflow:auto; border-radius:6px; }
+  .empty { color:var(--faint); font-style:italic; padding:20px; text-align:center; font-size:12.5px; }
+  .muted { color:var(--muted); }
+  a.eth { color:var(--gold); text-decoration:underline; }
+  a.eth:hover { color:var(--paper); }
+
+  .lg-btn { border:none; padding:11px 22px; border-radius:8px; cursor:pointer; font-weight:700; font-size:13.5px;
+    font-family:var(--font-body); transition:transform .15s, box-shadow .15s, background .15s; display:inline-flex; align-items:center; gap:8px; text-decoration:none; }
+  .lg-btn.primary { background:var(--gold); color:#1c1204; box-shadow:0 4px 18px rgba(202,160,74,.22); }
+  .lg-btn.primary:hover { transform:translateY(-1px); }
+  .lg-btn.ghost { background:transparent; border:1px solid var(--line); color:var(--paper); }
+  .lg-btn.ghost:hover { border-color:var(--gold); color:var(--gold); }
+  .lg-badge-chain { display:inline-flex; align-items:center; gap:7px; background:var(--verified-soft); color:var(--verified);
+    border:1px solid rgba(93,167,124,.35); padding:5px 13px; border-radius:20px; font-size:11px; font-weight:700; font-family:var(--font-mono); }
+  .lg-badge-chain .dotlive { width:6px; height:6px; border-radius:50%; background:var(--verified); animation:lgpulse 1.8s infinite; }
+  @keyframes lgpulse { 0%,100%{opacity:1;} 50%{opacity:.25;} }
+
+  .lg-region-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:13px; }
+  .lg-region { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .lg-region .rname { font-weight:700; font-size:14px; margin-bottom:2px; font-family:var(--font-display); }
+  .lg-region .rinfo { color:var(--faint); font-size:11.5px; margin-bottom:8px; }
+  .lg-progress { height:8px; border-radius:999px; background:var(--ink-3); overflow:hidden; margin-top:8px; border:1px solid var(--line-soft); }
+  .lg-progress-fill { height:100%; border-radius:999px; background:linear-gradient(90deg, var(--river), var(--verified)); transition:width .6s ease; }
+
+  .lg-seal { display:inline-flex; align-items:center; gap:5px; padding:2px 10px 2px 8px; border-radius:20px; font-size:10px;
+    font-weight:700; font-family:var(--font-mono); letter-spacing:.4px; border:1px solid; }
+  .lg-seal::before { content:""; width:6px; height:6px; border-radius:50%; }
+  .lg-seal.high { color:var(--rust); border-color:rgba(177,87,60,.4); background:var(--rust-soft); }
+  .lg-seal.high::before { background:var(--rust); }
+  .lg-seal.med { color:var(--gold); border-color:rgba(202,160,74,.4); background:var(--gold-soft); }
+  .lg-seal.med::before { background:var(--gold); }
+  .lg-seal.low { color:var(--verified); border-color:rgba(93,167,124,.4); background:var(--verified-soft); }
+  .lg-seal.low::before { background:var(--verified); }
+
+  .chart-wrap { position:relative; height:240px; padding:8px 0; }
+  canvas { width:100%; height:100%; }
+
+  @media(max-width:900px){
+    .lg-nav{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="lg-topbar">
+  <a class="lg-brand" href="/">
+    <div class="lg-seal-mark" style="color:var(--gold)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M9 15L15 9"/></svg>
+    </div>
+    <div>
+      <div class="lg-brand-name">BlockRelief<span class="dot">.</span></div>
+      <div class="lg-brand-tag">HYPERLEDGER FABRIC LEDGER</div>
+    </div>
+  </a>
+  <div class="lg-nav">
+    <a class="lg-tab" href="/">হোম</a>
+    <a class="lg-tab" href="dashboard_v2.html">Region Dashboard</a>
+    <a class="lg-tab" href="multi_sig_admin.html">Multi-Sig Admin</a>
+    <a class="lg-tab active" href="explorer.html">Public Explorer</a>
+  </div>
+  <span class="lg-badge-chain"><span class="dotlive"></span>LIVE</span>
+</div>
+
+<div class="lg-container">
+  <!-- Page header -->
+  <div class="lg-section" style="margin-top:6px;">
+    <h1 style="font-size:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+      <span style="display:flex;align-items:center;gap:9px;">
+        <span style="color:var(--gold)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        </span>
+        Public Explorer
+      </span>
+      <button class="lg-btn ghost" onclick="load()" style="padding:8px 16px;font-size:12.5px;">↻ Refresh</button>
+    </h1>
+    <div class="lg-section-sub">দান, অঞ্চল ও multi-sig পেমেন্ট প্রস্তাব — সরাসরি Fabric লেজার থেকে</div>
+    <div class="lg-rule"></div>
+  </div>
+
+  <div class="lg-card">
+    <h3>Contract Statistics</h3>
+    <div class="lg-stat-grid" id="stats-grid"></div>
+  </div>
+
+  <div class="lg-card">
+    <h3>Donations Over Time</h3>
+    <div class="chart-wrap"><canvas id="ts-chart"></canvas></div>
+  </div>
+
+  <div class="lg-card">
+    <h3>Recent Donations (Live)</h3>
+    <div id="donations-wrap"></div>
+  </div>
+
+  <div class="lg-card">
+    <h3>Active Regions</h3>
+    <div class="lg-region-grid" id="regions-grid"></div>
+  </div>
+
+  <div class="lg-card" style="margin-bottom:0;">
+    <h3>Pending Multi-Sig Payment Proposals</h3>
+    <div id="proposals-wrap"></div>
+  </div>
+</div>
+
+<div class="lg-footer">
+  BlockRelief · Hyperledger Fabric ledger + Ethereum proof anchoring ·
+  <a href="https://sepolia.etherscan.io" target="_blank" rel="noreferrer">Sepolia Etherscan ↗</a>
+</div>
+
+<script>
+const API = "http://127.0.0.1:5001";
+
+async function load() {
+  document.getElementById('stats-grid').innerHTML = '<div class="empty">Loading…</div>';
+  document.getElementById('donations-wrap').innerHTML = '<div class="empty">Loading…</div>';
+  document.getElementById('regions-grid').innerHTML = '<div class="empty">Loading…</div>';
+  document.getElementById('proposals-wrap').innerHTML = '<div class="empty">Loading…</div>';
+
+  try {
+    const data = await (await fetch(API + '/api/explorer')).json();
+    renderStats(data.contract_stats || {});
+    renderDonations(data.donations || []);
+    renderRegions(data.regions || []);
+    renderProposals(data.pending_proposals || []);
+  } catch (e) {
+  document.getElementById('stats-grid').innerHTML =
+    '<div class="empty">Failed to load: ' + e.message + ' — is the API running on ' + API + '?</div>';
+  // FIX: also clear the other placeholders so they never sit on 'Loading…'
+  document.getElementById('donations-wrap').innerHTML = '<div class="empty">Failed to load</div>';
+  document.getElementById('regions-grid').innerHTML = '<div class="empty">Failed to load</div>';
+  document.getElementById('proposals-wrap').innerHTML = '<div class="empty">Failed to load</div>';
+  return;
+  }
+
+  try {
+    const ts = await (await fetch(API + '/api/timeseries')).json();
+    drawChart(ts);
+  } catch (e) {
+    document.getElementById('ts-chart').getContext('2d').clearRect(0,0,9999,9999);
+  }
+}
+
+function renderStats(s) {
+  const items = [
+    {l: 'Target Fund',       v: '৳ ' + Math.round(s.targetFundBDT || 0).toLocaleString('en-IN'), cls: ''},
+    {l: 'Total Donated',     v: '৳ ' + Math.round(s.totalDonatedBDT || 0).toLocaleString('en-IN'), cls: 'verified'},
+    {l: 'Victims On-Chain',  v: s.victimCount || 0, cls: 'gold'},
+    {l: 'Reserve Pool',      v: '৳ ' + Math.round(s.reservePool || 0).toLocaleString('en-IN'), cls: 'gold'},
+    {l: 'Total Distributed', v: '৳ ' + Math.round(s.totalDistributed || 0).toLocaleString('en-IN'), cls: 'verified'},
+    {l: 'Finalized',         v: s.finalized ? 'YES' : 'NO', cls: s.finalized ? 'verified' : 'rust'},
+  ];
+  document.getElementById('stats-grid').innerHTML = items.map(it =>
+    `<div class="lg-stat"><div class="label">${it.l}</div><div class="value ${it.cls}">${it.v}</div></div>`
+  ).join('');
+}
+
+function renderDonations(rows) {
+  const w = document.getElementById('donations-wrap');
+  if (rows.length === 0) {
+    w.innerHTML = '<div class="empty">No donations yet</div>';
+    return;
+  }
+  let html = '<div class="lg-table-wrap"><table><thead><tr><th>Tx Hash</th><th>Donation ID</th><th>Amount</th><th>Method</th><th>Time</th><th>Ethereum Proof</th></tr></thead><tbody>';
+  rows.forEach(d => {
+    const ethCell = d.etherscan_url
+      ? `<a class="eth" href="${d.etherscan_url}" target="_blank" rel="noreferrer">View ↗</a>`
+      // FIX: older donation rows only carry the raw Ethereum tx hash
+      // ("EthereumProof"/eth_tx) and no Etherscan URL — they used to render
+      // as '—' even though a proof exists. Fall back to a direct Etherscan link.
+      : (d.eth_tx
+        ? `<a class="eth" href="https://sepolia.etherscan.io/tx/${d.eth_tx}" target="_blank" rel="noreferrer">${String(d.eth_tx).substring(0,10)}… ↗</a>`
+        : '<span class="muted">—</span>');
+    html += `<tr>
+      <td class="mono">${(d.tx_hash||'').substring(0,20)}…</td>
+      <td class="mono">${d.donation_id||''}</td>
+      <td class="mono" style="color:var(--verified);font-weight:700;">৳${(d.amount_bdt||0).toLocaleString('en-IN')}</td>
+      <td>${d.method||''}</td>
+      <td class="mono">${d.timestamp||''}</td>
+      <td>${ethCell}</td>
+    </tr>`;
+  });
+  html += '</tbody></table></div>';
+  w.innerHTML = html;
+}
+
+function renderRegions(rows) {
+  const g = document.getElementById('regions-grid');
+  if (rows.length === 0) {
+    g.innerHTML = '<div class="empty">No regions configured yet</div>';
+    return;
+  }
+  g.innerHTML = rows.map(r => {
+    const pct = r.targetFundBDT > 0 ? Math.round((r.totalDonatedBDT / r.targetFundBDT) * 100) : 0;
+    const seal = r.distributed
+      ? '<span class="lg-seal low">DISTRIBUTED</span>'
+      : (pct >= 100 ? '<span class="lg-seal med">READY</span>' : '<span class="lg-seal high">COLLECTING</span>');
+    return `<div class="lg-region">
+      <div class="rname">${r.regionID}</div>
+      <div class="rinfo">Donated ৳${Math.round(r.totalDonatedBDT||0).toLocaleString('en-IN')} / ৳${Math.round(r.targetFundBDT||0).toLocaleString('en-IN')}</div>
+      <div class="mono" style="margin-bottom:6px;">Victims: ${r.victimCount||0}</div>
+      <div class="lg-progress"><div class="lg-progress-fill" style="width:${Math.min(100,pct)}%"></div></div>
+      <div style="margin-top:8px;">${seal}</div>
+    </div>`;
+  }).join('');
+}
+
+function renderProposals(rows) {
+  const w = document.getElementById('proposals-wrap');
+  if (rows.length === 0) {
+    w.innerHTML = '<div class="empty">No pending proposals</div>';
+    return;
+  }
+  let html = '<div class="lg-table-wrap"><table><thead><tr><th>Proposal ID</th><th>Victim</th><th>Region</th><th>Amount</th><th>Status</th><th>Approvals (2-of-3)</th></tr></thead><tbody>';
+  rows.forEach(p => {
+    const st = (p.status||'PENDING').toUpperCase();
+    const stCls = st === 'APPROVED' ? 'yes' : (st === 'REJECTED' ? 'danger' : 'warn');
+    html += `<tr>
+      <td class="mono">${p.proposalID||''}</td>
+      <td class="mono">${p.victimID||''}</td>
+      <td class="mono">${p.regionID||''}</td>
+      <td class="mono" style="color:var(--gold);font-weight:700;">৳${Math.round(p.amountBDT||0).toLocaleString('en-IN')}</td>
+      <td><span class="lg-pill ${stCls}">${st}</span></td>
+      <td class="mono">${p.approvalCount||0}/3</td>
+    </tr>`;
+  });
+  html += '</tbody></table></div>';
+  w.innerHTML = html;
+}
+
+function drawChart(ts) {
+  const canvas = document.getElementById('ts-chart');
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const W = canvas.clientWidth, H = canvas.clientHeight;
+  canvas.width = W * dpr; canvas.height = H * dpr; ctx.scale(dpr, dpr);
+
+  ctx.clearRect(0,0,W,H);
+  if (!ts.labels || ts.labels.length === 0) {
+    ctx.fillStyle = '#5f7d78'; ctx.font = '13px Hind Siliguri';
+    ctx.fillText('No donation data yet', 12, 24);
+    return;
+  }
+  const padL = 50, padB = 32, padT = 12, padR = 14;
+  const innerW = W - padL - padR, innerH = H - padT - padB;
+  const maxV = Math.max(...ts.totals_bdt, 1);
+  const stepX = innerW / Math.max(ts.labels.length - 1, 1);
+
+  // axes
+  ctx.strokeStyle = '#28494c'; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(padL, padT); ctx.lineTo(padL, padT + innerH);
+  ctx.lineTo(padL + innerW, padT + innerH); ctx.stroke();
+
+  // grid lines
+  ctx.fillStyle = '#5f7d78'; ctx.font = '10px JetBrains Mono';
+  for (let i = 0; i <= 4; i++) {
+    const y = padT + innerH - (innerH * i / 4);
+    const val = (maxV * i / 4);
+    ctx.strokeStyle = 'rgba(40,73,76,.5)';
+    ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + innerW, y); ctx.stroke();
+    ctx.fillText(Math.round(val).toLocaleString('en-IN'), 4, y + 3);
+  }
+
+  // line
+  ctx.strokeStyle = '#5da77c'; ctx.lineWidth = 2;
+  ctx.beginPath();
+  ts.totals_bdt.forEach((v, i) => {
+    const x = padL + i * stepX;
+    const y = padT + innerH - (v / maxV) * innerH;
+    i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+  });
+  ctx.stroke();
+
+  // fill area
+  ctx.lineTo(padL + (ts.totals_bdt.length-1) * stepX, padT + innerH);
+  ctx.lineTo(padL, padT + innerH); ctx.closePath();
+  ctx.fillStyle = 'rgba(93,167,124,.18)'; ctx.fill();
+
+  // points + labels
+  ctx.fillStyle = '#caa04a';
+  ts.labels.forEach((lab, i) => {
+    const x = padL + i * stepX;
+    const y = padT + innerH - (ts.totals_bdt[i] / maxV) * innerH;
+    ctx.beginPath(); ctx.arc(x, y, 3, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#5f7d78'; ctx.font = '10px JetBrains Mono';
+    ctx.fillText(lab.substring(5), x - 14, padT + innerH + 14);
+    ctx.fillStyle = '#caa04a';
+  });
+}
+
+window.addEventListener('DOMContentLoaded', load);
+setInterval(load, 20000);
+</script>
+</body>
+</html>

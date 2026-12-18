@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1568
+  Victim ID       : V1198
+  NID             : 8b21e12fbb6efea84c6ddf9faff334f01e60b4b4aaaeb6e50c378a6b19146796
+  Account Holder  : Rasel Mondal
+  Account Number  : ACC01198
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 507.88 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x59ba7cd0a28fdbd13ff1754601ba9555be33e459372310cf90e009df8856c96b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

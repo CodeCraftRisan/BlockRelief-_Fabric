@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1892
+  Victim ID       : V1527
+  NID             : c32ce6be9bcb6486edb091f36d9304ab9b4c8571fa4b6a0b7d5e702c91ce6c1d
+  Account Holder  : Naim Biswas
+  Account Number  : ACC01527
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 305.75 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9b08fe33113781571ec9423a45f1052e45819566701495569092cc2562b5e5a2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

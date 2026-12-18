@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2019
+  Victim ID       : V1661
+  NID             : 94ec6e8b1cf8178afe238bf52710b639213a8563672a28936f27f4658b7c1f5c
+  Account Holder  : Momena Kabir
+  Account Number  : ACC01661
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 205.81 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x14faf9b4c858f80b716d7dee4fb854a97875c7b0c6d1eff24feeb5ee1c4dc207
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

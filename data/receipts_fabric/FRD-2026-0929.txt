@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0929
+  Victim ID       : V530
+  NID             : 6d4daf3eea1472dd1d10a7c053075f84562991e81edcda9cec852dca137d166c
+  Account Holder  : Ayesha Uddin
+  Account Number  : ACC00530
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 459.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0c026bd43daee59770ee58fe08adf12cdec7328bd156625c20b5e0b7d73e8255
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2312
+  Victim ID       : 212
+  NID             : bf79b03054afddc98fa8a3ab1539ab6efa158cb951a4bbd3dc02990f73caed4e
+  Account Holder  : Hasan Hossain
+  Account Number  : ACC00212
+  MFS Linked      : MFS-P00064
+  Mobile          : +88014
+
+  Amount Paid     : 2,136.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2906aa8d1136af3ad927702cc1f11dc08ea3feb2226dcd95714427f6869ec9bb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

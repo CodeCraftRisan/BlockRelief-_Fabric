@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1200
+  Victim ID       : V814
+  NID             : bc69e001e616ff67ffb9bbfd3f09fe06f840cf827c85bfc03d9fb8b58701651c
+  Account Holder  : Saleha Mondal
+  Account Number  : ACC00814
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 606.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd0f83f1ccbd5f690ec299386252ce7fab439d347bb336565fd4de0808dd10040
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

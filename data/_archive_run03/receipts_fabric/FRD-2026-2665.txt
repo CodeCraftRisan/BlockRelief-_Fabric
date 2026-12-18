@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2665
+  Victim ID       : V145
+  NID             : a92befd540f0e9ed99653a3b700c607f18e2e8b72c71d0e0fcf4010c05acdcd0
+  Account Holder  : Shahnaz Rahman
+  Account Number  : ACC00145
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,278.77 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc83d7c8dba4b7bbdb7fbeb088366fe78b1605852939d47b1e08811ca39fea32c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

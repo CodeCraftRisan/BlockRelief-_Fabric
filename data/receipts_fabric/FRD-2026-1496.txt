@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1496
+  Victim ID       : V1113
+  NID             : 94fb977d265547a9aaf33029f0a75c983744ecff0db5c278bf656fb2504e7fb9
+  Account Holder  : Kamal Biswas
+  Account Number  : ACC01113
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 597.79 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x64b2868d1c031cf6f3000798ed8b6aa256bff57844711f33d8d785ae1cf64d62
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

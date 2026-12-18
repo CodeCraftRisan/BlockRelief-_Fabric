@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2297
+  Victim ID       : V1942
+  NID             : 27c38e8097467b12f7990660e8f2ba3d6af401aaf894443cac37c225934cbb06
+  Account Holder  : Nazrul Biswas
+  Account Number  : ACC01942
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 317.83 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x43b059b5b2ce58b4b3108455e048300e730d737d09d3c3ed18910167797618d7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

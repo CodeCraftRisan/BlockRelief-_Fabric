@@ -1,0 +1,8 @@
+# BlockRelief-Fabric backend requirements
+pandas
+Flask
+Flask-Cors
+numpy
+scikit-learn
+joblib
+web3

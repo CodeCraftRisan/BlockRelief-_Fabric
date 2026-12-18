@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0551
+  Victim ID       : V136
+  NID             : c0d8be1fc34cbb83a569cced0350b79fd9b52d15e6a5867cfb09fb0f8e35e106
+  Account Holder  : Rafi Talukder
+  Account Number  : ACC00136
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 769.86 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xebacf426a9b2f59240f7d1302add990f653179cd31c78c941ad89cfbb75b275e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1379
+  Victim ID       : V995
+  NID             : c425ea4da015531666652061de773b2e25dbf85db9ee2a9f2cb63fa2deabc6a0
+  Account Holder  : Tanvir Das
+  Account Number  : ACC00995
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 526.72 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa20860aabb679006396054be821e3968ba0aef87aa097604cddbccdff52cd0ab
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

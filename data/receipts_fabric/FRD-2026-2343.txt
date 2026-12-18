@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2343
+  Victim ID       : V1995
+  NID             : bdf7df3c997a0499ba433b31848e5415a705228ac48c14414e7de86e8f47aeaf
+  Account Holder  : Sajid Sheikh
+  Account Number  : ACC01995
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 265.98 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xeab4fb2a6c5738a15eaf9c4a3a41a5d80c8c1dc5558f179fba61ce5d3e79b52e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

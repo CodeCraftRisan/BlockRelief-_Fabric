@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2308
+  Victim ID       : V1953
+  NID             : e3b1d777e5d0ba4f351fe122ea7d83eb58bb18f2918c8637eee92fafc0d006ec
+  Account Holder  : Rasel Chowdhury
+  Account Number  : ACC01953
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 197.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x35c4a850080a491c5844adac0af01314291eb4fa7f1bdc559707fbdaeb276568
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

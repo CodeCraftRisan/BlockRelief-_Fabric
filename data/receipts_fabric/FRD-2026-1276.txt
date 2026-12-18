@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1276
+  Victim ID       : V890
+  NID             : d054758cd8942e9a5a86efebcd668de3836c48aefc7c631fbadf5ed8fd9d8e7f
+  Account Holder  : Selina Gazi
+  Account Number  : ACC00890
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 662.05 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x909e37447d271e92f9a75b2533f245b3232d857a29ed5073ea4c2f7f688462ab
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

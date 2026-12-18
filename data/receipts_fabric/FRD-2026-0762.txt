@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0762
+  Victim ID       : V357
+  NID             : ff3a994dd913de3725d173aedd979e4206946fc24e265c792fbebcda303c8571
+  Account Holder  : Sabbir Aktar
+  Account Number  : ACC00357
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 481.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x706384f2508621d2ba7cc1ce184896fc55439b934040598a0733fe75709b59e8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

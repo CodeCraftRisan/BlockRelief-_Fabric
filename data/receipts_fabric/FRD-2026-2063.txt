@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2063
+  Victim ID       : V1705
+  NID             : 1e4ab6cdbb5d6fa3164b4446e33052ed4dface5b955754c8d98b6a0dede0938c
+  Account Holder  : Jalal Talukder
+  Account Number  : ACC01705
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 390.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf0761b30df6518ca1120083a311f3c2c12f7e62524f0cd76e457da378c42fba9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0953
+  Victim ID       : V555
+  NID             : 0f3196cbb0d729fd947ec584b07d90a7236ab0e2c70aef2ef287022f76459f13
+  Account Holder  : Shirin Hossain
+  Account Number  : ACC00555
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 319.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x001b94fa955e7d202f716d1ce022d8d6fc00f294159ed3394c5d268181555177
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

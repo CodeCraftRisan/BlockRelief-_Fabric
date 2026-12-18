@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1967
+  Victim ID       : V1609
+  NID             : 9638be55a037d8ccfdeb34f25375ad1074df052d2d4028bc1c32fafbe6cae057
+  Account Holder  : Shirin Bhuiyan
+  Account Number  : ACC01609
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 416.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf717be872576ab1a3029b19763f5f38b3d27637c78d23e25d2ba021b4f6082e4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

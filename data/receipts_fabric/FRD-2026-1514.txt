@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1514
+  Victim ID       : V1134
+  NID             : 3b7c0893139f0a5e52e3f5fcfb3921f70d87929169c90b647ff1a454e965ad83
+  Account Holder  : Ayesha Gazi
+  Account Number  : ACC01134
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 498.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x06c07188fd0c2adcc531c8ae4f832a3b15edaf4fdca4ba66946fa29727b66940
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

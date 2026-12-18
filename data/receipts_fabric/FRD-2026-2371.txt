@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2371
+  Victim ID       : V2028
+  NID             : ab417202f72234def8c1e8716abb9ef882bf2c815ba4483bc343f7de3bc9fa88
+  Account Holder  : Milon Khandaker
+  Account Number  : ACC02028
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 279.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:40
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa9177d388e27c6f1b87d2f4f67398dc7d64527666661b412a405daabac37197e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

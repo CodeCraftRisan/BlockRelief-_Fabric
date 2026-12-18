@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1953
+  Victim ID       : V1590
+  NID             : 1b25728b32aa2c79e6bb3f11af98e798130ca7fc997edd2ad3ef464b52c638e3
+  Account Holder  : Nasrin Rahman
+  Account Number  : ACC01590
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 443.31 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb480ef06d9c0143ac18fc873a5d57f1ce620f2bc634a20e8e2a53803f1f93e72
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0506
+  Victim ID       : V088
+  NID             : 1ce7c9f8b630916611b7bd7c9b4c976922323058f2051c3a5382f36b5d6ee671
+  Account Holder  : Naim Biswas
+  Account Number  : ACC00088
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 453.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49766cf8837a5c685be96c2784f03e8104b48be0599b5b929cc8286aefff04b9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

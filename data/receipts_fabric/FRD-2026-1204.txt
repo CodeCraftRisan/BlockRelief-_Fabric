@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1204
+  Victim ID       : V818
+  NID             : d132137fc2b1b1f5bff98f25a56c8f9b6d8b2f477b1cae27af27adeb15b5be2e
+  Account Holder  : Zahura Aktar
+  Account Number  : ACC00818
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 713.50 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc08141d744b7c03bfde90d5cb6fa9cd10b688ab46d660cbb40e68e4bed3f66d2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

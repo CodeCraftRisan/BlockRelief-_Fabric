@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0552
+  Victim ID       : V137
+  NID             : abc4896779283537d1ade7b7da33e24578e24d40e762654b2d69f18c55ae96ff
+  Account Holder  : Momena Sarker
+  Account Number  : ACC00137
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 463.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x20cb5c001813c02a1cf82c376aa43dfe02a1f3a2c8e9deef2e4f7463d2c61762
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

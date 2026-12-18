@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0720
+  Victim ID       : V312
+  NID             : 540960e080ef78874e349a8aa764f897fb9be388e06cbea425dd3d84c21cf2e3
+  Account Holder  : Mahbub Haque
+  Account Number  : ACC00312
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 744.14 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfd1501ab6310e72e8effb83cc64d1e8b5210fca1d9969c47e18684c87b7ae862
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

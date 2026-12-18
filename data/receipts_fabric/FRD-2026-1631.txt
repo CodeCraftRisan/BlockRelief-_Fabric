@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1631
+  Victim ID       : V1261
+  NID             : d037bcf51d8b82242318f4f5bb398eeaa99ea91147005874a78c0de3aeea4d5a
+  Account Holder  : Fahim Haldar
+  Account Number  : ACC01261
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 329.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x18bcee5bb428b31735950d2bb8c931d61f4a7c1e27579b9dc341515aed5c243f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2282
+  Victim ID       : V1926
+  NID             : 88f7e243dfba13db146644b77b15f3f8419497ffa60e004a7002c0780c5e8a8e
+  Account Holder  : Nargis Gazi
+  Account Number  : ACC01926
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 145.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x87fee3c7e96678dc73d97a59a20506ea309101c6ca02407446df20e37ff0a5d7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

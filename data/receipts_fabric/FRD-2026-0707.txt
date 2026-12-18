@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0707
+  Victim ID       : V299
+  NID             : 256f5d4ff07509fdd43c2afed9f56c002625a67883a059b6d1fabc1669bb7d28
+  Account Holder  : Parvin Sarker
+  Account Number  : ACC00299
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 516.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x50458439cfacca8374707efb6f60d8e2b6b313bb8b0dae40d75450bbf6a7f62b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

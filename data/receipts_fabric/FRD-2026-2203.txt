@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2203
+  Victim ID       : V1847
+  NID             : e2b71a09c8f9e1c57d2e54c52f56da92a20cac3c2fee972799de16819ed539ce
+  Account Holder  : Rahim Das
+  Account Number  : ACC01847
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 241.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x21ceec620dd482786de67943fea829e329758f964e1eb2d05a1a89bfeb78081d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

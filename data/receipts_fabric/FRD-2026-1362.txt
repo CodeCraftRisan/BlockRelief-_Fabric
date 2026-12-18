@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1362
+  Victim ID       : V977
+  NID             : e107247f3b4847bd5b1e4aa0ec22e1398b38e9a141834ac05018d37d41fdedbf
+  Account Holder  : Hasan Khan
+  Account Number  : ACC00977
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 376.10 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3cb87b8edeaadab155f1b16bd377e05a093c0624206cf24560507fd16af2677c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

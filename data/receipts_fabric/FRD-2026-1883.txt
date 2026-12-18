@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1883
+  Victim ID       : V1518
+  NID             : 618ac5dec071cac28a39c7c072fb051913af017439d2c1f97359c1c2a4cf7248
+  Account Holder  : Milon Khan
+  Account Number  : ACC01518
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 331.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb4468b0550ebaa392811c6ff28156c104e22afc8e9c9eaa2bbe9c3372b983943
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

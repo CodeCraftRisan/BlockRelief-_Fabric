@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1193
+  Victim ID       : V807
+  NID             : c2e5779fd095ba0ffdfbe837b9e1af89dbbb23160cf59ee928ea10dd0462c68a
+  Account Holder  : Mahbub Molla
+  Account Number  : ACC00807
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 578.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc4c6a798452f4933c352b308f44beec42c36ecfdb8cfe549182453594acfd99a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

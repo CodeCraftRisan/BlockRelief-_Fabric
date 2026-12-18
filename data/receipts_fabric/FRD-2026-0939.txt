@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0939
+  Victim ID       : V540
+  NID             : 3889509ad2583939dc09a766aa0b87ceac2bfd8eee69b74b23095cd3e4a50a7e
+  Account Holder  : Shahin Hossain
+  Account Number  : ACC00540
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 531.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x32d2a92b5b5df91d32070b6f78e54e193e7e1b49dff243a22feb2d919cabf7ca
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

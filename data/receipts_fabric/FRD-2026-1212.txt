@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1212
+  Victim ID       : V826
+  NID             : 5a6e5e44b67b756fe545a1f9a72abf122269bbd8ed20c8bc05365a03aae47a62
+  Account Holder  : Rekha Hossain
+  Account Number  : ACC00826
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 634.57 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x13bc611492bd428d4339577e71f567703e3f36bc0605d02fa99196d1ce8b0d16
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

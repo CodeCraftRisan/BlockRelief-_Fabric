@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0721
+  Victim ID       : V313
+  NID             : 2f10a9362797cd01f5d2c86d063acd2cacba890a57bb0d81c782272c9bd59bba
+  Account Holder  : Momena Molla
+  Account Number  : ACC00313
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 653.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdc3d37de7c07338ac441210289e5c522b281f28bf4cc6e0d9f5b26c4ed89cd6b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

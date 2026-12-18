@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0749
+  Victim ID       : V344
+  NID             : 9855b56bbb835be1f28e9ac4ce00b51ad296264f6604471a6794b4755d624ffd
+  Account Holder  : Imran Gazi
+  Account Number  : ACC00344
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 330.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x89c96ca5ade37a80cedd71143a63745d84d1a6c340f6ab286a652c448f9a66cf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

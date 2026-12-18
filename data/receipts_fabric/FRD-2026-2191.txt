@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2191
+  Victim ID       : V1835
+  NID             : 63abde89ffa49085e40a37dae469a48e1ca48165ac51a363e93f63a55b4c49ae
+  Account Holder  : Khadija Uddin
+  Account Number  : ACC01835
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 319.10 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc5c5dd2fd545d4662c0924b2e561e3488b74174b62771416882765d9df220fe4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

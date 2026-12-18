@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1455
+  Victim ID       : V1071
+  NID             : 2aa67be04a7be3d4d1dd8ed81575bf1229ee2ae2f041c3e79ce13e92b369c48c
+  Account Holder  : Rakib Hossain
+  Account Number  : ACC01071
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 509.14 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x00fbfc08e6e1e3bae32e598f8f87d80088de28d3c25f477c6b739f78e56fed6d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

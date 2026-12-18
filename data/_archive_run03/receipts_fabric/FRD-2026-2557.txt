@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2557
+  Victim ID       : V037
+  NID             : 84061bdf76be92b3e5cda033a6818e048b0cd7f7eeafbad022b3092a316a5435
+  Account Holder  : Imran Haque
+  Account Number  : ACC00037
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,876.80 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe2ec6eed2a2eb22842a29579768db860d7eeebb1a54172fecf77a78613ef0149
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

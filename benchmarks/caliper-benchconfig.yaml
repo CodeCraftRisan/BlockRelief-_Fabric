@@ -1,0 +1,64 @@
+# BlockRelief Caliper benchmark config
+#
+# FIXES (Q1 review C4):
+#   - `${.workerNum}` / `${.txNumber}` are NOT valid Caliper template
+#     variables → replaced with the documented `${.workerIndex}` /
+#     `${.txIndex}`, so every tx gets a unique victim/identity.
+#   - ApprovePayment / ExecutePayment rounds referenced
+#     `${.prevRound.txNumber}` (undefined → Caliper throws) and a single
+#     hard-coded proposalID (every tx after the first fails: "already
+#     approved"/"not pending"). Proposal IDs are generated on-chain
+#     (PAY-<victim>-<unix>), so the peer-driven harness
+#     `benchmarks/harness/multisig_harness.py` is the supported way to
+#     benchmark the multi-sig flow (see runs/benchmarks/R5_*.json).
+#
+# NOTE (C4, honest): Caliper has never produced official numbers for this
+# project yet — the values in runs/ come from the harness above.
+
+test:
+  name: BlockRelief Performance Benchmark
+  description: Benchmark for Hyperledger Fabric disaster relief chaincode
+  workers:
+    type: fixed
+    number: 10
+  rounds:
+    - label: RegisterVictim
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 50
+      arguments:
+        victimID: "victim-${.workerIndex}-${.txIndex}"
+        regionID: "SYLHET"
+        identityHash: "hash-${.workerIndex}-${.txIndex}"
+        name: "Victim ${.workerIndex}-${.txIndex}"
+        score: 75.5
+        allocatedAmountBDT: 3500.00
+        fraudStatus: "VALID"
+    - label: DonateToRegion
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      arguments:
+        regionID: "SYLHET"
+        amountBDT: 500.00
+    - label: ProposeVictimPayment
+      txNumber: 200
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 20
+      # Propose for distinct victims registered by worker 0 in round 1
+      # (500 registered >= 200 proposed). Each proposal ID is derived
+      # on-chain from the victim + timestamp, so proposals never collide.
+      arguments:
+        victimID: "victim-0-${.txIndex}"
+        amountBDT: 3000.00
+
+monitor:
+  type:
+    - type: csv
+    - type: prometheus

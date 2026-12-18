@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1836
+  Victim ID       : 156
+  NID             : 288ea94f9e5cb0e91ef6299f749197a3a916492030219d9fe4a64a237a8944d5
+  Account Holder  : Rokeya Khatun
+  Account Number  : ACC00156
+  MFS Linked      : MFS-P00054
+  Mobile          : +88014
+
+  Amount Paid     : 2,286.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6e25a22556edd50c542a1386ccce47e37c97e882d463723d677ea0ff97772d91
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

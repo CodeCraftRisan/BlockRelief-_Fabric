@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2259
+  Victim ID       : V1903
+  NID             : db713bc812223b7d64dc1388e1ec271d73ac4fef765e3736cc12e58e1e7c946a
+  Account Holder  : Tarek Sheikh
+  Account Number  : ACC01903
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 186.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa8b2bd7cec63f7c39339c7d55c8a6b20fe316e087ab86fdcecdcbe57860fa516
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

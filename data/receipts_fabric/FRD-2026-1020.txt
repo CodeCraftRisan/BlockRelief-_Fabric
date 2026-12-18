@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1020
+  Victim ID       : V625
+  NID             : 9926f62ef4d92ad72c0ea36a8c8ef119469611215e4bd150ca8c118f60888cc1
+  Account Holder  : Jalal Haque
+  Account Number  : ACC00625
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 581.67 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x526bda92e600a1669d320d52935e284f86a57732af281e71671c107572005e2f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

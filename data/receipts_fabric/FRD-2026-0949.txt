@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0949
+  Victim ID       : V551
+  NID             : ec0335516cadc4060565ac1513c8b47978a9b37e7ce59697fd8ee0505c123830
+  Account Holder  : Imran Molla
+  Account Number  : ACC00551
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 485.28 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xed9074608332b6ec9244b2e63585a1524c6d24e69271d84c62e890df283d5ecb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

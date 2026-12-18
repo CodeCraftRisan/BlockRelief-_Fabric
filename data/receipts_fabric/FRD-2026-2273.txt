@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2273
+  Victim ID       : V1917
+  NID             : ca16f418705d0982768aea143c15f4eff38b501c27ff49db77b4e72dfd65c104
+  Account Holder  : Nazrul Bhuiyan
+  Account Number  : ACC01917
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 232.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb030aa6f8a21c889a2f1580cae760fbf6d98df02ed3ea463b8a2d2d014a8795d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

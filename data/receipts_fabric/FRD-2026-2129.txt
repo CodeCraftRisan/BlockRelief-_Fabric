@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2129
+  Victim ID       : V1771
+  NID             : 8c27871d96825a9c7680154459af4cd65ce30aa4d639583b4ca25b187fbba3a1
+  Account Holder  : Parvin Uddin
+  Account Number  : ACC01771
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 249.03 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4420dfb6dcbe216a6449f3c11e20f87f00640e5590bf00d2f1da7842208d76d1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

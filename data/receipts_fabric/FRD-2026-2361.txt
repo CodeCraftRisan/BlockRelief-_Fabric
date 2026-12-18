@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2361
+  Victim ID       : V2018
+  NID             : 23c998d8636a4545ca6c7568cd2011424831393891aa7a5e82c18c74ad3da447
+  Account Holder  : Roksana Khandaker
+  Account Number  : ACC02018
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 279.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1da2cda8968c9e2191abdf7859a7ad5217e3dd0f6f57ccb052ff2e26ac6b2c6b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

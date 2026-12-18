@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0674
+  Victim ID       : V265
+  NID             : 7b4e14a91f8283bfd0d1ce6499d4bd7808e5618416953da50ef6584b356ce411
+  Account Holder  : Momena Bhuiyan
+  Account Number  : ACC00265
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 366.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49e094644420f9d8e0f308bed6ec4552d4172fb7bdf784d7bafb276475314d80
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

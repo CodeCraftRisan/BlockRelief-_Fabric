@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2295
+  Victim ID       : V1940
+  NID             : f48191f17afc5ed8e5388983c572834822324990f7fbe499629b9c9fd5370233
+  Account Holder  : Shahnaz Sheikh
+  Account Number  : ACC01940
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 274.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x629fe3c256e20c4d5704703d8efa02c4c8a9b7d8d827196594da628948c9e9d5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1523
+  Victim ID       : V1143
+  NID             : 0442d8c41a3bd32ae4158e78acfa0734b5b91666e8bbdb8f6a29995343489826
+  Account Holder  : Hasan Kabir
+  Account Number  : ACC01143
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 230.31 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2bf23a5a13c5ced8bfb62a6a36e8c23f965237f59e995e0b386777ae7f75708d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

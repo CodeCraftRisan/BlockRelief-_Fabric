@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0100
+  Victim ID       : V101
+  NID             : 942ec691a3e41c6541cffdc97ed2f9f61617413b0e7dd0224bf368d015e2b118
+  Account Holder  : Rasel Islam
+  Account Number  : ACC00101
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,563.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x19f163e8abc349d74bb8dfbff04de71a13a7fc96dbb16d60e4ea7c728f59a5fc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

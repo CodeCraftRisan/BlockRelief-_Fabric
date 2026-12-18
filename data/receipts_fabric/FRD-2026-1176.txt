@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1176
+  Victim ID       : V785
+  NID             : a288bc6a9545e43b561bddf1c8fbc15c71661a3c68fc75ad3ef8ceb2aa7ee9bf
+  Account Holder  : Sajid Kabir
+  Account Number  : ACC00785
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 368.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9c08768cede0f8368385256e057540c64be4b99e3b082f8af3ff538d081f3ad0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

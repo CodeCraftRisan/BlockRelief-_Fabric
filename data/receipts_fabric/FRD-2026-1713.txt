@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1713
+  Victim ID       : V1346
+  NID             : b2ea87de553792f67633e5df1d938eed4e59f0ca31c846a49e3c70ec7508a610
+  Account Holder  : Jahangir Sarker
+  Account Number  : ACC01346
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 336.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf0121df49b9be7ead0f2a1d5c19c1851a2533bd9b33c86f6303fd24ae3136b42
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

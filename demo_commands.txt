@@ -1,0 +1,112 @@
+============================================================
+  BLOCKRELIEF - SUPERVISOR DEMO COMMANDS (Cheat Sheet)
+  Use this file during the demo - copy & paste commands.
+============================================================
+
+------------------------------------------------------------
+STEP 0 : BEFORE DEMO (15 min before supervisor arrives)
+------------------------------------------------------------
+# 1. Docker Desktop চালু করো (browser থেকে)
+# 2. VS Code খোলো:  File > Open Folder > E:\BlockRelief-Fabric
+# 3. VS Code Terminal-এ (Ctrl+`) এই command চালাও:
+
+powershell -ExecutionPolicy Bypass -File demo_setup.ps1
+
+# 4. Browser-এ dashboard খোলো:
+explorer "E:\BlockRelief-Fabric\frontend\index_fabric.html"
+
+# EXPECT: Landing page-এ "420" এবং "৳800,000" দেখাবে
+============================================================
+
+------------------------------------------------------------
+STEP 1 : PROVE IT IS HYPERLEDGER FABRIC
+------------------------------------------------------------
+# VS Code terminal-এ:
+docker ps
+# Output: peer0.org1 / peer0.org2 / orderer (hyperledger/fabric-*)
+
+# blockrelief.go file দেখাও (Explorer থেকে click)
+# বলো: "এটা Go ভাষায় লেখা Fabric chaincode, Solidity না"
+
+# Endorsement policy (Approvals দেখাবে):
+wsl -d Ubuntu -- bash -c "cd /root/fabric-samples/test-network && export PATH=/root/fabric-samples/bin:/usr/bin:/bin && export FABRIC_CFG_PATH=/root/fabric-samples/config && export CORE_PEER_LOCALMSPID=Org1MSP && export CORE_PEER_TLS_ENABLED=true && export CORE_PEER_ADDRESS=localhost:7051 && export CORE_PEER_MSPCONFIGPATH=/root/fabric-samples/test-network/organizations/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp && export CORE_PEER_TLS_ROOTCERT_FILE=/root/fabric-samples/test-network/organizations/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt && peer lifecycle chaincode querycommitted --channelID mychannel --name blockrelief --cafile /root/fabric-samples/test-network/organizations/ordererOrganizations/example.com/tlsca/tlsca.example.com-cert.pem"
+# EXPECT: Approvals: [Org1MSP: true, Org2MSP: true]
+============================================================
+
+------------------------------------------------------------
+STEP 2 : ADMIN DASHBOARD (Browser)
+------------------------------------------------------------
+# Browser-এ Admin tab
+# দেখাও: 420 beneficiaries, 80% fund progress, victim list, SMS log
+============================================================
+
+------------------------------------------------------------
+STEP 3 : RECIPIENT LOOKUP (Browser)
+------------------------------------------------------------
+# Recipient tab -> id "1" -> Search
+# দেখাও: score 82.32, allocated 3756, paid NO
+============================================================
+
+------------------------------------------------------------
+STEP 4 : LIVE DONATION (Browser - Donor tab)
+------------------------------------------------------------
+# Amount: 50000, Method: bKash, Mobile: 01712345678
+# Send OTP -> OTP দেখাবে -> লিখো -> Confirm Donation
+# Admin tab-এ গিয়ে দেখাও: donated 850,000 (আগের 800,000 + 50,000)
+============================================================
+
+------------------------------------------------------------
+STEP 5 : REACH TARGET (VS Code terminal)
+------------------------------------------------------------
+cd E:\BlockRelief-Fabric
+python -c "import sys; sys.path.insert(0, r'backend'); import fabric_stats; print(fabric_stats.invoke('Donate','150000.00'))"
+# EXPECT: (True, 'SUCCESS')  -> এখন total 1,000,000 = 100%
+# Browser-এ Admin tab দেখাও: Fund Progress 100%
+============================================================
+
+------------------------------------------------------------
+STEP 6 : DISTRIBUTE (Browser - Admin tab)
+------------------------------------------------------------
+# "⚡ Finalize Distribution" click
+# Login: admin / blockrelief2026
+# আবার click -> "Distribution finalized"
+# দেখাবে: Reserve Pool 100,000
+============================================================
+
+------------------------------------------------------------
+STEP 7 : PAYMENT PROOF ON-CHAIN (VS Code terminal)
+------------------------------------------------------------
+cd E:\BlockRelief-Fabric
+python backend/fabric_distribute.py
+# EXPECT: On-chain paid records: 420, failures: 0
+
+# Browser-এ Recipient -> "1" -> এখন দেখাবে:
+#   Paid: YES, Relief: 3756, Payment Ref: FRD-2026-xxxx, ReceiptHash: 0x...
+
+# Receipt file দেখাও:
+Get-Content "E:\BlockRelief-Fabric\data\receipts_fabric.csv" | Select-Object -First 3
+
+# Verification script:
+python backend/verify_payment.py
+# EXPECT: MATCH = True, Paid on-chain: 420/420
+============================================================
+
+------------------------------------------------------------
+STEP 8 : EXTRA PROOFS (ঐচ্ছিক)
+------------------------------------------------------------
+# On-chain stats:
+python -c "import sys; sys.path.insert(0, r'backend'); import fabric_stats; print(fabric_stats.get_stats())"
+
+# Admin-protected sms_log (token ছাড়া 401):
+Invoke-RestMethod -Uri "http://127.0.0.1:5001/api/sms_log" -TimeoutSec 10
+# EXPECT: 401 error
+============================================================
+
+------------------------------------------------------------
+ADMIN LOGIN INFO (demo only)
+------------------------------------------------------------
+Username: admin
+Password: blockrelief2026
+(এইটা শুধু demo-র জন্য। env variable দিয়ে বদলানো যায়:
+ BLOCKRELIEF_ADMIN_USERNAME / BLOCKRELIEF_ADMIN_PASSWORD)
+============================================================

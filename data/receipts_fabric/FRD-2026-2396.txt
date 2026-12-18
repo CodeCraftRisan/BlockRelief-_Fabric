@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2396
+  Victim ID       : V2053
+  NID             : 70c233934ade51a33d342a799794bcc21735bd03611407f1c05c5bf6aca872a6
+  Account Holder  : Rakib Islam
+  Account Number  : ACC02053
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 207.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc68dc282043b7dcf8004f6308227fd0754c7eda8ec018eab3dfa7639d934bde9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

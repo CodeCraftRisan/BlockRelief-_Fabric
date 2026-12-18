@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0771
+  Victim ID       : V368
+  NID             : d82f3adef5883ade933b23418097b5bfb9534995fe7660920787eed02aff55e8
+  Account Holder  : Nazrul Haque
+  Account Number  : ACC00368
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 763.99 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf4937564e05d9349fff86fd4cd30e59e7eca63edfebd8ed215030fc6fae2513b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0917
+  Victim ID       : V518
+  NID             : c8abd344a2cc431cf812a1e4e014a57e047eb7fcca153c903fe385c3cbd317b1
+  Account Holder  : Sabina Miah
+  Account Number  : ACC00518
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 522.49 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9f1f70269073dc218edaa0659ec327ef7c08b29f0e14851f3521aeb5308097a5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

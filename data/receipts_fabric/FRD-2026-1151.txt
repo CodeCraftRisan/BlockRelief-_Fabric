@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1151
+  Victim ID       : V758
+  NID             : c1d08721bd4889205b0c0859d01ea434f6921e1ca39e1e008c60d62e0ee011c6
+  Account Holder  : Fahim Talukder
+  Account Number  : ACC00758
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 442.47 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfcdeaecf2c8e0478dc694b1cdfda18765277f6e9e2c2a6b552ab54006cb95ada
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0951
+  Victim ID       : V553
+  NID             : 01256a0b83f7975c0b126f764f6bc5f6138dc6e6c052feb79630a19b5688fdde
+  Account Holder  : Mariam Alam
+  Account Number  : ACC00553
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 676.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8e40a2631a55843f48ee10ec8568fc291b7e86411e9aba673fa5227bcd8b0a6f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

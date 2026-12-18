@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2161
+  Victim ID       : V1803
+  NID             : d45b50c6efa8bb9aad1706733573fec3129d3888b0c03911b88e0043facb78fe
+  Account Holder  : Runa Sarker
+  Account Number  : ACC01803
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 253.28 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xeb8d9e36d490685865157e533dc1aba55c4ad18a4365c9a3a65fc1da9b7cd517
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

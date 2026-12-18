@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0438
+  Victim ID       : V020
+  NID             : 63bd5cf1f3df578f92b7d1f0b34e69ea9065e159beb4bb7d005e59e820d476d8
+  Account Holder  : Salam Haque
+  Account Number  : ACC00020
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 864.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:43:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x81fdc0a16f0464d7e5b015cd1e07cd493695368b181262861e54b8066649f8bf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

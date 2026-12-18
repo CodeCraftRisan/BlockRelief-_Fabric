@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0752
+  Victim ID       : V347
+  NID             : 50fe395568642098401976617bb4970e1df0ff9172b3fdddda846712178e3347
+  Account Holder  : Milon Sheikh
+  Account Number  : ACC00347
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 640.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x08c08a6339cfdf94319816f80c8c7b758601c197a0ca25fadf52d2b56e18a52b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

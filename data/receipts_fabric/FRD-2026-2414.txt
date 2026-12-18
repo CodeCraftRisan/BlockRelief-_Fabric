@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2414
+  Victim ID       : V2071
+  NID             : 1d1976d27337fcb997cd01e314862d9011d998bc81c7f63f306d78812752d135
+  Account Holder  : Ruble Das
+  Account Number  : ACC02071
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 145.41 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x23bc8b2c59735d8ade0b1624027f1d59bd7880ebe20c00e87f5a8745bbc62134
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

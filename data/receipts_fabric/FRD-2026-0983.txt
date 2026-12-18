@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0983
+  Victim ID       : V587
+  NID             : 71092ef759081ff502a3204d7ac29abf6d8eb4e34b927db4b950be2ee44d9c75
+  Account Holder  : Sajid Kabir
+  Account Number  : ACC00587
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 627.36 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2cb223b27676fafa0ca7cd74149dfdc80ad14fedccca4fee7023eb22681078b3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

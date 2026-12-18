@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2398
+  Victim ID       : V2055
+  NID             : f2af1983c0bc2eb425e131c5e7262703ff516019383cfb026d8b7cdc2365caa5
+  Account Holder  : Mahbub Sheikh
+  Account Number  : ACC02055
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 247.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfa43671dbada92530be70737d31460954d22b547759c5879a9df8f1311a2bc52
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

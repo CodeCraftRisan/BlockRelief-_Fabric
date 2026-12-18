@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1088
+  Victim ID       : V694
+  NID             : 7aa4d114cdd2464e526ff203803fda05792d13a01bb6426a76053204f5493cd7
+  Account Holder  : Nargis Haldar
+  Account Number  : ACC00694
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 521.57 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7e9b42b3e3c7c2ebd1b57f2f7ef7b378044799c9cf9ca762d44209ef8859ed71
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

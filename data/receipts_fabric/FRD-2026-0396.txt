@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0396
+  Victim ID       : V397
+  NID             : 78146d8253c6d5b3b368bcc87f585eeb733a169a249171573ec3838754eb5659
+  Account Holder  : Mariam Haldar
+  Account Number  : ACC00397
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,602.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x32e752c38f8fc263f16e8d77e6e1a14fb58ef47c38ce19a8058ad8bbb4d3e63b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

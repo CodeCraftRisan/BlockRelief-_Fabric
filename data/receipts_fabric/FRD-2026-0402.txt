@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0402
+  Victim ID       : V403
+  NID             : 6f032e9174088009c431db0ad2a48af017ee44a6638f3e037a90e3f66f84c593
+  Account Holder  : Jahangir Biswas
+  Account Number  : ACC00403
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,427.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbaa40fc0489b9a57c44451f3f8d562b0806dbcfe5ab8410e177c8ba508083992
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0612
+  Victim ID       : V203
+  NID             : 55fef5e5f53cbacb9c659dd44a603384747b59ec4259b5a9fd440433abbd5fa6
+  Account Holder  : Farida Chowdhury
+  Account Number  : ACC00203
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 611.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc82ff55e37a80461391fd86bffb2981cfc1098f2186af2c9e4df008641ce06dc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0310
+  Victim ID       : V311
+  NID             : dca518aec14d2cd513a5b3fd1d498e371e5b61f67fd9e170b1bf0617cb611178
+  Account Holder  : Rashed Sarker
+  Account Number  : ACC00311
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,748.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfc718a09312b94113b23f4436830610d8b56e968f4a93468cefae13b6aad17c9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

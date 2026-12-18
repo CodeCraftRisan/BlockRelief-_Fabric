@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1732
+  Victim ID       : V1365
+  NID             : d020bfe994ff89e916452d6931b5e3f2fe731ef7c961b4b3c59214dae5aab810
+  Account Holder  : Jahangir Gazi
+  Account Number  : ACC01365
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 349.03 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2770692e78567ddf0b7ac6109a8d28c6a774f18e17516f9ae0ce228e34242faa
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1226
+  Victim ID       : V840
+  NID             : 9bf7d77a802a1e2b4196936f450bdca857a4417268a8d47c509402106b86672b
+  Account Holder  : Karim Talukder
+  Account Number  : ACC00840
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 631.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd59033da95dbca63e1a6f60077c9a6670d78df7d82f9a619f049a954cbd7fa7c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

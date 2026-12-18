@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2608
+  Victim ID       : V088
+  NID             : 1ce7c9f8b630916611b7bd7c9b4c976922323058f2051c3a5382f36b5d6ee671
+  Account Holder  : Khadija Sheikh
+  Account Number  : ACC00088
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,426.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x57308bcb2c18d50fbfa4a8d73f126ce2cf08e7f291d3977963e18daf8a86b905
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0697
+  Victim ID       : V289
+  NID             : a46eb55a0059fec67be62599ab400ac317877df4d6c5e12044f89671030496dd
+  Account Holder  : Rahima Molla
+  Account Number  : ACC00289
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 501.66 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xaaef0ed6fe2eb6703e39dcaa47e3472ad0957265d4e51c53eb5bfea518579403
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

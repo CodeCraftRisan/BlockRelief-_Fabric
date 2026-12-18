@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0862
+  Victim ID       : V463
+  NID             : 527bab570bddd03af83588c3f31b712c1bab389ca9262084f9a325ac9613c415
+  Account Holder  : Anwara Bhuiyan
+  Account Number  : ACC00463
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 502.53 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcba07be82518b90e402f6baee6ce11405178df94c14382fe20d1aebca888c711
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1046
+  Victim ID       : V651
+  NID             : 1c1fedeb2676ed73d941766d5989684102da16de8468b7613f42c8491054ba14
+  Account Holder  : Taslima Khandaker
+  Account Number  : ACC00651
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 260.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x24d0f9fd1d6b346e77ad73fd17a309c4e0473d393efc78be3b5774650da5581e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

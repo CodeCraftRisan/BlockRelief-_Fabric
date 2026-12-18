@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0349
+  Victim ID       : V350
+  NID             : 52cfc4e1f935d8fc09f8661de6a9691f66e7e8f01c31b49577c442d9a0a408ba
+  Account Holder  : Jahangir Talukder
+  Account Number  : ACC00350
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 621.28 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8e47d5a17d963a333b824cfc72cd338bf2bf91a454125cedd67b84d52a4b6e77
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0758
+  Victim ID       : V353
+  NID             : f0103f6a068e4b9040830947bdb819497cda354726f28489cf221ab939272654
+  Account Holder  : Tanvir Haque
+  Account Number  : ACC00353
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 717.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x926de810303f78ea091218936f97bea56dfbeab8a5b2efd70179292a42a65a65
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

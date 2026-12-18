@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2761
+  Victim ID       : V241
+  NID             : 49a1f44c8ce7101815c61063c6ba939d3a61d370f01a241e71b9f935b2f91913
+  Account Holder  : Karim Das
+  Account Number  : ACC00241
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,662.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3b9cbaff8711c68d0257b13a93578b25a483cfd395c0884a21ace98c1b54bb9e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2535
+  Victim ID       : V015
+  NID             : 1e69b3662959d85b7dfd71783163afaa1b7d3886ffc183aab3c496ffbfba430b
+  Account Holder  : Ayesha Haldar
+  Account Number  : ACC00015
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,653.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd9f56f43a93fd33ff92538fd7ca5cb59d8983762d509eb84dbc46d85b7989482
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

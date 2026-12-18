@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0433
+  Victim ID       : V015
+  NID             : 1e69b3662959d85b7dfd71783163afaa1b7d3886ffc183aab3c496ffbfba430b
+  Account Holder  : Runa Mondal
+  Account Number  : ACC00015
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 650.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:43:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8122ec4f77c4b9937360d35fd8da69679f67107f2efbb45c165857c783d2dda8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

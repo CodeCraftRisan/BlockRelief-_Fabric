@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0413
+  Victim ID       : V414
+  NID             : dc5875bfd1cad43d6ccd2250ba1e89ce8b5959a6b2b303fd686f5d406a6dffc4
+  Account Holder  : Saiful Hossain
+  Account Number  : ACC00414
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,230.30 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x71d68a8c05cf2ae58bfabfe820a105ae125141dd2d11cb76b9d7df23206891f0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

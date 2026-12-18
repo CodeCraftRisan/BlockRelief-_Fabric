@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1065
+  Victim ID       : V670
+  NID             : baa73f62336a5583740241671016300af5a2f93c5d593cf38538571bdb26d373
+  Account Holder  : Rafi Bhuiyan
+  Account Number  : ACC00670
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 506.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xba33bacb7e21489c0c83ef23e3aa0c3301ef8fd8dfd1f51adfffab273cf8793e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

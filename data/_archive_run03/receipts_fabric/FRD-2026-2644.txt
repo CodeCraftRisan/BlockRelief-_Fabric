@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2644
+  Victim ID       : V124
+  NID             : 1589618b4a848e5ba4cfe41a7765f63854b90e8e467bc68e4c70caeadc9deff5
+  Account Holder  : Rafi Salim
+  Account Number  : ACC00124
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,655.12 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x81815329be858df216c12f97e7064245309800f48861fe1ff891d7d83a36eec5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2454
+  Victim ID       : V2111
+  NID             : 42db7b7d5d7ccd72f7a950b12a279dc01a3b307ad99149812a047440e9484be1
+  Account Holder  : Milon Haldar
+  Account Number  : ACC02111
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 136.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:54:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x68491e796384eab96f197452969166c8c19cbbd2658a06f4a781f7a0e86be86a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

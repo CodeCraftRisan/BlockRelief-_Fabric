@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0993
+  Victim ID       : V597
+  NID             : 20eb4e776f1e1b58a45fc2bfc07649c2e745d7e0ca37f3e0cf776df94b2bc2a1
+  Account Holder  : Mahbub Khandaker
+  Account Number  : ACC00597
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 465.75 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5607418bd4150c6c79edd24ccc764f965d5fa41ba1bdb8efbaa151e9f4bc882b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1173
+  Victim ID       : V782
+  NID             : 23d92a914dc4dcc1f1f3b389b062edfe22af6b1e21d0431e3bafa52e22cbbf1a
+  Account Holder  : Imran Haldar
+  Account Number  : ACC00782
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 584.53 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe4e73353d557c6d1a5bd0d25145413084a1b9ee68af18c18171d65234b7f52ed
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

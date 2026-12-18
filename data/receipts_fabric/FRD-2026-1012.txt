@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1012
+  Victim ID       : V617
+  NID             : ae0ff0fc3572091f727c03b101ef92c4b77d299159b8f202f7cb17642072257d
+  Account Holder  : Jubayer Das
+  Account Number  : ACC00617
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 564.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2751d5cfa876fd89a669ffc80cc47c1d215f1a617f5f5a62f0d93a217adf97ec
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1188
+  Victim ID       : V798
+  NID             : ebc443d992f278299e64a9574dd43de41833fe7ed1579e830ec71233c698bae7
+  Account Holder  : Hasan Das
+  Account Number  : ACC00798
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 525.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8df51b3df70eca6e531457f45a1208df655038104cb7037805ee386b59daf33a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1439
+  Victim ID       : V1055
+  NID             : 68ea8dbb4da30a7c8f2415d8e434c59ba85af59a0674a76b8f8caa72cb08f40e
+  Account Holder  : Arif Biswas
+  Account Number  : ACC01055
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 474.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc47b3e9fec373671c5952d61ca25496fe708cfd79a71da54dab6c64fdceac044
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

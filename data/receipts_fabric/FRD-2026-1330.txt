@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1330
+  Victim ID       : V944
+  NID             : bc491ae3b4213ca978ce4e7773536eec1dbef6f5dc79a5e9c84898e273dc7d19
+  Account Holder  : Sabbir Talukder
+  Account Number  : ACC00944
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 450.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd80c02ff7137cf57b63fa346e91de4799431b10906616e34884d70304e860034
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

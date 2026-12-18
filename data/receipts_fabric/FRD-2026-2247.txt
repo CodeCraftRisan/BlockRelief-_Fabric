@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2247
+  Victim ID       : V1891
+  NID             : 5f011679ee0406ee57db64b23bf4916840990fdda3f410a8489fe4fe42973ded
+  Account Holder  : Zahura Bhuiyan
+  Account Number  : ACC01891
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 279.46 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xebeed8d079136e12a6bd926c7320a826eae55f1b890181881cd9246b3377162d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

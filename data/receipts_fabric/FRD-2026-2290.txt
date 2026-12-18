@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2290
+  Victim ID       : V1935
+  NID             : d5a9fcb8754e88ce75930da17cc88c85f465b45eadafd06765291ac4b65c397c
+  Account Holder  : Anwara Talukder
+  Account Number  : ACC01935
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 241.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x801b1b5325295f254855fe0aea12796005964c9edfe21d7cb31440f528672e0f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

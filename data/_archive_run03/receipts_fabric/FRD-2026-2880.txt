@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2880
+  Victim ID       : V360
+  NID             : a99014b1ef497f81c5101be094abc80fc3a61f94312629df48959398ce221d46
+  Account Holder  : Shirin Molla
+  Account Number  : ACC00360
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,195.46 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x269792a88b6e3a91b976e1744931662f1db4d1b91a5a55bb55db0ce7fc8b942f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

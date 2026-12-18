@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0118
+  Victim ID       : V119
+  NID             : 85d541016e9713a6ba516f795a382e7d2dd67984d90f934869187158d34c8abe
+  Account Holder  : Hasan Kabir
+  Account Number  : ACC00119
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,546.29 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd7523b5b2713b52ac47bc47f60c1a9998e08b300a7691513fc902e2a52ce7abf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

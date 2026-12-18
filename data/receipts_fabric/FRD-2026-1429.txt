@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1429
+  Victim ID       : V1045
+  NID             : 880d0ccf2c78e8631abfd8f1766fbcd8f0651ad8b3701488e2b19130f78ae1ef
+  Account Holder  : Imran Haque
+  Account Number  : ACC01045
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 577.09 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x519df5c29d2a816d56d02915135a4fa0fd1d1e74827226e4a47de8950c063753
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

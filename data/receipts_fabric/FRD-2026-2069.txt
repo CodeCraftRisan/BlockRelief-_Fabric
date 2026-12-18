@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2069
+  Victim ID       : V1711
+  NID             : 31e2332d520715c1082fa1365460b095d06bf17e924eeaa15802998a20880096
+  Account Holder  : Saleha Khandaker
+  Account Number  : ACC01711
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 308.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xace4729e4bb3123d0a948f9b912faacc4da5f58f4ed6ce5bd037805d3c672fe3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

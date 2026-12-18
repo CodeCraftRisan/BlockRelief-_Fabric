@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0384
+  Victim ID       : V385
+  NID             : 3f43a6764959043564a40445855909ed2f00c385c4166af47c895e16af9562d0
+  Account Holder  : Runa Kabir
+  Account Number  : ACC00385
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,541.30 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa1bcca05db831b41d7e983861d01f8db67ecb585a35f9d1fb5ebbe2dbf2802e1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

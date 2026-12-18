@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1604
+  Victim ID       : V1234
+  NID             : 528dff4cc2b0d58b400554b9b7a501767ed13eef9e4e943286bc0150dc9e85f7
+  Account Holder  : Milon Islam
+  Account Number  : ACC01234
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 168.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb826672a5cd60c1a5c17dea53a79dfd45d04850d5a7d5480b77bed613226b9a1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

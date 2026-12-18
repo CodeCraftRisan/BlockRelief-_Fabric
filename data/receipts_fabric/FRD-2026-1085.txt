@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1085
+  Victim ID       : V691
+  NID             : e5b94471d6d044f30073bb0aa66de22bc17eb6161c74e57ed9ec771fa12312d5
+  Account Holder  : Karim Chowdhury
+  Account Number  : ACC00691
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 475.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd8ca28b13ad0eeb23d42c99f464db38d0e03067e5d9440d508bd7211f3a5bb0c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

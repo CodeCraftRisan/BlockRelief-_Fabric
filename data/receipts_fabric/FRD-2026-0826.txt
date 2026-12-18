@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0826
+  Victim ID       : V427
+  NID             : 440e4c57a96baa5bb39a3257c71e1531d7738f0707e675f74787e136c186a9f3
+  Account Holder  : Shahin Aktar
+  Account Number  : ACC00427
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 246.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc2e2bffc6ce3b39b3393c07dd8f1a388bb432b26ffcc8284d556dc2167f9b519
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

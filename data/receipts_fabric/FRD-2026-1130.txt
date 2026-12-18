@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1130
+  Victim ID       : V736
+  NID             : f506de7a27e55f1286a4e39661c43694d2f0dcd16a7cda8dc62b5104e651059c
+  Account Holder  : Naim Bhuiyan
+  Account Number  : ACC00736
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 487.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb15d01d853dc9bc478d94915b6d52a82eec34489cc659639aa9916b4e85e6f0e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

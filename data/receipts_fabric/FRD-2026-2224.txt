@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2224
+  Victim ID       : V1868
+  NID             : 6eaa6a0e4c947b39d3fa3a6fe7211414a79161caa07b4c93a5574414d711005b
+  Account Holder  : Rashed Salim
+  Account Number  : ACC01868
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 270.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4373906012755d984805581561107c694c983137aa2ebefb69405a0796d3c2be
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

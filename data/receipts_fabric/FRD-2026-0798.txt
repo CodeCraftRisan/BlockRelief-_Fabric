@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0798
+  Victim ID       : V399
+  NID             : 07a6abd7207f8c58fd83f8a00d78f3ee9e6085ad6b0ff61d6739e2a663b322be
+  Account Holder  : Saleha Islam
+  Account Number  : ACC00399
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 283.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7d22768727e0de4503ec1d16c26bfeaad905432899c4b82adc6122df8f35c394
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2373
+  Victim ID       : V2030
+  NID             : c4418cd3fd94715e5f39b3457ae4c925789d9433e27ef4501577e51ba2d11407
+  Account Holder  : Saleha Biswas
+  Account Number  : ACC02030
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 294.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:40
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x217f753cb87a36444311467ad607e296cf600120e84add1c3a04c1a7062f80ca
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

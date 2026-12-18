@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1123
+  Victim ID       : V729
+  NID             : 0ff9be027c79101c7b10404ca252a7151d1b4d2e87147ce23d13c1603b128462
+  Account Holder  : Rokeya Bhuiyan
+  Account Number  : ACC00729
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 509.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa372f2adbc17e6b57c5d7e0187d503a71b1ee2d787e35db3118f7f38a8d2e601
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

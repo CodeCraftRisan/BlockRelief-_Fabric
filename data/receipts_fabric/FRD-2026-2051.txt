@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2051
+  Victim ID       : V1693
+  NID             : d126deeb0d80ceb9f0a8383da72a1538b33c5e736137bf09a01ae6297f9d85d7
+  Account Holder  : Rahim Khandaker
+  Account Number  : ACC01693
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 331.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x07a73a748c82ec994beec7d7ae30eb294c1c543a88b78e08b8e4c87498feeb3b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

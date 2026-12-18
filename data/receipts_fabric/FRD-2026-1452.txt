@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1452
+  Victim ID       : V1068
+  NID             : 162678dba2c8d7d4f69a4293cb66d6c028124469b115a93a77907e482eae3528
+  Account Holder  : Rekha Ahmed
+  Account Number  : ACC01068
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 321.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5e3cd0565efb7dfc858485208bb535de07849ab4d105931ad10d1a843c4636b6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

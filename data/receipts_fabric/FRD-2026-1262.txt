@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1262
+  Victim ID       : V876
+  NID             : a2a9e85d456ca2be85a1421885b6c750f0a1924c5d3359dbb2426fc755c4ccb3
+  Account Holder  : Taslima Khan
+  Account Number  : ACC00876
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 580.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7d7bf4c319366df031584eb1e04aaf77af207ab87cea17d04d9447adf5939d8b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

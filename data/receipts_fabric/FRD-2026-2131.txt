@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2131
+  Victim ID       : V1773
+  NID             : 6231acc8d77be3aef4eb80bc034f130e6ef1f48ddb3da77fd24d16db18b143be
+  Account Holder  : Naim Biswas
+  Account Number  : ACC01773
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 240.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xea8f2e42ae2d203cdd49c3e44e2d80fd862e5ad6ce4f07df6ff51a01c6da2e91
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

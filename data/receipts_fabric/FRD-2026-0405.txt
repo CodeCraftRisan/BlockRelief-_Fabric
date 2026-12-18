@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0405
+  Victim ID       : V406
+  NID             : fbf7bd383b6c79dec5694ab7bff2733e6e25a2e9c38b178110da70d4c080c2ae
+  Account Holder  : Asif Salim
+  Account Number  : ACC00406
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,022.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x95f992700dcaf9133796061ad02b090bcc5e022033e8818731475d1d1bbeeb2c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

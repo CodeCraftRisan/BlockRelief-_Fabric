@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0992
+  Victim ID       : V596
+  NID             : 1bb90ade991602cba4492aa3b54508ecabbc94185d762be11fbdfbeeb0a0ddb1
+  Account Holder  : Shahin Haldar
+  Account Number  : ACC00596
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 453.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb8f38dad13ca93ea4d91a8d70d56e15d5a22594691ac0728adb6ffc9844280d4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

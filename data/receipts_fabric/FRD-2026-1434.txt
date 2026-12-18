@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1434
+  Victim ID       : V1050
+  NID             : 1173875f553d2130efdc30e62462f0218ebb92745ce66295d6aa507d09e52414
+  Account Holder  : Saiful Miah
+  Account Number  : ACC01050
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 415.06 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x391866efbe56c95d437de0223292c91676fa91505692fd8c7327919bf9e177b2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

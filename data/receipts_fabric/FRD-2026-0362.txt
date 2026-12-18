@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0362
+  Victim ID       : V363
+  NID             : caa105f63dfc44be7fea2944f3aba9b397800865bbe9d125070c249acfc94226
+  Account Holder  : Rafi Sarker
+  Account Number  : ACC00363
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,326.99 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8d1f3082c1176cfffd75f2a81d058141aab928cd9fa52ae5afd48534a49173dc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

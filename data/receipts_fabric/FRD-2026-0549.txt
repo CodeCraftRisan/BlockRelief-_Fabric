@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0549
+  Victim ID       : V134
+  NID             : c222cc78ad320b5754372a9769064cc61b68dc92627f7b76512aaa4aae7a0665
+  Account Holder  : Milon Salim
+  Account Number  : ACC00134
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 442.99 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x754d620ff6b5b12beb9179bbe7271b056a880d52755b0be114b67d87d2f36b45
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

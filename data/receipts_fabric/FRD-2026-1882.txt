@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1882
+  Victim ID       : V1516
+  NID             : daff5c515e160c20f1aa48d0f136d1c43d9c6524af9bead1d78731de21b1d0d3
+  Account Holder  : Ayesha Ahmed
+  Account Number  : ACC01516
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 232.49 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x64d168c358e37856208d61b40c7be1691b17e7e435c7121cea45db3ef6ac3652
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

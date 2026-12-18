@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2285
+  Victim ID       : V1930
+  NID             : 9431dcfde8397b1efc9e84a319310d34ea327594a533685bbd3cb4da6e2e9b8c
+  Account Holder  : Arif Das
+  Account Number  : ACC01930
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 141.75 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x057aff4f6fdb97de7ff0b604556bab624d563a2648a60bd5c0c7e8b55ce0c680
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

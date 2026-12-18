@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0307
+  Victim ID       : V308
+  NID             : 65719c79dbf7da473ab0fbb706db3e8bdacbe9e4bc01799531396f08a7cc8056
+  Account Holder  : Tarek Ahmed
+  Account Number  : ACC00308
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,299.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0e21e79b909382c92051c1e543362399e3da28e31e0309318e28d44caf012ed0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

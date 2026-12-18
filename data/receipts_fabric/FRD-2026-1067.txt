@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1067
+  Victim ID       : V672
+  NID             : 29ba0ae17ab8636a23fae809b04bb91d66e1330d81afba0a4a2d6515f4c97161
+  Account Holder  : Shohag Miah
+  Account Number  : ACC00672
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 634.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdc65b5cfab4dfabf4e1cc275ee82d754060493d1df61b656ef2000edb35f7008
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

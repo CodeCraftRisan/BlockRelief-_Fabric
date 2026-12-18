@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2297
+  Victim ID       : 197
+  NID             : 45c3be544e19f028faaa9961fe08c35e0d33ff139420969c8794716798c76387
+  Account Holder  : Salma Begum
+  Account Number  : ACC00197
+  MFS Linked      : MFS-P00580
+  Mobile          : +88010
+
+  Amount Paid     : 2,186.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1ab0c5f1f64e1491a6a359281b79f3693c8b9fa6079f528543540a7cea01a3bd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0418
+  Victim ID       : V419
+  NID             : 6f5b8a2435b361f1cf09aae0a92b46b6a3f08d470ad93ce6df7a297eff70045a
+  Account Holder  : Mahbub Bhuiyan
+  Account Number  : ACC00419
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,399.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x682f0c8748c5ad363d812996b4cc42b158b811f95cd85e401ec9b9293bbc4caf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

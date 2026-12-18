@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1703
+  Victim ID       : V1336
+  NID             : 4dbb18819a3d29778f45a0262568ec5a4d60a8ddcb259ed8eec96e48c5cb4a5c
+  Account Holder  : Jalal Molla
+  Account Number  : ACC01336
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 429.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb2602d1444936693f1a4f6df6cbbc73993b96a08b4721c8c7d97993a8622b307
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

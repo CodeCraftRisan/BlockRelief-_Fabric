@@ -1,0 +1,37 @@
+[
+  {
+    "regionID": "FENI",
+    "totalDistributedBDT": 90000,
+    "victimPoolBDT": 90000,
+    "reservePoolBDT": 10000,
+    "finalized": true
+  },
+  {
+    "regionID": "KURIGRAM",
+    "totalDistributedBDT": 225000,
+    "victimPoolBDT": 225000,
+    "reservePoolBDT": 25000,
+    "finalized": true
+  },
+  {
+    "regionID": "NETROKONA",
+    "totalDistributedBDT": 135000,
+    "victimPoolBDT": 135000,
+    "reservePoolBDT": 15000,
+    "finalized": true
+  },
+  {
+    "regionID": "SUNAMGANJ",
+    "totalDistributedBDT": 180000,
+    "victimPoolBDT": 180000,
+    "reservePoolBDT": 20000,
+    "finalized": true
+  },
+  {
+    "regionID": "SYLHET",
+    "totalDistributedBDT": 270000,
+    "victimPoolBDT": 270000,
+    "reservePoolBDT": 30000,
+    "finalized": true
+  }
+]

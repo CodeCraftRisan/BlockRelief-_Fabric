@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2192
+  Victim ID       : V1836
+  NID             : 9ac1b1ffa6c45669b70030efaf19cce348c93587a3a90d8df01105088364d823
+  Account Holder  : Jubayer Khan
+  Account Number  : ACC01836
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 285.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x81adf909dc09ef5c22a372c358353106421647f6ab28a07f344b313dfaf168bf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2855
+  Victim ID       : V335
+  NID             : e3b4926da0629c1317e04bd72f49dd717d940294677a319a6fd672a4613599e1
+  Account Holder  : Arif Mondal
+  Account Number  : ACC00335
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,430.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x454cbf5c5c43ab53e6f3493f3e8e309fe4514e64137500b09ccccc073e9832a6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

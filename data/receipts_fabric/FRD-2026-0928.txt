@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0928
+  Victim ID       : V529
+  NID             : 4d9bf4f731e726564d4a0d821725634533cc81f8835576153f0e391254084a60
+  Account Holder  : Milon Chowdhury
+  Account Number  : ACC00529
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 314.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe38e6e828d312d07f1e1cd3ab18e4e2eb942895f830a1319e53aed7094dcb56b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

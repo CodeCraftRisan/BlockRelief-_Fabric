@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2598
+  Victim ID       : V078
+  NID             : 3263227e72c71b93adf45de72b4cdf1182667b59fd0fd3213ea8f459e3530d63
+  Account Holder  : Zahura Khandaker
+  Account Number  : ACC00078
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,718.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xafbd836280fc54f081ae5c8f56b957095db7b127c550f5bad941e2f598e3ab71
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0128
+  Victim ID       : V129
+  NID             : 0fec36119394ebe75e3af908cf986ec0415e534ba825ceca2a029f7ad263da56
+  Account Holder  : Jubayer Sarker
+  Account Number  : ACC00129
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,965.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xaae235d32dae8fdda398c2d96b9811b3983736eb2522377405e77b99819801b9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

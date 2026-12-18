@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0924
+  Victim ID       : V525
+  NID             : 61e1a7974568630a1078d8fa60d03c091cc46898803e475d8971ff8f7e4a238d
+  Account Holder  : Parvin Miah
+  Account Number  : ACC00525
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 213.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x79d3d44605f8d94265531ad5675e7c4cf0849460b0273f11a85fcd157851a374
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

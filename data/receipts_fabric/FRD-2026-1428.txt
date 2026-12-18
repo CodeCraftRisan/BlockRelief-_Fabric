@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1428
+  Victim ID       : V1044
+  NID             : 7504261a4da8946d82e697ba04aa8ddf533b78a533dc08102d2b8d029378b35b
+  Account Holder  : Milon Uddin
+  Account Number  : ACC01044
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 426.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4e0e2d23ba26d1086190457d8dc0a3560eba41f7c8ef24c48ed889c5a297c747
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

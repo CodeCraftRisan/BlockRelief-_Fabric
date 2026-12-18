@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2904
+  Victim ID       : V384
+  NID             : e549e1ba424cdf7d2bac42b0e5702fd1849261e6076de05d5a3fa734a350b05c
+  Account Holder  : Salam Bhuiyan
+  Account Number  : ACC00384
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,411.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0f20feb605afdc1f67c127168b3812d47eef1d8ce7ccef0eba669b2916aec42f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

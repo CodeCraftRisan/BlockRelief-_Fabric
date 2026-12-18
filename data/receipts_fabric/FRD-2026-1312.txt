@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1312
+  Victim ID       : V926
+  NID             : b9058526249f3dda69726583b800595122a761345b472b6c66df44428c76d60b
+  Account Holder  : Karim Khandaker
+  Account Number  : ACC00926
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 546.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x093d025e1cc2985fbc5769e350897773bbb3ea3ea9e8017f9906a5d470a71ba3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

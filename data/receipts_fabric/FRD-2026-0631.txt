@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0631
+  Victim ID       : V222
+  NID             : dd5a9c22459853e882c8ab7f021b370a913dfd0ca4061357948db3e2c5900912
+  Account Holder  : Hasan Miah
+  Account Number  : ACC00222
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 452.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9614b006b4e5a284259a2144839e5154bc3d6d224fcbc04c7b3eade84c8c1ff0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2683
+  Victim ID       : V163
+  NID             : 0553cbf8a7bf30796ec6680ab737d497f458ab4961221cb324a251262db401b8
+  Account Holder  : Hasan Das
+  Account Number  : ACC00163
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,413.29 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xba09f44ccb2226b1a66f46bd29b97cebcb03099bd2a197b5dc35d940b3ef32e2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

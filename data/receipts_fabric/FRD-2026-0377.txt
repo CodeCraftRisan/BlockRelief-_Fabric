@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0377
+  Victim ID       : V378
+  NID             : ba5e6b76ddca7de6854a2730cd18d4dc16bf9ef4fb3a7f38afbebedd011c5d35
+  Account Holder  : Imran Gazi
+  Account Number  : ACC00378
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 657.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe9eb4f371e0b0eba2925e214bf69a2f0a37e27c9fbe3004ec92fe6946fd4b71a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2261
+  Victim ID       : V1905
+  NID             : 9c074bbac79a685249ef9fc05db4789831f232d205bd774345c6e54a405676c5
+  Account Holder  : Ruble Islam
+  Account Number  : ACC01905
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 314.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x88cf2e0b6f7129e7ae3622175a08fabd0cb4d67e95deefbcf62c4b6de186e047
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

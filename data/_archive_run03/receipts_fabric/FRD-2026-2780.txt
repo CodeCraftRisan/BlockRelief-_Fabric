@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2780
+  Victim ID       : V260
+  NID             : 3a25ef9ecf231daf9c81ad2ce65bd52342f5ee2c8e4a0fd153d34991e42266aa
+  Account Holder  : Rasel Sheikh
+  Account Number  : ACC00260
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,123.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd5fec411a9df9ce07e82526c15bb05eaa57fc565ed27a4a145694fc0891b55d3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

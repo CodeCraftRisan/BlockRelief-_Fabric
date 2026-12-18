@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0378
+  Victim ID       : V379
+  NID             : 1d5e55cf97e9ad00aaf1457714d0fc43149a2e429209d135a0d018ee597ebf3b
+  Account Holder  : Zahura Sarker
+  Account Number  : ACC00379
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,220.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbadfbe48d44614ea0e4db5179aeeeecb59421433ba7774a1850399c446599ad4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

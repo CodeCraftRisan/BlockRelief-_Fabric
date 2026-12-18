@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1419
+  Victim ID       : V1035
+  NID             : 19b20a49ae94a7487091509ac67379934c96c632744d5eb218d654aab1582ce2
+  Account Holder  : Saleha Gazi
+  Account Number  : ACC01035
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 571.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x01de10754f253ff05b12f1730416ac07379f8781b69e7c669e963d0e951be4b0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

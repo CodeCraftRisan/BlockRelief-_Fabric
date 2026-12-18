@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2307
+  Victim ID       : V1952
+  NID             : a3cea1ff3fc65bf832c2260ea461c1fc237d39c4b11e3466700e5d5207033441
+  Account Holder  : Kamal Molla
+  Account Number  : ACC01952
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 167.09 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x92216a9e85b168ed6302a741e2eb37fc9b2bdd73d461091f7479763d7690e944
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

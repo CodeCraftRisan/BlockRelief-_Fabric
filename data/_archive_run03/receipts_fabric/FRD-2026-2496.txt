@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2496
+  Victim ID       : 396
+  NID             : 58e7cbe91fef04527b2bad855ec5ca8988a454899fd76f7a51f347606a5919e5
+  Account Holder  : Rafiq Akter
+  Account Number  : ACC00396
+  MFS Linked      : MFS-P00433
+  Mobile          : +88013
+
+  Amount Paid     : 1,314.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:31
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x56c9becfb777fb2fbbc8cc95eda36ec214bd0437a719d5af99f0d6fe4569eca1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

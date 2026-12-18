@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0765
+  Victim ID       : V360
+  NID             : a99014b1ef497f81c5101be094abc80fc3a61f94312629df48959398ce221d46
+  Account Holder  : Arif Haldar
+  Account Number  : ACC00360
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 502.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x945536a5d3319d660166d87128c89f2d9e3a3366ca5bcd13699d3b1e77fd53e3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

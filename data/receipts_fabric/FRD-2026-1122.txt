@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1122
+  Victim ID       : V728
+  NID             : a0a22c588557e2ad35c3c748a73def07a2b9cd0a556b8f91b78f11a404c57e33
+  Account Holder  : Selina Bhuiyan
+  Account Number  : ACC00728
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 376.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdac2cf6d7cecc203fdb2248f418b722366b4c197a856fb1d18a60634c0e52c17
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1985
+  Victim ID       : V1627
+  NID             : b40453a9b9e4d3b97ca3b82602a0c269903a7aef1d68b3be4bdde1699c4e6f20
+  Account Holder  : Rahim Hossain
+  Account Number  : ACC01627
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 399.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:31
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5f8a19b4cff9c154c04e874cd145861a99ed56689a2e9da37c9e80ea32c6b196
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

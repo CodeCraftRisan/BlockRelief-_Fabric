@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1017
+  Victim ID       : V622
+  NID             : c0bfd6b498ab186fa722feb86a57249325d4180a456207a8886ee5d8af586e24
+  Account Holder  : Tarek Gazi
+  Account Number  : ACC00622
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 534.92 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x23849e7e13292d6f1206c5dc1d07a0373ceff5b007c0c5bbf036b48d0e816c75
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1440
+  Victim ID       : V1056
+  NID             : 5cc6e211f0dc27e19a97e86ce036a567fe9bcfc6fa87f0b479452561bbc2956f
+  Account Holder  : Abdul Mondal
+  Account Number  : ACC01056
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 390.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc7e0aa59dc774d005ab7e18626e06c5e508497b5c3ca8a9b0b15ad9d27c4a070
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

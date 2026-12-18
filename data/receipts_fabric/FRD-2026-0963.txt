@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0963
+  Victim ID       : V565
+  NID             : e1b812f58113c9b7dfbc342eaf92ed09cfa2a2c3827ae801569ce2e366b7c0f1
+  Account Holder  : Fahim Haque
+  Account Number  : ACC00565
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 514.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:21
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1d9d0c3656e72501c257b0b9b6ad90c76dd3ad88010e7773d02e7c4e12f2a31f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

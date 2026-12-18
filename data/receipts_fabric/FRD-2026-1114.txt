@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1114
+  Victim ID       : V720
+  NID             : 245b838eb71f3ddc68087c173900b23374c0a9c9815aef6d92f8f3a6706009ee
+  Account Holder  : Rekha Haldar
+  Account Number  : ACC00720
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 395.06 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf43b0a7fef3efd565f643a8a0bdd54cc96e7ec0c6e06696c33ee7b93e32307a5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

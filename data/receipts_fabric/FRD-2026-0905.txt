@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0905
+  Victim ID       : V506
+  NID             : c3c0c7ad2827723ab080757baffbee7973ae5d1876f34fbef6a5fb11287747ae
+  Account Holder  : Taslima Bhuiyan
+  Account Number  : ACC00506
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 669.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x399ffc7f14ea48e506355226e3390814f17bbe7150a20c2dbbeda75ce82559ef
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

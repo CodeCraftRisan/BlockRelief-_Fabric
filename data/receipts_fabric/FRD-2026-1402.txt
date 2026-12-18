@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1402
+  Victim ID       : V1018
+  NID             : 5c9cd6cb6b38df451045da912476e54a62647d78651a5950c485af6446439cfd
+  Account Holder  : Naim Haldar
+  Account Number  : ACC01018
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 287.52 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x33bb2052636a8a698d4c5ed9c00f5512a03503f762eb6edc3d666f3532cef118
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

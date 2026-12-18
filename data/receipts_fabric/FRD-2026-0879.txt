@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0879
+  Victim ID       : V480
+  NID             : 58b21f86904cf7ce5b8d3b124b86f06c5d61725193f0f05134708422b5d75e7e
+  Account Holder  : Ayesha Das
+  Account Number  : ACC00480
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 125.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x60c9ef86338e5a6fe3cac5f7fac501a0e894d45fe52ea4b58c4f330b0aec32fe
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

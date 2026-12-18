@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0205
+  Victim ID       : V206
+  NID             : f5f07281de02238fb1407e2a8e1a6bbf40c191bfd5330d4fbc5aaea7c5aff513
+  Account Holder  : Arif Ahmed
+  Account Number  : ACC00206
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,597.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb54e3a3d5ccfa0c43a75fcbf2efbad2a7398d677d55fdfa5711ae808587252fd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

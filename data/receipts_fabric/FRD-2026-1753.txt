@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1753
+  Victim ID       : V1386
+  NID             : e2796caceadeb0473c813be1692fea3159426deb953d3266cff50ef859275ca3
+  Account Holder  : Shahnaz Alam
+  Account Number  : ACC01386
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 336.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x395b6a870c51523423527c8ebe6f8e23747d2c813b65457785b98ea6524178f9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

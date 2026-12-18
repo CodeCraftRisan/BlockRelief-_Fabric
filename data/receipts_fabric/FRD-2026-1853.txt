@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1853
+  Victim ID       : V1486
+  NID             : 3f93989015dd43f533ef2b22b87b990708db98b75cf511269e0bd62f304a0954
+  Account Holder  : Imran Mondal
+  Account Number  : ACC01486
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 353.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x951742165cc60fe7120bf7a192abe0265306986181258eb2b06a2ad15970a0bd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

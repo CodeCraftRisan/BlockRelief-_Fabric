@@ -1,0 +1,16 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5001
+Press CTRL+C to quit
+127.0.0.1 - - [12/Sep/2026 15:41:34] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 15:41:34] "GET /api/proposals/all HTTP/1.1" 500 -
+127.0.0.1 - - [12/Sep/2026 15:41:35] "GET /api/victims/flagged HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 15:41:35] "GET /api/victims HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 15:41:36] "GET /api/victims?raw=1 HTTP/1.1" 401 -
+127.0.0.1 - - [12/Sep/2026 15:45:03] "GET /api/summary HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 16:59:46] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 16:59:47] "GET /api/victims/flagged HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 16:59:47] "GET /api/proposals/all HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 17:01:30] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 17:01:30] "POST /api/victims/V092/review HTTP/1.1" 400 -
+127.0.0.1 - - [12/Sep/2026 17:01:30] "POST /api/victims/V092/review HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2026 17:02:43] "GET /api/summary HTTP/1.1" 200 -

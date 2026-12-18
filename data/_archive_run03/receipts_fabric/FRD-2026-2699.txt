@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2699
+  Victim ID       : V179
+  NID             : 746b6a4682e0ac851042e931f14f3d0d5589f617a946f4270113359534375494
+  Account Holder  : Nazrul Miah
+  Account Number  : ACC00179
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,320.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbc2da1cf22e8118c3c33330da02de0fb46c62d0b81fe8a34c4bd21fbc87997e7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

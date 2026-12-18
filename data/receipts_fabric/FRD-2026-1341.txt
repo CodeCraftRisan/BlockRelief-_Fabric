@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1341
+  Victim ID       : V955
+  NID             : 54128dda69b24ccb4e834c797712c3efcdff165d9eb482887734715c0e443707
+  Account Holder  : Shahnaz Biswas
+  Account Number  : ACC00955
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 389.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0f5d099a4d0601afc8c12fa91c07ea20a4431b322bea411e4efbff7728a339d8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

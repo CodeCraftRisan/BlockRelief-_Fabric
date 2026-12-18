@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1705
+  Victim ID       : 25
+  NID             : 7c77e1db2bd5916e8e02c0b2f342d098f4d5fe2813f2a5f34f40aa52cd6f776e
+  Account Holder  : Momena Uddin
+  Account Number  : ACC00025
+  MFS Linked      : MFS-P00821
+  Mobile          : +88011
+
+  Amount Paid     : 3,021.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:37:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3db4d5863cb68dc0903dd7336d8e2f5f10f64a75dec9b164aaedf602cd522cfc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

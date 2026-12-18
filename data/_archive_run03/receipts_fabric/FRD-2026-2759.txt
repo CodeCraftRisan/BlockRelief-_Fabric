@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2759
+  Victim ID       : V239
+  NID             : 182d02a259d19941195f183d2d525949619ef7d0fc9d2531deb50853399e28ec
+  Account Holder  : Nazrul Sarker
+  Account Number  : ACC00239
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,556.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc779092b0859a60ee575aea7bd795b42abc94b3cc56cf5295f464ede5690778d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

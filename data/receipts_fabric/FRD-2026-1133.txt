@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1133
+  Victim ID       : V739
+  NID             : 91e2804338c819832bac86ca2c3181514687b4ad6c57507a2126dfbe6bb5bafe
+  Account Holder  : Rahima Mondal
+  Account Number  : ACC00739
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 329.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x20cf906d2207785652c8d1bdd52e40fd0caddb4f60c24073581833da93e7e46f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2314
+  Victim ID       : V1961
+  NID             : fcc7ead56b1cfa4d1e763e0ad6639c263cafc0b94ee4778b7a283fa7f03320d2
+  Account Holder  : Rafi Sheikh
+  Account Number  : ACC01961
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 209.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbeb6929105524b119c9d498f74e7147344d5b97bbb07dde3f14e391a8a262d51
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

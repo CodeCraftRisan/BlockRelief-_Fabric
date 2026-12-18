@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2438
+  Victim ID       : V2095
+  NID             : abc95326debe3fac61019d024c636ac8b037f08716bf9539e963ad41205c4bdf
+  Account Holder  : Rashida Talukder
+  Account Number  : ACC02095
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 258.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:54:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6372421e26edb6f47e5c974c47fd490b91cd73df911b1fe5d394c359ac9d30b0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

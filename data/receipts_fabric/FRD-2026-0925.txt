@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0925
+  Victim ID       : V526
+  NID             : b07337fcfbec64515d343d71b35459e00743e033b3932fb0a8808a97a633d6bf
+  Account Holder  : Nargis Bhuiyan
+  Account Number  : ACC00526
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 740.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2fcf6f9cbcefc01a5dada59bca5c48c9dae7034dd2ee667ba529cfa1442c1775
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

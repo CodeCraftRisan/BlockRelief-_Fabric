@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1391
+  Victim ID       : V1007
+  NID             : 21c6e1e14bfb849dce11a0f4f65962902d7d5dff0e1498e528ff6f145dc67831
+  Account Holder  : Anwara Molla
+  Account Number  : ACC01007
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 329.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8873929a9b302dd5769eda230d94ff2a2a73a143f9528fca6e3c4dce178b1472
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

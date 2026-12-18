@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0864
+  Victim ID       : V465
+  NID             : fa90833b532dbceefed0672556bbd13f73a03429ca3e4de1e9fa5e9a8d239e23
+  Account Holder  : Nasrin Biswas
+  Account Number  : ACC00465
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 479.31 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe8b9bf7588ae15d2956a7533dc93d82b5f97304001ee79e04664732078db717a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

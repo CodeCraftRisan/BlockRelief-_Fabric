@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1777
+  Victim ID       : V1410
+  NID             : cdfd652b0d51728f4bcab5a5b1c5588d9f0aa934be6a9f806ad5467f5b173ad3
+  Account Holder  : Milon Sarker
+  Account Number  : ACC01410
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 313.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x37e765000c2a7794d9f25a24bf9103881a3daa5031d94d5fd99261adbb0a5bf6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

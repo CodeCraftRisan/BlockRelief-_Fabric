@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1273
+  Victim ID       : V887
+  NID             : 68cb1165b464322d83911bb8bb7aa65e16fec98562fff5268a075c5c319f006b
+  Account Holder  : Shirin Kabir
+  Account Number  : ACC00887
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 465.09 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0e1fc79cd5d676374dbfb51e2d65db54a03350e92f5a33f8f321a62fb25fa3b9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

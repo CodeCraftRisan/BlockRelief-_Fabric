@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1056
+  Victim ID       : V661
+  NID             : 436c06d998d32b70784d1eec682d34a7d3678a91cf730025bc45a05e56a92286
+  Account Holder  : Rakib Biswas
+  Account Number  : ACC00661
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 551.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2bc9a5b7e8459592f60f56b449341bae0e4ad52560e2b989c36ae2f8c291886d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

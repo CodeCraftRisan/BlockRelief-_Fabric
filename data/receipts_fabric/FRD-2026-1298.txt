@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1298
+  Victim ID       : V912
+  NID             : 6786784b2f10cd62867367435cf5c717b2bc15858ab921dc7daf9412f49c9934
+  Account Holder  : Sabina Das
+  Account Number  : ACC00912
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 224.68 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x73ea957ebfd0178073ced32b1ca9c3a9b9f16811a0b05bdc69b2623bc484e6a2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

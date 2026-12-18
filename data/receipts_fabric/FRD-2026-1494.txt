@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1494
+  Victim ID       : V1111
+  NID             : 54c3808cfa62fe3b7ef05f35025b1d4ebcecef0b9d2c1c49adfea603588d1d83
+  Account Holder  : Ruble Molla
+  Account Number  : ACC01111
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 526.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x63141d7d047c1216e801ea3fbcd8b3015b23083d050c60f7b2f3378c838ea30d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

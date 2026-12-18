@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1667
+  Victim ID       : V1298
+  NID             : 700f75aed56208476bebb3d7374f94d43f5ee39cbf2fc05b34cd0aa72063caaf
+  Account Holder  : Jalal Gazi
+  Account Number  : ACC01298
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 368.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe10e3ea2784c537e692f905f670013f565ecb8a7882f73790f93de317f4938c4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

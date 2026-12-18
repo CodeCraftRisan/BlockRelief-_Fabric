@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1029
+  Victim ID       : V634
+  NID             : aff5c887269e0493c2fd93bc321b7cc23027718d67aabdd6fbcb542bcdeeb379
+  Account Holder  : Momena Talukder
+  Account Number  : ACC00634
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 448.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x705fe5edecca49825aa750ccd070f214c373c2446c8ba54db37d8dbd92ef00c9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1651
+  Victim ID       : V1281
+  NID             : 3d0857bf6487212b66e5bb6f7cfeed7517dbfc899833c5eb4b62d4dcc0bd3d13
+  Account Holder  : Rahima Salim
+  Account Number  : ACC01281
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 492.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb7d1c361209a1958e3f47ac867cca9bcc3644fc2c925f43ed05aacfc69f3624a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

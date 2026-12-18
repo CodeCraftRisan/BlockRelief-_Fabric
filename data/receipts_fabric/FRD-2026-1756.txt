@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1756
+  Victim ID       : V1389
+  NID             : 5c1fcf9762cb1b2007a593ae922f530992d23a8a3e87ff0352e10925c927509e
+  Account Holder  : Mizanur Haque
+  Account Number  : ACC01389
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 407.86 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3a9d2b7e3c916172c41fee21d252f99d19665fd8f4e0ee6b138843bb2fcf365b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

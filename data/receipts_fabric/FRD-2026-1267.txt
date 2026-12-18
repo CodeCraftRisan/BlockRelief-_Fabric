@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1267
+  Victim ID       : V881
+  NID             : 86ad9211ab8f22617a3f63aa2e558752d909fd49f43981a4888d5a8be5301ebd
+  Account Holder  : Sajid Kabir
+  Account Number  : ACC00881
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 444.41 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x897d3f25fde486b30c497752833d3bedc492e6933530f3e0c08344ca9b184dbf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

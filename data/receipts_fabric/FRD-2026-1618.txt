@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1618
+  Victim ID       : V1248
+  NID             : cf1a6c5e9b56531a1ea742e34f3a9976fd289827db86a3a9b38abbfa5d0b7e5b
+  Account Holder  : Rokeya Miah
+  Account Number  : ACC01248
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 528.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe7b428e1339b481b696d7a005e6f2d3628208083ff8f52ea7ddf0644e800023b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

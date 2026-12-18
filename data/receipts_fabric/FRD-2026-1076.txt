@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1076
+  Victim ID       : V682
+  NID             : 980ccad6e83baab80d527dce70e2b80298a249816d412161f71d981f7ec49697
+  Account Holder  : Imran Mondal
+  Account Number  : ACC00682
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 556.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x76cfdaa4b8af6a97fefb02cc1688e11e379bad08040d309a5c78ae8e86f03ba4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

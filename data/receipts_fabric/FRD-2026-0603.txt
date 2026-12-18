@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0603
+  Victim ID       : V191
+  NID             : c5feb3f0a30fd0ca0451675cefee3e4c1a3a904b324143573c9c8ca6d7138eff
+  Account Holder  : Salam Islam
+  Account Number  : ACC00191
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 429.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xea613a09a6a7b5d9a7cd37c3d743c93d88e6dd8a2d216f238394d92bd4f7a70b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

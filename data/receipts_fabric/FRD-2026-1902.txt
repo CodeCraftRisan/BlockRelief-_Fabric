@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1902
+  Victim ID       : V1537
+  NID             : 20ed08a8cc1b0c00aee5a28a1100ba168c8488ebea2ed795cd53f01f44573aa8
+  Account Holder  : Halima Salim
+  Account Number  : ACC01537
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 255.61 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x077e7e557791554c387b21c16b440ffe592d6b2807e47885dba99678a97e0313
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

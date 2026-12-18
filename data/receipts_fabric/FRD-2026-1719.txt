@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1719
+  Victim ID       : V1352
+  NID             : e7228a73a8318f3023aad4a410088ef3c0563abf2ae8c4966061a0c495c7f419
+  Account Holder  : Selina Uddin
+  Account Number  : ACC01352
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 269.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6f8810fbe237ba9dac9d517dcdaa62a662ebae6ba2e8914c3f614f32b0a104ca
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

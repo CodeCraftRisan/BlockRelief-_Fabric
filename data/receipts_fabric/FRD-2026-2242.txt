@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2242
+  Victim ID       : V1886
+  NID             : 086865ee1121e7d333b8308747d60133fa082175946bc0a99af9cf9421bdfa86
+  Account Holder  : Jalal Bhuiyan
+  Account Number  : ACC01886
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 312.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc3f7ba170efe510b506a1d0ab697b1103672135a5c013318866bceacdcd979a9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

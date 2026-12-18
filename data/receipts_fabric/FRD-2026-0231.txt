@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0231
+  Victim ID       : V232
+  NID             : 72315eda18ea44b2cfd8e5a0cd12929fe6923985231c47ffc2b21d3d22cb944a
+  Account Holder  : Rahim Chowdhury
+  Account Number  : ACC00232
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,344.92 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe2f56a28d104b56e793c9e8e9603ade63afcdebdfdfc5ac7ae4c0b44bf496a21
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

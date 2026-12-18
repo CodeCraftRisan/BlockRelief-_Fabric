@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0073
+  Victim ID       : V074
+  NID             : 6e476f7d4427cf17e77ee57058d1b0c66967f784f8702ecd84a277f0a5755d69
+  Account Holder  : Karim Aktar
+  Account Number  : ACC00074
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,810.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdecbdf774b5c25f31657fa7a014c3c1becbef493e80be1ba5ee78463df50b86d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

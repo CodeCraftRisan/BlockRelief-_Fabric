@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2136
+  Victim ID       : V1778
+  NID             : 106a0ce17747f79e85e140ea045e1ba547c5760c4c657a847058ec0905e8ae92
+  Account Holder  : Ruble Khandaker
+  Account Number  : ACC01778
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 147.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7f0624319477edf26f227ef893e8066d892ba8ac77e5526b92a7c97efabece9b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

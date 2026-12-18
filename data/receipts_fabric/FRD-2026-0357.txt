@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0357
+  Victim ID       : V358
+  NID             : f32973801d12e40da083ae92072ce3b41f69663b83d7232b4dc7600eaa24946f
+  Account Holder  : Mokbul Miah
+  Account Number  : ACC00358
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,274.34 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4eb92b5d25bc6230d239aa30fb5948e94fc5eb8012ac5b4c3cc0504135de614d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

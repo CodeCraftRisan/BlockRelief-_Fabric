@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2929
+  Victim ID       : V409
+  NID             : 4b5491a3956e8baeea912bfc731eee02cbb8bdd2779ebc8db52c5c27b7f3ba32
+  Account Holder  : Jahangir Khan
+  Account Number  : ACC00409
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,039.75 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:06:03
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7a4ba5b10e681ae205dd6e8b36e256d9a9b777b106afa344e3faa0d155a2b834
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

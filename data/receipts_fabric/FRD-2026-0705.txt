@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0705
+  Victim ID       : V297
+  NID             : 1ed674eb6181cfbc71775d850df18f35c2fe49884eabb86d078886bf49b28c4f
+  Account Holder  : Farida Hossain
+  Account Number  : ACC00297
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 590.41 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc9d4ba5da1987c95f5365a208ab5f3386749d7ea93238fd46f9da35d4dfad5e4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

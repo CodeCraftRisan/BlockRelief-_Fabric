@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0774
+  Victim ID       : V371
+  NID             : 329c0a7dc98f30691e941abc5490b86fa7091289cb9fcc8c8351663e7f5e0d05
+  Account Holder  : Zahura Das
+  Account Number  : ACC00371
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 844.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6aa768e4bb629999c61077de29d47dc41058612adb572f0abc2fbe5ea6fd1402
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

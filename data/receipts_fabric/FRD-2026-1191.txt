@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1191
+  Victim ID       : V805
+  NID             : c1a7cebf16a356eb0ff3950c67288179cd726f04d83813b99e98e3d0d5ae9e75
+  Account Holder  : Jahangir Rahman
+  Account Number  : ACC00805
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 440.98 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdc3b2ae0aa9c94b30f75974f9d50822fc2a31137bbd53f4c450cfe491b28d79e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

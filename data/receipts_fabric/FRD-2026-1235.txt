@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1235
+  Victim ID       : V849
+  NID             : d3e74098924908312d025ca42c07b0a357f4a68113ee55c506afc0d84e1f58fd
+  Account Holder  : Hasina Miah
+  Account Number  : ACC00849
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 491.92 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd4b28fc014615dfbec74174f11b0f3dd39236c7a72db3e8648367a6ed96ad720
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

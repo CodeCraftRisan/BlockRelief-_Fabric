@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1024
+  Victim ID       : V629
+  NID             : db9fa9c5967a999d57a7cdd87b5035a0fe6422b317fc566a71dbbf4892c6c18a
+  Account Holder  : Jalal Biswas
+  Account Number  : ACC00629
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 629.83 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5bc90a9dcb32d9b912c3e167e0b70b019e9ada84a2ede9031df1474459be02cb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2698
+  Victim ID       : V178
+  NID             : 669d91f9ab9495aee22eca7378161f10c8a815ea5497a2d715d2351210a9379e
+  Account Holder  : Anwara Mondal
+  Account Number  : ACC00178
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,341.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xebbf0d40674e071cbafc0e46ead7f9ce2009a264d7199f0ef3aebec9c9944dac
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

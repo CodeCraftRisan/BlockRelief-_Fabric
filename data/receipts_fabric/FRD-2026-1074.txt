@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1074
+  Victim ID       : V679
+  NID             : c08c1a947580e3b9e4ef6ed02ee0f0e0cee80a351ef4ada903adb36fb2a2cbd5
+  Account Holder  : Selina Chowdhury
+  Account Number  : ACC00679
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 416.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf4c9dd4dbc7324b2c0553d1d6d0c6bb4a4cc8723de433c4c58e694113e1fc95c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

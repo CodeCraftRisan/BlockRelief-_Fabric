@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1266
+  Victim ID       : V880
+  NID             : 49b6a530108d11c251db6893c3f72173f3a0ecd810d777232c9569af3c0c76b0
+  Account Holder  : Arif Khandaker
+  Account Number  : ACC00880
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 497.57 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa792e0c69c44a0b5b82d5b3222389632ee502f4037e853dc744eee40ae829a43
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

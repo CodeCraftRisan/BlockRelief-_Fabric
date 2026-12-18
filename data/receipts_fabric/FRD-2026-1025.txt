@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1025
+  Victim ID       : V630
+  NID             : 3a8f26e26dda3de08c02831056344380876fe5b809ef7da7282c2d20a5a4c525
+  Account Holder  : Selina Mondal
+  Account Number  : ACC00630
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 667.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x50ba570eb3336ed28885d84237276f7f140eaee5cc5a01475967ef33d3ff1446
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2869
+  Victim ID       : V349
+  NID             : baed17da2f56bc399a2adc11f1a25b2fabddccc416af3a4a0e9ff8b1ef83f561
+  Account Holder  : Rakib Haldar
+  Account Number  : ACC00349
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 883.67 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x59c9dabd69fa719dfd07e8f206770fd9609e1d5627823a25330b64999bffb251
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

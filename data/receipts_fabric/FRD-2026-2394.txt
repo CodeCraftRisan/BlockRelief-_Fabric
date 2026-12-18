@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2394
+  Victim ID       : V2051
+  NID             : 4e890c83813b76f54a315f2e630c064eda4a8e57dfc08423a9e7e602fc5c970e
+  Account Holder  : Naim Khandaker
+  Account Number  : ACC02051
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 277.69 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x043b888880a7c0dba52885461a7bd9fc819b9d268d8157e02ee2e90846b51436
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

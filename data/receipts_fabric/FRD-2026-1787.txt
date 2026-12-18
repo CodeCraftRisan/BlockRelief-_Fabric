@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1787
+  Victim ID       : V1420
+  NID             : fd6aa68f2e0209772e92148b454b8d31ef53abc26a5cb88d3d3d66f2e327a017
+  Account Holder  : Taslima Biswas
+  Account Number  : ACC01420
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 487.25 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x408a1684a1c1ce500d737af3acea5adaffb1c29b6b08f6f8301b643fb24881ad
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

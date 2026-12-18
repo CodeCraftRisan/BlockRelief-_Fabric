@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2103
+  Victim ID       : V1745
+  NID             : 6509d69fe437bf0d1750e32547109b4eab10e6475bdfb79f46910d9b1c84f148
+  Account Holder  : Saiful Rahman
+  Account Number  : ACC01745
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 329.48 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x48bac9a013224806a8ddcbacfe28a5fa8139b7751641cdc0a2ce4a507f837c2c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

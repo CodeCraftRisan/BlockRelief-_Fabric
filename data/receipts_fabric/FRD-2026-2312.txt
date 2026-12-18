@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2312
+  Victim ID       : V1958
+  NID             : e27b844ade44e56be3ae6b04179edf38dacdcfd7680f9a58b148f33436e52a0c
+  Account Holder  : Saleha Miah
+  Account Number  : ACC01958
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 191.47 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3ab2597a22085800fb90321fcf964fe048e324de7a91a07b5f4312ee5ae7ba44
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

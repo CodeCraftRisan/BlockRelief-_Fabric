@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2897
+  Victim ID       : V377
+  NID             : 28ba6112c081519a5251c0f5ff76507373382100245cf943df4123389a2ce334
+  Account Holder  : Shohag Alam
+  Account Number  : ACC00377
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,384.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8e39e4677930707dc596ece86d8f294ccff53daa1f133d9f9ae035f964980895
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

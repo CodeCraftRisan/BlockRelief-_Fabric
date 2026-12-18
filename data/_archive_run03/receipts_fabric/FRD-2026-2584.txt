@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2584
+  Victim ID       : V064
+  NID             : 786f3eea32dfd39cce5c0f01e4fbdad5cf984fd879ef47b344e4d24fca3a6ebf
+  Account Holder  : Jubayer Miah
+  Account Number  : ACC00064
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,975.69 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0753884166df622de7d493b2f37e00cc9be4b68fb423a199e6e64940752b12a3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

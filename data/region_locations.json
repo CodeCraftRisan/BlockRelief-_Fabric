@@ -1,0 +1,58 @@
+{
+  "FENI": {
+    "district": "Feni",
+    "division": "Chattogram",
+    "latitude": 23.0159,
+    "longitude": 91.3976,
+    "nameBangla": "ফেনী",
+    "nameEnglish": "Feni"
+  },
+  "JAMALPUR": {
+    "district": "Jamalpur",
+    "division": "Mymensingh",
+    "latitude": 24.9375,
+    "longitude": 89.9378,
+    "nameBangla": "জামালপুর",
+    "nameEnglish": "Jamalpur"
+  },
+  "KURIGRAM": {
+    "district": "Kurigram",
+    "division": "Rangpur",
+    "latitude": 25.8072,
+    "longitude": 89.6295,
+    "nameBangla": "কুড়িগ্রাম",
+    "nameEnglish": "Kurigram"
+  },
+  "NETROKONA": {
+    "district": "Netrokona",
+    "division": "Mymensingh",
+    "latitude": 24.8709,
+    "longitude": 90.7279,
+    "nameBangla": "নেত্রকোনা",
+    "nameEnglish": "Netrokona"
+  },
+  "SUNAMGANJ": {
+    "district": "Sunamganj",
+    "division": "Sylhet",
+    "latitude": 25.0658,
+    "longitude": 91.395,
+    "nameBangla": "সুনামগঞ্জ",
+    "nameEnglish": "Sunamganj"
+  },
+  "SYLHET": {
+    "district": "Sylhet",
+    "division": "Sylhet",
+    "latitude": 24.8949,
+    "longitude": 91.8687,
+    "nameBangla": "সিলেট",
+    "nameEnglish": "Sylhet"
+  },
+  "2": {
+    "district": "barishal",
+    "division": "barishal",
+    "latitude": 24.99,
+    "longitude": 89.67,
+    "nameBangla": "",
+    "nameEnglish": "barishal"
+  }
+}

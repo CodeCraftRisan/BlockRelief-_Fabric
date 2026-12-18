@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0290
+  Victim ID       : V291
+  NID             : 53f0085c84055b247d788dfde926a7c971b175b59fc9bc221980371a94218fbc
+  Account Holder  : Ayesha Biswas
+  Account Number  : ACC00291
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 737.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe911585185c32f51bf75aaba3d49b757757d02a9d303aa29ff2f0d4be00ab11d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

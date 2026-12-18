@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1231
+  Victim ID       : V845
+  NID             : f5ccedac37e2153cd3897314a535086218b85d1f7ffbcbf9904016dd6d2420bd
+  Account Holder  : Taslima Bhuiyan
+  Account Number  : ACC00845
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 401.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:40
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf0c74cf8494f46f9bdfcb3c73ad17c74d8f047419027e81e720d9c9831bc68ed
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

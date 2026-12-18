@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1041
+  Victim ID       : V646
+  NID             : 9760c536006867fbd145707a2aba4857276c91000293fe2ba1315d2062efd661
+  Account Holder  : Karim Khan
+  Account Number  : ACC00646
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 567.67 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbd96b9d921cb946024c07b1a04eeec0e5f2224eca4ef70fab77409d9ad7c3a6b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

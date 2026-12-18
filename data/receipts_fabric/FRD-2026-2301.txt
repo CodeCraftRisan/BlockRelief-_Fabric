@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2301
+  Victim ID       : V1946
+  NID             : 290141e386384896757b68a745e15af2ec786db7943f9bbf6780ed78f9ee2364
+  Account Holder  : Sabina Sarker
+  Account Number  : ACC01946
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 208.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb72eaf22ce448a20b4751f50d1c0b0891366cd45e8bb61de6a0ad7ba9da69edd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

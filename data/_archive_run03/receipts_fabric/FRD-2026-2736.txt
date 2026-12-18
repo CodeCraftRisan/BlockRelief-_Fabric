@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2736
+  Victim ID       : V216
+  NID             : 69cad6f55b817c416605d13672183d81b9fc9cac74190f199403d21f63d85645
+  Account Holder  : Fahim Sarker
+  Account Number  : ACC00216
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,859.31 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x22de35576b318818a3c4ca0fdf5f95073efd3eafa7196aee76766ed0c7372b5e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2401
+  Victim ID       : V2058
+  NID             : d14d5c8b8e9228d556c936aff49466dc616999e8ad3f9ed2d8c86a5655a58c0f
+  Account Holder  : Zahura Sarker
+  Account Number  : ACC02058
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 246.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd6c0234c84502c6d35ba3e334a02ce6da47b0e32c5e447635df8bdcf758c8ab1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

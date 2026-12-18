@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1702
+  Victim ID       : V1335
+  NID             : 23f103101d647159cc97904ce640c5ddc763a1419b56cf1bc60ce422844f5050
+  Account Holder  : Rekha Mondal
+  Account Number  : ACC01335
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 372.10 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5438d1945daae30305f7464eaff4d16cfc4f8a53b304bd2cdec2c99d7553c86d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

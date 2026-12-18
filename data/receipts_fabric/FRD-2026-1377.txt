@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1377
+  Victim ID       : V993
+  NID             : e37cc2da9ee089bbf8d16b2d82e752dd197720608c4b6b9f38996531158e49b0
+  Account Holder  : Shahnaz Sheikh
+  Account Number  : ACC00993
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 545.61 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:21
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd59c43cbc29f901da25438b3a7a40bc6d8209adc9cf2dc181ea13ca0a8cdfc27
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

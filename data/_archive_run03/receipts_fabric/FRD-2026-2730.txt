@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2730
+  Victim ID       : V210
+  NID             : 86353aa45baa101fa9aa221e71c5076722805c71ac7999b59e3377b27a955f9b
+  Account Holder  : Sabina Khandaker
+  Account Number  : ACC00210
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,936.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x112aac1490e87e03e152e5583f76ac7e60d3384982cf561f439f4c9348678da8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

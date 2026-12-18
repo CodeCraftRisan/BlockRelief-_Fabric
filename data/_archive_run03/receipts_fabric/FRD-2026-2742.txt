@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2742
+  Victim ID       : V222
+  NID             : dd5a9c22459853e882c8ab7f021b370a913dfd0ca4061357948db3e2c5900912
+  Account Holder  : Zahura Miah
+  Account Number  : ACC00222
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,822.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe8749a0844d7515f1540144c98b99aaf8a7974340d3447641e4b215956701122
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

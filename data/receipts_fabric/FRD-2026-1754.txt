@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1754
+  Victim ID       : V1387
+  NID             : 6e6a350c5d5fa2c33fabed6fa6787e6938cdf168e4b2f87627842b5f7916e01c
+  Account Holder  : Shirin Aktar
+  Account Number  : ACC01387
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 388.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd28afb2a2a3c77db6eb4661a74dbb6050a0d51c39f2b1b82a4e170f572ea9656
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

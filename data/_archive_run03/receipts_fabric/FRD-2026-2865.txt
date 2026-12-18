@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2865
+  Victim ID       : V345
+  NID             : b2fa6c5edb248b65eba2b95fe1426f856c93e63a1bacd7f8d307308e91c4f66a
+  Account Holder  : Roksana Ahmed
+  Account Number  : ACC00345
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,215.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x91da2773a1656664f18e5d496d33bfe6be12f4c3cdeadb1984aa8ffa0bb769bb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

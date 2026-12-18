@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2171
+  Victim ID       : V1813
+  NID             : cacfd7ab2a6cbe238ffa3accdcf3e3f30c958a3297be55929ed5a03522fbc818
+  Account Holder  : Anwara Haque
+  Account Number  : ACC01813
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 195.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9e47262443a6c1f57324d11ec4654472e78949ce165bb787d6663cf242ce1152
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

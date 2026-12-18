@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1336
+  Victim ID       : V950
+  NID             : 7f76c7ec83c67ef4f6ff0d36daab122aa9a2d7bbfbb854a1fe8d8bb8c5e24b7e
+  Account Holder  : Runa Haque
+  Account Number  : ACC00950
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 575.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9f0cfc6812246ae328d61ea98ee87e03439c84e4d1ff7797d40f748fa2609d71
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

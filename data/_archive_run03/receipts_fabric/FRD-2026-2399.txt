@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2399
+  Victim ID       : 299
+  NID             : 93203205d04665c03c0230dfaaafac7d15815dda5bccda7b2bfb468d0c0822a1
+  Account Holder  : Karim Mia
+  Account Number  : ACC00299
+  MFS Linked      : MFS-P00006
+  Mobile          : +88016
+
+  Amount Paid     : 1,821.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x679eeb11904f9a430d992bff87b4ed87a2a9218149c0260444b1639bf4ceeb27
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

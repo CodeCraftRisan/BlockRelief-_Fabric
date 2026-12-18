@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlockRelief — ব্লকচেইন ভিত্তিক বন্যা ত্রাণ বিতরণ | Hyperledger Fabric</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<style>
+  :root {
+    /* ===== Monsoon Ledger palette ===== */
+    --ink:#0c2226;        /* base background — deep river slate */
+    --ink-2:#122f34;      /* panel background */
+    --ink-3:#173a40;      /* raised panel / hover */
+    --line:#28494c;       /* hairline rule, borders */
+    --line-soft:#1c3a3e;
+    --paper:#eef1e6;      /* primary text — ledger paper tone */
+    --muted:#9bb2ac;      /* secondary text */
+    --faint:#5f7d78;      /* tertiary / captions */
+    --gold:#caa04a;       /* brass / taka accent */
+    --gold-deep:#8f7128;
+    --gold-soft:rgba(202,160,74,.14);
+    --river:#3f9c93;      /* primary accent — flowing water */
+    --river-soft:rgba(63,156,147,.14);
+    --rust:#b1573c;       /* flood mud / alert / high severity */
+    --rust-soft:rgba(177,87,60,.16);
+    --verified:#5da77c;   /* paid / confirmed */
+    --verified-soft:rgba(93,167,124,.14);
+    --indigo:#7683b0;     /* endorsement / policy accent */
+    --font-display:'Noto Serif Bengali','Fraunces',Georgia,serif;
+    --font-body:'Hind Siliguri','Inter',system-ui,sans-serif;
+    --font-mono:'JetBrains Mono','Noto Sans Mono',monospace;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family:var(--font-body); background:var(--ink); color:var(--paper);
+    min-height:100vh; line-height:1.65; font-size:15px;
+    background-image:
+      radial-gradient(circle at 12% -8%, rgba(63,156,147,.10), transparent 40%),
+      radial-gradient(circle at 92% 6%, rgba(202,160,74,.08), transparent 38%),
+      linear-gradient(180deg, var(--ink) 0%, #0a1c1f 100%);
+    position:relative;
+  }
+  body::before {
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  }
+  ::selection { background:var(--gold-soft); color:var(--paper); }
+  h1,h2,h3,h4 { font-family:var(--font-display); font-weight:700; letter-spacing:.1px; }
+  ::-webkit-scrollbar{width:10px;height:10px;} ::-webkit-scrollbar-track{background:var(--ink-2);}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;}
+
+  a, button { font-family:inherit; }
+  button:focus-visible, input:focus-visible, select:focus-visible, .lg-tab:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+
+  .lg-topbar { background:rgba(12,34,38,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:14px 28px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; gap:16px; }
+  .lg-brand { display:flex; align-items:center; gap:11px; }
+  .lg-seal-mark { width:34px; height:34px; border-radius:50%; border:1.5px solid var(--gold); display:flex; align-items:center;
+    justify-content:center; flex-shrink:0; background:radial-gradient(circle at 35% 30%, rgba(202,160,74,.18), transparent 70%); }
+  .lg-brand-name { font-family:var(--font-display); font-weight:800; font-size:18.5px; letter-spacing:.2px; line-height:1.1; }
+  .lg-brand-name .dot { color:var(--gold); }
+  .lg-brand-tag { font-family:var(--font-mono); font-size:9.5px; color:var(--muted); letter-spacing:1.6px; text-transform:uppercase; margin-top:2px; }
+  .lg-nav { display:flex; gap:2px; align-items:center; }
+  .lg-tab { background:transparent; border:none; border-bottom:2px solid transparent; color:var(--muted); padding:9px 15px 12px;
+    cursor:pointer; font-weight:600; font-size:13.5px; font-family:var(--font-body); transition:color .18s, border-color .18s; }
+  .lg-tab:hover { color:var(--paper); }
+  .lg-tab.active { color:var(--gold); border-bottom-color:var(--gold); }
+  .lg-lang-btn { background:transparent; border:1px solid var(--line); color:var(--river); padding:7px 14px;
+    border-radius:20px; cursor:pointer; font-weight:700; font-size:12.5px; font-family:var(--font-mono); transition:border-color .18s; }
+  .lg-lang-btn:hover { border-color:var(--river); }
+  .lg-container { max-width:1220px; margin:0 auto; padding:26px 24px 10px; position:relative; z-index:1; }
+
+  .lg-hero { display:grid; grid-template-columns:1.05fr .95fr; gap:44px; padding:52px 4px 28px; align-items:center; }
+  .lg-eyebrow { display:inline-flex; align-items:center; gap:8px; font-family:var(--font-mono); font-size:11px; letter-spacing:2px;
+    color:var(--river); text-transform:uppercase; margin-bottom:20px; }
+  .lg-eyebrow::before { content:""; width:16px; height:1px; background:var(--river); display:inline-block; }
+  .lg-hero h1 { font-size:38px; line-height:1.28; margin-bottom:16px; color:var(--paper); }
+  .lg-hero h1 .grad { color:var(--gold); }
+  .lg-hero p { color:var(--muted); font-size:15px; max-width:520px; margin-bottom:22px; }
+  .lg-hero-note { border-left:2px solid var(--gold); padding-left:14px; color:var(--faint); font-size:12.5px; font-style:italic;
+    max-width:480px; margin-bottom:26px; }
+  .lg-hero-btns { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:34px; }
+  .lg-btn { border:none; padding:12px 24px; border-radius:8px; cursor:pointer; font-weight:700; font-size:13.5px;
+    font-family:var(--font-body); transition:transform .15s, box-shadow .15s, background .15s; display:inline-flex; align-items:center; gap:8px; }
+  .lg-btn.primary { background:var(--gold); color:#1c1204; box-shadow:0 4px 18px rgba(202,160,74,.22); }
+  .lg-btn.primary:hover { transform:translateY(-1px); box-shadow:0 8px 22px rgba(202,160,74,.3); }
+  .lg-btn.river { background:var(--river); color:#062522; box-shadow:0 4px 18px rgba(63,156,147,.22); }
+  .lg-btn.river:hover { transform:translateY(-1px); box-shadow:0 8px 22px rgba(63,156,147,.3); }
+  .lg-btn.ghost { background:transparent; border:1px solid var(--line); color:var(--paper); }
+  .lg-btn.ghost:hover { border-color:var(--gold); color:var(--gold); }
+  .lg-btn:disabled { opacity:.45; cursor:not-allowed; transform:none !important; box-shadow:none !important; }
+  .lg-hero-stats { display:flex; gap:30px; flex-wrap:wrap; }
+  .lg-hstat .n { font-family:var(--font-mono); font-size:21px; font-weight:700; color:var(--gold); }
+  .lg-hstat .l { color:var(--faint); font-size:11px; margin-top:2px; text-transform:uppercase; letter-spacing:.5px; }
+
+  .lg-ledger-panel { background:var(--ink-2); border:1px solid var(--line); border-radius:12px; padding:18px 18px 14px; position:relative; }
+  .lg-ledger-panel::before { content:""; position:absolute; top:0; left:20px; width:46px; height:6px; background:var(--gold);
+    border-radius:0 0 4px 4px; }
+  .lg-ledger-head { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:12px; padding-top:4px; }
+  .lg-ledger-title { font-family:var(--font-mono); font-size:10.5px; letter-spacing:1.6px; color:var(--river); text-transform:uppercase; }
+  .lg-ledger-live { display:flex; align-items:center; gap:6px; font-family:var(--font-mono); font-size:10px; color:var(--verified); }
+  .lg-pulse { width:6px; height:6px; border-radius:50%; background:var(--verified); animation:lgpulse 1.8s infinite; }
+  @keyframes lgpulse { 0%,100%{opacity:1;} 50%{opacity:.25;} }
+  .lg-block { display:flex; align-items:center; gap:12px; padding:9px 10px; border-radius:7px; border:1px solid var(--line-soft);
+    background:var(--ink-3); margin-bottom:7px; font-size:12.5px; }
+  .lg-block .h { font-family:var(--font-mono); color:var(--gold); font-size:11px; width:52px; flex-shrink:0; }
+  .lg-block .mid { flex:1; min-width:0; }
+  .lg-block .mid .id { font-family:var(--font-mono); font-size:11px; color:var(--paper); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .lg-block .mid .meta { color:var(--faint); font-size:10.5px; margin-top:1px; }
+  .lg-block .amt { font-family:var(--font-mono); color:var(--verified); font-weight:700; font-size:12px; flex-shrink:0; }
+  .lg-ledger-empty { color:var(--faint); font-size:12.5px; text-align:center; padding:26px 10px; }
+
+  .lg-gauge-wrap { display:flex; gap:18px; align-items:flex-end; }
+  .lg-gauge { width:46px; height:150px; border:1px solid var(--line); border-radius:8px; position:relative; overflow:hidden;
+    background:repeating-linear-gradient(180deg, transparent, transparent 14px, var(--line-soft) 14px, var(--line-soft) 15px); flex-shrink:0; }
+  .lg-gauge-fill { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(180deg, var(--river), #276b64);
+    transition:height 1s cubic-bezier(.3,.8,.4,1); }
+  .lg-gauge-fill::before { content:""; position:absolute; top:-6px; left:0; right:0; height:12px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 8 Q5 2 10 8 T20 8 T30 8 T40 8 V12 H0 Z' fill='%233f9c93'/%3E%3C/svg%3E");
+    background-repeat:repeat-x; background-size:40px 12px; animation:lgwave 3.2s linear infinite; opacity:.9; }
+  @keyframes lgwave { from{background-position-x:0;} to{background-position-x:40px;} }
+  .lg-gauge-tick { position:absolute; left:0; right:0; height:1px; background:var(--line); }
+  .lg-gauge-info { flex:1; }
+  .lg-gauge-pct { font-family:var(--font-mono); font-size:26px; font-weight:700; color:var(--river); line-height:1; }
+  .lg-gauge-label { font-family:var(--font-mono); font-size:10px; letter-spacing:1.3px; color:var(--faint); text-transform:uppercase; margin:6px 0 12px; }
+  .lg-gauge-row { display:flex; justify-content:space-between; font-size:12.5px; padding:6px 0; border-top:1px solid var(--line-soft); }
+  .lg-gauge-row .k { color:var(--faint); }
+  .lg-gauge-row .v { font-family:var(--font-mono); font-weight:600; }
+
+  .lg-section { margin:44px 0; }
+  .lg-section-title { font-size:20px; margin-bottom:5px; }
+  .lg-section-sub { color:var(--faint); font-size:13px; margin-bottom:20px; }
+  .lg-live-update { display:inline-flex; align-items:center; gap:7px; margin-left:8px; padding:3px 9px;
+    border:1px solid rgba(93,167,124,.42); border-radius:20px; color:var(--verified); background:var(--verified-soft);
+    font-family:var(--font-mono); font-size:10px; vertical-align:middle; }
+  .lg-live-update::before { content:""; width:6px; height:6px; border-radius:50%; background:currentColor; }
+  .lg-rule { height:1px; background:linear-gradient(90deg, var(--line), transparent); margin:6px 0 22px; }
+
+  .lg-dossier-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  .lg-dossier { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:22px; position:relative; }
+  .lg-dossier .tab { position:absolute; top:-1px; left:18px; background:var(--ink-2); border:1px solid var(--line); border-bottom:none;
+    border-radius:6px 6px 0 0; padding:3px 10px; font-family:var(--font-mono); font-size:9.5px; letter-spacing:1px; color:var(--gold);
+    transform:translateY(-100%); text-transform:uppercase; }
+  .lg-dossier h4 { font-size:15px; margin-bottom:9px; color:var(--paper); }
+  .lg-dossier p { color:var(--muted); font-size:13px; }
+  .lg-dossier ul { list-style:none; margin-top:8px; }
+  .lg-dossier li { color:var(--muted); font-size:12.5px; padding:4px 0; padding-left:16px; position:relative; }
+  .lg-dossier li::before { content:"—"; color:var(--gold); position:absolute; left:0; }
+
+  .lg-seal { display:inline-flex; align-items:center; gap:5px; padding:2px 10px 2px 8px; border-radius:20px; font-size:10px;
+    font-weight:700; font-family:var(--font-mono); letter-spacing:.4px; border:1px solid; }
+  .lg-seal::before { content:""; width:6px; height:6px; border-radius:50%; }
+  .lg-seal.high { color:var(--rust); border-color:rgba(177,87,60,.4); background:var(--rust-soft); }
+  .lg-seal.high::before { background:var(--rust); }
+  .lg-seal.med { color:var(--gold); border-color:rgba(202,160,74,.4); background:var(--gold-soft); }
+  .lg-seal.med::before { background:var(--gold); }
+  .lg-seal.low { color:var(--verified); border-color:rgba(93,167,124,.4); background:var(--verified-soft); }
+  .lg-seal.low::before { background:var(--verified); }
+  .lg-map-layout { display:grid; grid-template-columns:minmax(0,1fr) 360px; gap:16px; align-items:stretch; }
+  .lg-map-shell { position:relative; min-width:0; border:1px solid #75b8df; border-radius:14px; overflow:hidden; box-shadow:0 18px 50px rgba(0,0,0,.24); }
+  .lg-relief-map { height:590px; background:#edf2f5; }
+  .lg-map-help { position:absolute; z-index:500; right:14px; top:14px; padding:7px 10px; border-radius:6px;
+    color:#29424f; background:rgba(255,255,255,.93); box-shadow:0 2px 10px rgba(0,45,73,.2); font-size:10.5px; pointer-events:none; transition:opacity .18s; }
+  .lg-vulnerability-legend { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:12px; color:var(--paper); }
+  .lg-vulnerability-legend h4 { font-family:var(--font-body); color:var(--faint); font-size:12px; margin-right:4px; }
+  .lg-vulnerability-legend .item { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:6px 10px;
+    background:var(--ink-2); border:1px solid var(--line); border-radius:22px; font-weight:700; font-size:11px; }
+  .lg-vulnerability-legend .label { display:flex; align-items:center; gap:8px; }
+  .lg-map-pin { width:14px; height:18px; border-radius:50% 50% 50% 0; transform:rotate(-45deg); border:1px solid rgba(0,0,0,.45);
+    box-shadow:0 2px 4px rgba(0,0,0,.3); }
+  .lg-pipeline { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:10px 0 18px; }
+  .lg-pipeline .step { color:var(--paper); background:var(--ink-3); border:1px solid var(--line); border-radius:6px; padding:7px 11px;
+    font-family:var(--font-mono); font-size:10px; }
+  .lg-pipeline .active { color:#092a2d; background:var(--river); border-color:var(--river); font-weight:700; }
+  .lg-pipeline .arrow { color:var(--gold); }
+  .lg-bd-reset { background:white; border:2px solid rgba(0,0,0,.25); border-radius:4px; color:#145a82; width:34px; height:34px;
+    display:grid; place-items:center; cursor:pointer; font-size:17px; font-weight:700; box-shadow:0 1px 5px rgba(0,0,0,.25); }
+  .lg-bd-reset:hover { background:#f1f7fa; }
+  .lg-map-details { min-width:0; height:590px; overflow-y:auto; color:#29424f; background:#d8ecf8; border:1px solid #75b8df;
+    border-radius:14px; box-shadow:0 18px 50px rgba(0,0,0,.2); scrollbar-width:thin; }
+  .lg-map-details .head { padding:18px 18px 14px; background:#c7e2f4; border-bottom:1px solid #9bbfd5; position:sticky; top:0; z-index:2; }
+  .lg-map-details h3 { color:#17394b; font-family:var(--font-body); font-size:19px; margin:0 0 3px; }
+  .lg-map-details .coords { font-size:10px; color:#526c79; font-family:var(--font-mono); }
+  .lg-map-details .score { display:flex; justify-content:space-between; align-items:center; margin:14px 16px 9px; padding:12px;
+    background:#145a82; color:white; font-weight:700; border-radius:6px; }
+  .lg-map-details .score strong { font-family:var(--font-mono); font-size:20px; }
+  .lg-map-details .body { padding:0 16px 18px; }
+  .lg-map-popup-row { display:flex; justify-content:space-between; gap:16px; border-top:1px solid #accbdb; padding:7px 0; font-size:11.5px; }
+  .lg-map-popup-row strong { text-align:right; color:#17394b; }
+  .lg-detail-empty { height:100%; display:grid; place-items:center; padding:30px; color:#526c79; text-align:center; }
+  .lg-factor { margin:7px 0; }
+  .lg-factor .meta { display:flex; justify-content:space-between; font-size:10.5px; }
+  .lg-factor .bar { height:5px; margin-top:3px; background:#b7d2df; border-radius:4px; overflow:hidden; }
+  .lg-factor .fill { height:100%; background:#267ead; border-radius:4px; }
+  .lg-map-note { color:var(--faint); font-size:11.5px; margin-top:10px; }
+  .lg-campaign-head { display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin:26px 0 12px; }
+  .lg-campaign-head h2 { font-size:18px; margin:0; }
+  .lg-campaign-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:14px; margin-bottom:24px; }
+  .lg-campaign { background:var(--ink-2); border:1px solid var(--line); border-radius:11px; padding:18px; position:relative; overflow:hidden; }
+  .lg-campaign::before { content:""; position:absolute; left:0; top:0; right:0; height:3px; background:var(--river); }
+  .lg-campaign.complete::before { background:var(--verified); }
+  .lg-campaign .top { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+  .lg-campaign h3 { font-size:15px; margin:0 0 4px; }
+  .lg-campaign .place { color:var(--faint); font-size:11px; }
+  .lg-campaign-status { flex-shrink:0; padding:3px 8px; border-radius:12px; color:var(--river); border:1px solid rgba(63,156,147,.45);
+    background:var(--river-soft); font-family:var(--font-mono); font-size:9px; font-weight:700; letter-spacing:.4px; }
+  .lg-campaign-status.funded { color:var(--gold); border-color:rgba(202,160,74,.4); background:var(--gold-soft); }
+  .lg-campaign-status.completed { color:var(--verified); border-color:rgba(93,167,124,.4); background:var(--verified-soft); }
+  .lg-campaign-money { display:flex; justify-content:space-between; gap:12px; margin:15px 0 7px; font-family:var(--font-mono); font-size:11px; }
+  .lg-campaign-money strong { color:var(--paper); }
+  .lg-campaign-track { height:8px; border-radius:8px; overflow:hidden; background:var(--ink-3); }
+  .lg-campaign-track span { display:block; height:100%; border-radius:8px; background:linear-gradient(90deg,var(--river),var(--verified)); }
+  .lg-campaign-meta { display:flex; justify-content:space-between; gap:12px; color:var(--faint); font-size:10.5px; margin:8px 0 14px; }
+  .lg-campaign-events { border-top:1px solid var(--line-soft); margin-top:12px; padding-top:9px; }
+  .lg-campaign-event { display:flex; justify-content:space-between; gap:12px; color:var(--muted); font-size:10.5px; padding:3px 0; }
+
+  .lg-quote { border-left:2px solid var(--gold); padding:16px 22px; margin:14px 0; background:linear-gradient(90deg, var(--gold-soft), transparent 60%); border-radius:0 8px 8px 0; }
+  .lg-quote .q { font-family:var(--font-display); font-size:15.5px; font-style:italic; color:var(--paper); line-height:1.5; }
+  .lg-quote .a { color:var(--faint); font-size:11.5px; margin-top:8px; font-family:var(--font-mono); letter-spacing:.4px; }
+
+  .lg-portal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .lg-portal { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:0; cursor:pointer;
+    transition:transform .2s, border-color .2s; position:relative; overflow:hidden; }
+  .lg-portal:hover { transform:translateY(-3px); border-color:var(--gold); }
+  .lg-portal .fold-tab { background:var(--ink-3); border-bottom:1px solid var(--line); padding:8px 16px; font-family:var(--font-mono);
+    font-size:10px; letter-spacing:1.4px; color:var(--faint); text-transform:uppercase; display:flex; justify-content:space-between; }
+  .lg-portal .body { padding:20px 20px 24px; }
+  .lg-portal .icon { margin-bottom:12px; }
+  .lg-portal h3 { font-size:16.5px; margin-bottom:7px; }
+  .lg-portal p { color:var(--muted); font-size:12.5px; }
+  .lg-portal .go { color:var(--gold); font-size:16px; opacity:0; transition:opacity .2s; }
+  .lg-portal:hover .go { opacity:1; }
+
+  .lg-stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:13px; margin-bottom:20px; }
+  .lg-stat { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:16px 17px; }
+  .lg-stat .label { color:var(--faint); font-size:10.5px; text-transform:uppercase; letter-spacing:.7px; font-family:var(--font-mono); }
+  .lg-stat .value { font-size:21px; font-weight:700; margin-top:7px; color:var(--river); font-family:var(--font-mono); }
+  .lg-stat .value.gold{color:var(--gold);} .lg-stat .value.verified{color:var(--verified);} .lg-stat .value.rust{color:var(--rust);}
+  .lg-stat .sub { color:var(--faint); font-size:10.5px; margin-top:3px; }
+  .lg-card { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .lg-card h3 { font-size:14.5px; margin-bottom:14px; color:var(--gold); font-family:var(--font-display); display:flex; align-items:center; gap:8px; }
+  .lg-grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th { text-align:left; color:var(--faint); font-weight:600; padding:9px 10px; border-bottom:1px solid var(--line);
+    font-family:var(--font-mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.4px; }
+  td { padding:9px 10px; border-bottom:1px solid var(--line-soft); }
+  tr:hover td { background:rgba(63,156,147,.05); }
+  .mono { font-family:var(--font-mono); font-size:11px; color:var(--muted); }
+  .lg-pill { padding:2px 10px; border-radius:12px; font-size:10.5px; font-weight:700; font-family:var(--font-mono); }
+  .lg-pill.yes { background:var(--verified-soft); color:var(--verified); }
+  .lg-pill.no { background:var(--rust-soft); color:var(--rust); }
+  .lg-pill.ok { background:rgba(126,200,160,.15); color:#7ed1a0; }
+  .lg-pill.warn { background:rgba(245,180,80,.18); color:#f5b450; }
+  .lg-pill.danger { background:rgba(220,80,90,.18); color:#e05866; }
+  .lg-table-wrap { max-height:420px; overflow:auto; border-radius:6px; }
+
+  .lg-form-row { margin-bottom:18px; }
+  .lg-form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px 18px; }
+  .lg-field label { display:block; color:var(--faint); font-size:11px; font-family:var(--font-mono); margin-bottom:3px; text-transform:uppercase; letter-spacing:.4px; }
+  .lg-field input { width:100%; }
+  label { display:block; color:var(--faint); font-size:11.5px; margin-bottom:7px; font-weight:600; font-family:var(--font-mono);
+    text-transform:uppercase; letter-spacing:.4px; }
+  input, select { background:transparent; border:none; border-bottom:1.5px solid var(--line); color:var(--paper); padding:9px 2px;
+    width:100%; font-size:14.5px; font-family:var(--font-body); border-radius:0; }
+  input:focus, select:focus { outline:none; border-bottom-color:var(--gold); }
+  select option { background:var(--ink-2); }
+  .lg-row { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--line-soft); font-size:13px; }
+  .lg-row .k { color:var(--faint); }
+  .lg-msg { font-size:12.5px; margin-top:10px; padding:8px 12px; border-radius:6px; }
+  .lg-msg.err { color:var(--rust); background:var(--rust-soft); }
+  .lg-msg.ok { color:var(--verified); background:var(--verified-soft); }
+  .lg-wallet { border:1px solid rgba(63,156,147,.42); background:rgba(63,156,147,.08); border-radius:9px; padding:14px 15px; margin:2px 0 18px; }
+  .lg-wallet-head { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+  .lg-wallet-name { color:var(--paper); font-weight:700; font-size:14px; }
+  .lg-wallet-account { color:var(--faint); font:11px var(--font-mono); margin-top:4px; }
+  .lg-wallet-balance { color:var(--verified); font:700 20px var(--font-mono); white-space:nowrap; }
+  .lg-wallet-note { color:var(--muted); font-size:11px; margin-top:10px; padding-top:9px; border-top:1px solid var(--line-soft); }
+  .muted { color:var(--muted); }
+
+  .lg-badge-chain { display:inline-flex; align-items:center; gap:7px; background:var(--verified-soft); color:var(--verified);
+    border:1px solid rgba(93,167,124,.35); padding:5px 13px; border-radius:20px; font-size:11px; font-weight:700; font-family:var(--font-mono); }
+  .lg-badge-chain .dotlive { width:6px; height:6px; border-radius:50%; background:var(--verified); animation:lgpulse 1.8s infinite; }
+
+  .lg-login-box { background:var(--ink-3); border:1px solid var(--line); border-radius:8px; padding:16px; }
+
+  .lg-footer { text-align:center; color:var(--faint); font-size:11.5px; padding:34px 0 24px; border-top:1px solid var(--line);
+    margin-top:46px; font-family:var(--font-mono); letter-spacing:.3px; }
+
+  @media(max-width:900px){
+    .lg-hero{ grid-template-columns:1fr; padding-top:34px; }
+    .lg-portal-grid{ grid-template-columns:1fr; }
+    .lg-grid-2{ grid-template-columns:1fr; }
+    .lg-hero h1{ font-size:29px; }
+    .lg-nav{ display:none; }
+    .lg-map-layout{grid-template-columns:1fr;}
+    .lg-relief-map{height:500px;}
+    .lg-map-details{height:auto;max-height:none;overflow:visible;}
+    .lg-map-details .head{position:static;}
+  }
+  @media(max-width:650px){
+    .lg-map-help{top:auto;bottom:12px;right:12px;}
+    .lg-relief-map{height:430px;}
+    .lg-vulnerability-legend h4{width:100%;}
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { useState, useEffect, useRef } = React;
+const API = window.location.origin;
+
+const T = {
+  en: {
+    tagline:"BLOCKCHAIN • BANGLADESH • FLOOD RELIEF", tagline2:"HYPERLEDGER FABRIC LEDGER",
+    hero1:"Deliver ", heroGrad:"fast, transparent & tamper-proof", hero2:" flood relief",
+    heroSub:"Families in Sylhet, Sunamganj, Kurigram and other flood-affected regions urgently need food, clean water and emergency aid. BlockRelief ensures every taka — from donation to distribution — is written to an immutable Hyperledger Fabric ledger.",
+    heroNote:"When every transaction is endorsed by multiple organizations and recorded immutably, relief reaches the right people — quickly and fairly.",
+    donateNow:"Donate Now", checkStatus:"Check Relief Status", enterAdmin:"Admin Ledger",
+    statRegistered:"Beneficiaries Registered", statDonated:"Total Donated", statAllocated:"Fund Allocated", statOnChain:"On Blockchain",
+    mission:"Our Mission", missionSub:"Transparent, need-based and corruption-free flood relief distribution",
+    whyTitle:"Why This Platform Matters", why1:"Verified beneficiaries — every person is identity-checked",
+    why2:"Need-based allocation — Fuzzy AHP vulnerability scoring",
+    why3:"Multi-organization endorsement — no single point of fraud",
+    why4:"Immutable records — donors can trace every taka",
+    regions:"Flood Watch — Affected Regions", regionsSub:"Flood-affected areas in the current campaign",
+    quote1:"Even a small donation can provide one meal, medicine, or safe drinking water for a family.",
+    quote1a:"BlockRelief Platform",
+    quote2:"Transparency is not just about seeing — it's about trusting.",
+    quote2a:"Mission Statement",
+    choosePortal:"Choose Your Portal", portalAdmin:"Admin", portalAdminD:"Manage relief fund, beneficiaries, verification & distribution operations on the blockchain",
+    portalDonor:"Donor", portalDonorD:"Donate through transparent, trackable channels and see your impact",
+    portalRecipient:"Recipient", portalRecipientD:"View your registration, relief status & allocation on-chain",
+    admin:"Admin", donor:"Donor", recipient:"Recipient", home:"Home",
+    affected:"Affected Beneficiaries", allocated:"Total Allocated", donated:"Total Donated",
+    reserve:"Reserve Pool", distributed:"Distribution", avgScore:"Avg. Vulnerability Score", verification:"Verification Rate",
+    fundProgress:"Fund Collection — Water Level", target:"Target Fund", victimPool:"Victim Pool", finalized:"Distribution Finalized",
+    victimsList:"All Registered Beneficiaries (On-Chain)", id:"ID", name:"Name", score:"Score",
+    amount:"Allocated (BDT)", paid:"Paid", hash:"Identity Hash (SHA-256)", paidYes:"YES", paidNo:"NO", pending:"PENDING",
+    distribute:"Finalize Distribution", distDesc:"Endorsed by Org1 (Government) + Org2 (Relief Agency)",
+    distributeDone:"Distribution already finalized", distOk:"Distribution finalized on Fabric", distErr:"Distribution failed",
+    donationHistory:"Donation History (On-Chain)", donationId:"Donation ID", methodL:"Method", status:"Status", time:"Time",
+    smsLog:"SMS Notification Log", mobileL:"Mobile", message:"Message",
+    chainStatus:"Connected to Hyperledger Fabric", donorPortal:"Donate to Flood Relief",
+    donorSub:"Your donation is recorded on the Fabric blockchain with two-organization endorsement.",
+    amountL:"Donation Amount (BDT)", method:"Payment Method", mobile:"Mobile Number", regionL:"Donation Region",
+    emailL:"Email Address", otpL:"Enter OTP", sendOtp:"Send OTP", donateBtn:"Confirm Donation", donationImpact:"Your Donation Impact",
+    smsSent:"OTP sent to mobile", emailSent:"OTP sent to email", deliveryFailed:"SMS delivery failed — using email backup",
+    simulatedMode:"Demo mode: OTP shown below", noEmail:"Optional: provide email for backup OTP",
+    impact1:"Every ৳500 provides a family with emergency food for 3 days",
+    impact2:"Every ৳2,000 helps repair a damaged home",
+    impact3:"Every ৳5,000 supplies clean drinking water for a week",
+    recentDonations:"Recent Donations", recipientTitle:"Check Relief Status",
+    adminViewRegion:"Admin View: Region Filter", allRegions:"All Regions",
+    regionVictims:"Region Victims", regionDonations:"Region Donations", regionDistribute:"Finalize Region Distribution",
+    regionStats:"Region Statistics", selectRegion:"Select Region",
+    recipientSub:"Search a beneficiary on the blockchain by Victim ID or Identity Hash",
+    searchPh:"Enter Victim ID (e.g. 1) or Identity Hash", searchBtn:"Search",
+    lookupNotFound:"Not found on-chain", lookupFound:"Found on-chain — record verified",
+    regInfo:"Registered & Verified", reliefInfo:"Relief Allocation", reliefInfoD:"Need-based amount from Fuzzy AHP scoring",
+    footer:"BlockRelief — Hyperledger Fabric based flood relief distribution for Bangladesh",
+    langToggle:"বাংলা", howWorks:"How It Works", step1:"Population registry identifies flood-affected regions",
+    step2:"Affected people are verified & scored by vulnerability", step3:"Funds allocated by score, recorded on-chain",
+    step4:"Two organizations endorse, then relief is disbursed",
+    ledgerEyebrow:"LIVE LEDGER", ledgerSub:"Latest entries written to the chain",
+    gaugeLabel:"OF TARGET COLLECTED", verifiedSeal:"VERIFIED ON-CHAIN", blockLabel:"BLOCK",
+  },
+  bn: {
+    tagline:"ব্লকচেইন • বাংলাদেশ • বন্যা ত্রাণ", tagline2:"হাইপারলেজার ফ্যাব্রিক লেজার",
+    hero1:"", heroGrad:"দ্রুত, স্বচ্ছ ও অপরিবর্তনীয়", hero2:" বন্যা ত্রাণ বিতরণ",
+    heroSub:"সিলেট, সুনামগঞ্জ, কুড়িগ্রামসহ বন্যা-বিধ্বস্ত এলাকার মানুষদের জরুরি খাদ্য, বিশুদ্ধ পানি ও চিকিৎসা সহায়তা দরকার। BlockRelief নিশ্চিত করে — দান থেকে বিতরণ পর্যন্ত প্রতিটি টাকা Hyperledger Fabric-এর অপরিবর্তনীয় লেজারে লেখা হয়।",
+    heroNote:"যখন প্রতিটি লেনদেন একাধিক সংস্থার অনুমোদনে রেকর্ড হয় এবং কেউ পরিবর্তন করতে পারে না, তখন ত্রাণ পৌঁছে যায় সঠিক মানুষের কাছে — দ্রুত ও ন্যায্যভাবে।",
+    donateNow:"দান করুন", checkStatus:"ত্রাণ অবস্থা দেখুন", enterAdmin:"অ্যাডমিন লেজার",
+    statRegistered:"নিবন্ধিত প্রাপক", statDonated:"মোট দান", statAllocated:"বরাদ্দ তহবিল", statOnChain:"ব্লকচেইনে",
+    mission:"আমাদের লক্ষ্য", missionSub:"স্বচ্ছ, চাহিদাভিত্তিক ও দুর্নীতিমুক্ত বন্যা ত্রাণ বিতরণ",
+    whyTitle:"কেন এই প্ল্যাটফর্ম গুরুত্বপূর্ণ", why1:"যাচাইকৃত প্রাপক — প্রত্যেক ব্যক্তির পরিচয় যাচাই করা হয়",
+    why2:"চাহিদাভিত্তিক বরাদ্দ — Fuzzy AHP দুর্বলতা স্কোরিং",
+    why3:"একাধিক সংস্থার অনুমোদন — জালিয়াতির কোনো একক সুযোগ নেই",
+    why4:"অপরিবর্তনীয় রেকর্ড — দাতা প্রতিটি টাকার হিসাব দেখতে পারে",
+    regions:"বন্যা পর্যবেক্ষণ — ক্ষতিগ্রস্ত এলাকা", regionsSub:"বর্তমান অভিযানের বন্যা-আক্রান্ত অঞ্চলসমূহ",
+    quote1:"একটি ছোট দানও একটি পরিবারের একবেলা খাবার, ওষুধ বা বিশুদ্ধ পানীয় জল নিশ্চিত করতে পারে।",
+    quote1a:"BlockRelief প্ল্যাটফর্ম",
+    quote2:"স্বচ্ছতা শুধু দেখা নয় — এটা বিশ্বাস অর্জন করা।",
+    quote2a:"লক্ষ্য বিবৃতি",
+    choosePortal:"আপনার পোর্টাল নির্বাচন করুন", portalAdmin:"অ্যাডমিন", portalAdminD:"ব্লকচেইনে ত্রাণ তহবিল, প্রাপক, যাচাই ও বিতরণ ব্যবস্থাপনা করুন",
+    portalDonor:"দাতা", portalDonorD:"স্বচ্ছ, ট্র্যাকযোগ্য মাধ্যম দিয়ে দান করুন ও আপনার অবদান দেখুন",
+    portalRecipient:"প্রাপক", portalRecipientD:"আপনার নিবন্ধন, ত্রাণ অবস্থা ও বরাদ্দ ব্লকচেইনে দেখুন",
+    admin:"অ্যাডমিন", donor:"দাতা", recipient:"প্রাপক", home:"হোম",
+    affected:"ক্ষতিগ্রস্ত প্রাপক", allocated:"মোট বরাদ্দ", donated:"মোট দান",
+    reserve:"রিজার্ভ তহবিল", distributed:"বিতরণ", avgScore:"গড় দুর্বলতা স্কোর", verification:"যাচাই হার",
+    fundProgress:"তহবিল সংগ্রহ — জলস্তর", target:"টার্গেট ফান্ড", victimPool:"প্রাপক পুল", finalized:"বিতরণ সম্পন্ন",
+    victimsList:"সকল নিবন্ধিত প্রাপক (অন-চেইন)", id:"আইডি", name:"নাম", score:"স্কোর",
+    amount:"বরাদ্দ (BDT)", paid:"প্রদত্ত", hash:"আইডেন্টিটি হ্যাশ (SHA-256)", paidYes:"হ্যাঁ", paidNo:"না", pending:"বাকি",
+    distribute:"বিতরণ সম্পন্ন করুন", distDesc:"Org1 (সরকার) + Org2 (ত্রাণ সংস্থা) এর অনুমোদনে",
+    distributeDone:"বিতরণ ইতিমধ্যে সম্পন্ন", distOk:"Fabric-এ বিতরণ সম্পন্ন", distErr:"বিতরণ ব্যর্থ",
+    donationHistory:"দানের ইতিহাস (অন-চেইন)", donationId:"দান আইডি", methodL:"মাধ্যম", status:"স্ট্যাটাস", time:"সময়",
+    smsLog:"SMS বিজ্ঞপ্তি লগ", mobileL:"মোবাইল", message:"বার্তা",
+    chainStatus:"হাইপারলেজার ফ্যাব্রিকের সাথে সংযুক্ত", donorPortal:"বন্যা ত্রাণে দান করুন",
+    donorSub:"আপনার দান দুই সংস্থার অনুমোদনে Fabric ব্লকচেইনে রেকর্ড হয়।",
+    amountL:"দানের পরিমাণ (BDT)", method:"পেমেন্ট মাধ্যম", mobile:"মোবাইল নম্বর", regionL:"দানের এলাকা",
+    emailL:"ইমেইল ঠিকানা", otpL:"OTP দিন", sendOtp:"OTP পাঠান", donateBtn:"দান নিশ্চিত করুন", donationImpact:"আপনার দানের প্রভাব",
+    smsSent:"মোবাইলে OTP পাঠানো হয়েছে", emailSent:"ইমেইলে OTP পাঠানো হয়েছে", deliveryFailed:"SMS ব্যর্থ — ইমেইলে OTP পাঠানো হয়েছে",
+    simulatedMode:"ডেমো মোড: OTP নিচে দেখুন", noEmail:"ঐচ্ছিক: ইমেইল দিন ব্যাকআপ OTP-এর জন্য",
+    impact1:"প্রতি ৳৫০০ = একটি পরিবারের ৩ দিনের জরুরি খাবার",
+    impact2:"প্রতি ৳২,০০০ = ক্ষতিগ্রস্ত ঘর মেরামতে সহায়তা",
+    impact3:"প্রতি ৳৫,০০০ = এক সপ্তাহের বিশুদ্ধ পানীয় জল",
+    recentDonations:"সাম্প্রতিক দান", recipientTitle:"ত্রাণ অবস্থা পরীক্ষা করুন",
+    adminViewRegion:"অ্যাডমিন ভিউ: এলাকা ফিল্টার", allRegions:"সব এলাকা",
+    regionVictims:"এলাকার প্রাপক", regionDonations:"এলাকার দান", regionDistribute:"এলাকার বিতরণ সম্পন্ন করুন",
+    regionStats:"এলাকার পরিসংখ্যান", selectRegion:"এলাকা নির্বাচন করুন",
+    recipientSub:"Victim ID বা Identity Hash দিয়ে ব্লকচেইনে প্রাপক খুঁজুন",
+    searchPh:"Victim ID (যেমন 1) বা Identity Hash দিন", searchBtn:"খোঁজুন",
+    lookupNotFound:"চেইনে পাওয়া যায়নি", lookupFound:"চেইনে পাওয়া গেছে — রেকর্ড যাচাইকৃত",
+    regInfo:"নিবন্ধিত ও যাচাইকৃত", reliefInfo:"ত্রাণ বরাদ্দ", reliefInfoD:"Fuzzy AHP স্কোরিং অনুযায়ী চাহিদাভিত্তিক পরিমাণ",
+    footer:"BlockRelief — বাংলাদেশের জন্য হাইপারলেজার ফ্যাব্রিক ভিত্তিক বন্যা ত্রাণ বিতরণ",
+    langToggle:"English", howWorks:"কীভাবে কাজ করে", step1:"জনসংখ্যা রেজিস্ট্রি থেকে বন্যা-আক্রান্ত এলাকা চিহ্নিত",
+    step2:"ক্ষতিগ্রস্ত মানুষদের যাচাই ও দুর্বলতা স্কোর করা হয়",
+    step3:"স্কোর অনুযায়ী তহবিল বরাদ্দ, অন-চেইন রেকর্ড",
+    step4:"দুই সংস্থা অনুমোদন দেয়, তারপর ত্রাণ বিতরণ হয়",
+    ledgerEyebrow:"লাইভ লেজার", ledgerSub:"চেইনে সদ্য লেখা এন্ট্রি",
+    gaugeLabel:"টার্গেটের সংগৃহীত অংশ", verifiedSeal:"চেইনে যাচাইকৃত", blockLabel:"ব্লক",
+  }
+};
+
+/* ---- small inline icon set (line-art, brass/gold — no emoji) ---- */
+const Ic = {
+  seal: (p) => <svg width={p.s||18} height={p.s||18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M12 2l7 3v6c0 5-3.2 8.4-7 11-3.8-2.6-7-6-7-11V5l7-3z"/><path d="M9 12l2 2 4-4"/></svg>,
+  shield: (p) => <svg width={p.s||22} height={p.s||22} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M12 2l8 3.5v5.5c0 5.5-3.4 9-8 11-4.6-2-8-5.5-8-11V5.5L12 2z"/></svg>,
+  drop: (p) => <svg width={p.s||22} height={p.s||22} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M12 3s7 7.5 7 12a7 7 0 11-14 0c0-4.5 7-12 7-12z"/></svg>,
+  house: (p) => <svg width={p.s||22} height={p.s||22} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M4 11.5L12 4l8 7.5"/><path d="M6 10v9h12v-9"/></svg>,
+  link: (p) => <svg width={p.s||16} height={p.s||16} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M9 15L15 9"/></svg>,
+  wave: (p) => <svg width={p.s||18} height={p.s||18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M2 8c2 0 2-3 4-3s2 3 4 3 2-3 4-3 2 3 4 3 2-3 4-3"/><path d="M2 14c2 0 2-3 4-3s2 3 4 3 2-3 4-3 2 3 4 3 2-3 4-3"/></svg>,
+};
+
+/* ================= WATER GAUGE (signature element) ================= */
+function WaterGauge({ pct, t }) {
+  const clamped = Math.max(0, Math.min(100, pct || 0));
+  return (
+    <div className="lg-gauge-wrap">
+      <div className="lg-gauge">
+        {[20,40,60,80].map(m => <div key={m} className="lg-gauge-tick" style={{bottom:m+"%"}}></div>)}
+        <div className="lg-gauge-fill" style={{height:clamped+"%"}}></div>
+      </div>
+      <div className="lg-gauge-info">
+        <div className="lg-gauge-pct">{clamped.toFixed(0)}%</div>
+        <div className="lg-gauge-label">{t.gaugeLabel}</div>
+      </div>
+    </div>
+  );
+}
+
+/* ================= LIVE LEDGER STRIP ================= */
+function LiveLedger({ donations, t }) {
+  const fbd = n => "৳" + Number(n||0).toLocaleString('en-IN');
+  return (
+    <div className="lg-ledger-panel">
+      <div className="lg-ledger-head">
+        <span className="lg-ledger-title">{t.ledgerEyebrow}</span>
+        <span className="lg-ledger-live"><span className="lg-pulse"></span>{t.chainStatus}</span>
+      </div>
+      {donations.length === 0 ? <div className="lg-ledger-empty">{t.ledgerSub}</div> :
+        donations.slice(0,5).map((d,i) => (
+          <div className="lg-block" key={i}>
+            <span className="h">{t.blockLabel} {String(donations.length - i).padStart(3,"0")}</span>
+            <span className="mid">
+              <div className="id">{d.Donation_ID}</div>
+              <div className="meta">{d.Payment_Method} · {d.Timestamp}</div>
+            </span>
+            <span className="amt">{fbd(d.Amount_BDT)}</span>
+          </div>
+        ))
+      }
+    </div>
+  );
+}
+
+function App() {
+  const [lang, setLang] = useState("bn");
+  const [page, setPage] = useState("home");
+  const t = T[lang];
+  const nav = [
+    {id:"home",label:t.home},
+    {id:"admin",label:t.admin},
+    {id:"donor",label:t.donor},
+    {id:"recipient",label:t.recipient}];
+
+  return (
+    <div>
+      <div className="lg-topbar">
+        <div className="lg-brand">
+          <div className="lg-seal-mark" style={{color:"var(--gold)"}}><Ic.link s={16}/></div>
+          <div>
+            <div className="lg-brand-name">BlockRelief<span className="dot">.</span></div>
+            <div className="lg-brand-tag">{t.tagline2}</div>
+          </div>
+        </div>
+        <div className="lg-nav">
+          {nav.map(n=><button key={n.id} className={"lg-tab "+(page===n.id?"active":"")}
+            onClick={()=>setPage(n.id)}>{n.label}</button>)}
+        </div>
+        <button className="lg-lang-btn" onClick={()=>setLang(lang==="bn"?"en":"bn")}>{t.langToggle}</button>
+      </div>
+      <div className="lg-container">
+        {page==="home" && <Home t={t} setPage={setPage}/>}
+        {page==="admin" && <Admin t={t}/>}
+        {page==="donor" && <Donor t={t}/>}
+        {page==="recipient" && <Recipient t={t}/>}
+      </div>
+      <div className="lg-footer">{t.footer}</div>
+    </div>
+  );
+}
+
+/* ================= HOME / LANDING ================= */
+function DynamicReliefMap() {
+  const mapNode = useRef(null);
+  const mapInstance = useRef(null);
+  const markerLayer = useRef(null);
+  const [feed,setFeed] = useState({regions:[],live:true});
+  const [error,setError] = useState("");
+  const [selectedRegionId,setSelectedRegionId] = useState("");
+  const vulnColours = {LOW:"#078c25",MODERATE:"#ff930f",HIGH:"#ef2b20",CRITICAL:"#eb16d7",UNKNOWN:"#7683b0"};
+  const fbd = n => "৳" + Number(n||0).toLocaleString('en-IN');
+  const relativeAge = value => {
+    const time=Date.parse(value||''); if(!Number.isFinite(time)) return 'update time unavailable';
+    const minutes=Math.max(0,Math.floor((Date.now()-time)/60000));
+    if(minutes<1) return 'updated just now';
+    if(minutes<60) return `updated ${minutes} minute${minutes===1?'':'s'} ago`;
+    const hours=Math.floor(minutes/60);
+    if(hours<48) return `updated ${hours} hour${hours===1?'':'s'} ago`;
+    const days=Math.floor(hours/24); return `updated ${days} day${days===1?'':'s'} ago`;
+  };
+
+  const load = async () => {
+    try {
+      const response = await fetch(`${API}/api/map/regions`);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "Map data unavailable");
+      setFeed(data);
+      setSelectedRegionId(current=>current||(data.regions||[]).filter(r=>r.mappable).sort((a,b)=>Number(b.vulnerability?.averageScore||0)-Number(a.vulnerability?.averageScore||0))[0]?.regionID||"");
+      setError("");
+    } catch(e) { setError(e.message); }
+  };
+
+  useEffect(()=>{ load(); const timer=setInterval(load,60000); return ()=>clearInterval(timer); },[]);
+
+  useEffect(()=>{
+    if(!mapNode.current||!window.ResizeObserver)return;
+    const observer=new ResizeObserver(()=>mapInstance.current?.invalidateSize());
+    observer.observe(mapNode.current);
+    return ()=>observer.disconnect();
+  },[]);
+
+  useEffect(()=>{
+    if (!mapNode.current || !window.L) return;
+    if (!mapInstance.current) {
+      const bdBounds=window.L.latLngBounds([20.55,88.0],[26.65,92.75]);
+      const map = window.L.map(mapNode.current,{
+        scrollWheelZoom:true, minZoom:6, maxZoom:13, maxBounds:bdBounds.pad(.08),
+        maxBoundsViscosity:1.0, zoomControl:false, worldCopyJump:false
+      }).setView([23.685,90.3563],7);
+      window.L.control.zoom({position:'bottomright'}).addTo(map);
+      window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+        minZoom:6, maxZoom:13, noWrap:true, bounds:bdBounds.pad(.05),
+        attribution:'&copy; OpenStreetMap contributors | Boundary: geoBoundaries'
+      }).addTo(map);
+      const reset=window.L.control({position:'bottomright'});
+      reset.onAdd=()=>{const button=window.L.DomUtil.create('button','lg-bd-reset');button.type='button';button.title='Show all of Bangladesh';button.setAttribute('aria-label','Show all of Bangladesh');button.textContent='⌂';window.L.DomEvent.disableClickPropagation(button);window.L.DomEvent.on(button,'click',()=>map.fitBounds(map._bangladeshBounds||bdBounds,{padding:[18,18]}));return button;};
+      reset.addTo(map);
+      fetch(`${API}/bangladesh-boundary.geojson`).then(r=>{if(!r.ok)throw new Error('Boundary unavailable');return r.json();}).then(boundary=>{
+        const outline=window.L.geoJSON(boundary,{style:{color:'#09588a',weight:2.2,opacity:1,fillColor:'#dceff7',fillOpacity:.12},interactive:false}).addTo(map);
+        const geometry=boundary.features?.[0]?.geometry||boundary.geometry;
+        const polygons=geometry?.type==='MultiPolygon'?geometry.coordinates:(geometry?.type==='Polygon'?[geometry.coordinates]:[]);
+        const holes=polygons.map(polygon=>(polygon[0]||[]).map(([lng,lat])=>[lat,lng]));
+        const world=[[[-85,-180],[-85,180],[85,180],[85,-180],[-85,-180]],...holes];
+        window.L.polygon(world,{stroke:false,fillColor:'#092b32',fillOpacity:.9,fillRule:'evenodd',interactive:false}).addTo(map).bringToBack();
+        map._bangladeshBounds=outline.getBounds();
+        map.fitBounds(map._bangladeshBounds,{padding:[18,18]});
+      }).catch(()=>map.fitBounds(bdBounds,{padding:[18,18]}));
+      mapInstance.current=map;
+      markerLayer.current=window.L.layerGroup().addTo(map);
+    }
+    const layer=markerLayer.current;
+    layer.clearLayers();
+    feed.regions.filter(r=>r.mappable).forEach(region=>{
+      const vulnerability=region.vulnerability||{};
+      const vulnerabilityClass=(vulnerability.class||"UNKNOWN").toUpperCase();
+      const selected=region.regionID===selectedRegionId;
+      const marker=window.L.marker([region.latitude,region.longitude],{icon:window.L.divIcon({
+        className:'', iconSize:selected?[24,31]:[18,24], iconAnchor:selected?[12,29]:[9,22],
+        html:`<div class="lg-map-pin" style="background:${vulnColours[vulnerabilityClass]||vulnColours.UNKNOWN};${selected?'width:19px;height:24px;outline:3px solid white;outline-offset:2px;':''}"></div>`
+      })});
+      const tooltip=document.createElement('span');tooltip.textContent=region.nameEnglish||region.regionName;
+      marker.on('click',()=>setSelectedRegionId(region.regionID));
+      marker.bindTooltip(tooltip,{direction:'top',offset:[0,-18]}).addTo(layer);
+    });
+    setTimeout(()=>mapInstance.current?.invalidateSize(),0);
+  },[feed,selectedRegionId]);
+
+  const located=feed.regions.filter(r=>r.mappable);
+  const selectedRegion=located.find(r=>r.regionID===selectedRegionId)||located[0];
+  const classCounts=located.reduce((totals,r)=>{Object.entries(r.vulnerability?.classCounts||{}).forEach(([key,value])=>totals[key]=(totals[key]||0)+Number(value||0));return totals;},{LOW:0,MODERATE:0,HIGH:0,CRITICAL:0});
+  const selectedVulnerability=selectedRegion?.vulnerability||{};
+  const selectedClass=(selectedVulnerability.class||'UNKNOWN').toUpperCase();
+  return <div className="lg-section">
+    <div className="lg-section-title">Bangladesh Fuzzy-AHP Vulnerability &amp; Relief Map</div>
+    <div className="lg-section-sub">Marker colour represents beneficiary vulnerability calculated by the project pipeline. Select a marker to open its complete score and live flood profile in the details panel.
+      <span className="lg-live-update">{feed.live===false?'feed unavailable':relativeAge(feed.updatedAt)}</span>
+    </div>
+    <div className="lg-pipeline"><span className="step">Household survey</span><span className="arrow">→</span><span className="step active">Fuzzy membership</span><span className="arrow">→</span><span className="step active">AHP weights</span><span className="arrow">→</span><span className="step">Vulnerability score</span><span className="arrow">→</span><span className="step">Fabric allocation</span></div>
+    <div className="lg-rule"></div>
+    {error && <div className="lg-msg err">{error}</div>}
+    <div className="lg-map-layout" id="bd-relief-map">
+      <div className="lg-map-shell">
+        <div ref={mapNode} className="lg-relief-map" aria-label="Interactive Fuzzy-AHP vulnerability map"></div>
+        <div className="lg-map-help">Select a marker · drag to explore · scroll to zoom</div>
+      </div>
+      <aside className="lg-map-details" aria-live="polite">
+        {!selectedRegion?<div className="lg-detail-empty">Select a region marker to see its complete vulnerability and flood profile.</div>:<>
+          <div className="head"><h3>⌖ {selectedRegion.nameBangla?selectedRegion.nameBangla+' · ':''}{selectedRegion.nameEnglish||selectedRegion.regionName}</h3>
+            <div className="coords">Lat: {Number(selectedRegion.latitude).toFixed(4)}, Long: {Number(selectedRegion.longitude).toFixed(4)}</div></div>
+          <div className="score"><span>Fuzzy-AHP vulnerability</span><strong>{selectedVulnerability.averageScore==null?'—':`${(selectedVulnerability.averageScore*100).toFixed(1)}/100`}</strong></div>
+          <div className="body">
+            {[
+              ['Classification',selectedClass],
+              ['Division / District',[selectedRegion.division,selectedRegion.district].filter(Boolean).join(' · ')||'—'],
+              ['Beneficiaries',selectedRegion.victimCount],
+              ['Current flood hazard',(selectedRegion.flood?.severity||'UNKNOWN').toUpperCase()],
+              ['Rainfall (24h)',selectedRegion.flood?.rainfall24h==null?'—':selectedRegion.flood.rainfall24h+' mm'],
+              ['River discharge',selectedRegion.flood?.riverDischarge==null?'—':selectedRegion.flood.riverDischarge+' m³/s'],
+              ['Observation date',selectedRegion.flood?.observedAt||'—'],
+              ['Environmental feed',relativeAge(feed.updatedAt)],
+              ['Relief allocation',fbd(selectedVulnerability.allocatedFundBDT||0)]
+            ].map(([key,value])=><div className="lg-map-popup-row" key={key}><span>{key}</span><strong>{value}</strong></div>)}
+            {(selectedVulnerability.factors||[]).length>0&&<><strong style={{display:'block',margin:'12px 0 6px',color:'#17394b',fontSize:12}}>Fuzzy criteria (regional mean)</strong>
+              {selectedVulnerability.factors.map(factor=><div className="lg-factor" key={factor.criterion}><div className="meta"><span>{factor.label}</span><strong>{Math.round(factor.membership*100)}% · weight {factor.weight}</strong></div><div className="bar"><div className="fill" style={{width:`${Math.round(factor.membership*100)}%`}}></div></div></div>)}</>}
+          </div>
+        </>}
+      </aside>
+    </div>
+    <div className="lg-vulnerability-legend"><h4>Beneficiaries by vulnerability</h4>
+      {[['LOW','Low'],['MODERATE','Moderate'],['HIGH','High'],['CRITICAL','Critical']].map(([key,label])=><div className="item" key={key}><span className="label"><i className="lg-map-pin" style={{background:vulnColours[key],width:11,height:14}}></i>{label}</span><strong>{classCounts[key]||0} people</strong></div>)}
+    </div>
+    <div className="lg-map-note">Fuzzy-AHP score = Σ(AHP criterion weight × fuzzy membership). AHP consistency ratio: {feed.vulnerabilityMethod?.consistencyRatio??'—'} {feed.vulnerabilityMethod?.consistent?'✓':''}. {feed.ledgerAvailable?'Relief totals are live from Fabric.':'Fabric is offline; showing the reproducible registration dataset.'} Environmental data refreshes every {feed.refreshIntervalHours||24} hours. {feed.live===false?'Live weather is temporarily unavailable.':''}</div>
+  </div>;
+}
+
+function Home({t,setPage}) {
+  const [stats,setStats] = useState(null);
+  const [donations,setDonations] = useState([]);
+  useEffect(()=>{
+    fetch(`${API}/api/summary`).then(r=>r.json()).then(setStats).catch(()=>{});
+    fetch(`${API}/api/donations`).then(r=>r.json()).then(setDonations).catch(()=>{});
+    const i=setInterval(()=>{
+      fetch(`${API}/api/summary`).then(r=>r.json()).then(setStats).catch(()=>{});
+    },60000);
+    return ()=>clearInterval(i);
+  },[]);
+  const fbd = n => "৳" + Number(n||0).toLocaleString('en-IN');
+
+  return (
+    <div>
+      <div className="lg-hero">
+        <div>
+          <div className="lg-eyebrow">{t.tagline}</div>
+          <h1>{t.hero1}<span className="grad">{t.heroGrad}</span>{t.hero2}</h1>
+          <p>{t.heroSub}</p>
+          <div className="lg-hero-note">{t.heroNote}</div>
+          <div className="lg-hero-btns">
+            <button className="lg-btn primary" onClick={()=>setPage("donor")}><Ic.drop s={15}/>{t.donateNow}</button>
+            <button className="lg-btn river" onClick={()=>setPage("recipient")}>{t.checkStatus}</button>
+            <button className="lg-btn ghost" onClick={()=>setPage("admin")}>{t.enterAdmin}</button>
+          </div>
+          <div className="lg-hero-stats">
+            <div className="lg-hstat"><div className="n">{stats?.affected_people ?? "—"}</div><div className="l">{t.statRegistered}</div></div>
+            <div className="lg-hstat"><div className="n" style={{color:"var(--verified)"}}>{fbd(stats?.total_donated_bdt)}</div><div className="l">{t.statDonated}</div></div>
+            <div className="lg-hstat"><div className="n" style={{color:"var(--river)"}}>{fbd(stats?.total_allocated_bdt)}</div><div className="l">{t.statAllocated}</div></div>
+            <div className="lg-hstat"><div className="n">{stats?.distributed?"✓":"…"}</div><div className="l">{t.statOnChain}</div></div>
+          </div>
+          <div style={{marginTop:18,display:"flex",gap:10,flexWrap:"wrap"}}>
+            <a className="lg-btn ghost" href="explorer.html" target="_blank" rel="noreferrer" style={{textDecoration:"none"}}>Public Explorer ↗</a>
+            <a className="lg-btn ghost" href="dashboard_v2.html" target="_blank" rel="noreferrer" style={{textDecoration:"none"}}>Region Dashboard v2 ↗</a>
+            <a className="lg-btn ghost" href="multi_sig_admin.html" target="_blank" rel="noreferrer" style={{textDecoration:"none"}}>Multi-Sig Admin ↗</a>
+          </div>
+        </div>
+        <LiveLedger donations={donations} t={t}/>
+      </div>
+
+      <DynamicReliefMap/>
+
+      <div className="lg-section">
+        <div className="lg-section-title">{t.mission}</div>
+        <div className="lg-section-sub">{t.missionSub}</div>
+        <div className="lg-rule"></div>
+        <div className="lg-dossier-grid">
+          <div className="lg-dossier"><span className="tab">01</span><h4>{t.mission}</h4><p>{t.missionSub}</p></div>
+          <div className="lg-dossier"><span className="tab">02</span><h4>{t.howWorks}</h4><ul>
+            <li>{t.step1}</li><li>{t.step2}</li><li>{t.step3}</li><li>{t.step4}</li></ul></div>
+          <div className="lg-dossier"><span className="tab">03</span><h4>{t.whyTitle}</h4><ul>
+            <li>{t.why1}</li><li>{t.why2}</li><li>{t.why3}</li><li>{t.why4}</li></ul></div>
+        </div>
+      </div>
+
+      <div className="lg-quote"><div className="q">"{t.quote1}"</div><div className="a">— {t.quote1a}</div></div>
+      <div className="lg-quote"><div className="q">"{t.quote2}"</div><div className="a">— {t.quote2a}</div></div>
+
+      {donations.length>0 && <div className="lg-section">
+        <div className="lg-section-title">{t.recentDonations}</div>
+        <div className="lg-rule"></div>
+        <div className="lg-card">
+          {donations.slice(0,5).map((d,i)=>
+            <div className="lg-row" key={i}>
+              <span className="k mono">{d.Donation_ID} · {d.Payment_Method}</span>
+              <span>{fbd(d.Amount_BDT)} <span className="muted">({d.Timestamp})</span></span>
+            </div>)}
+        </div>
+      </div>}
+
+      <div className="lg-section">
+        <div className="lg-section-title">{t.choosePortal}</div>
+        <div className="lg-rule"></div>
+        <div className="lg-portal-grid">
+          <div className="lg-portal" onClick={()=>setPage("admin")}>
+            <div className="fold-tab"><span>ADMIN</span><Ic.link s={12}/></div>
+            <div className="body"><div className="icon" style={{color:"var(--gold)"}}><Ic.shield/></div>
+            <h3>{t.portalAdmin}</h3><p>{t.portalAdminD}</p></div>
+            <div className="go" style={{position:"absolute",top:16,right:16}}>→</div></div>
+          <div className="lg-portal" onClick={()=>setPage("donor")}>
+            <div className="fold-tab"><span>DONOR</span><Ic.link s={12}/></div>
+            <div className="body"><div className="icon" style={{color:"var(--river)"}}><Ic.drop/></div>
+            <h3>{t.portalDonor}</h3><p>{t.portalDonorD}</p></div>
+            <div className="go" style={{position:"absolute",top:16,right:16}}>→</div></div>
+          <div className="lg-portal" onClick={()=>setPage("recipient")}>
+            <div className="fold-tab"><span>RECIPIENT</span><Ic.link s={12}/></div>
+            <div className="body"><div className="icon" style={{color:"var(--verified)"}}><Ic.house/></div>
+            <h3>{t.portalRecipient}</h3><p>{t.portalRecipientD}</p></div>
+            <div className="go" style={{position:"absolute",top:16,right:16}}>→</div></div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ================= ADMIN ================= */
+function Admin({t}) {
+  const [stats,setStats] = useState(null);
+  const [victims,setVictims] = useState([]);
+  const [donations,setDonations] = useState([]);
+  const [sms,setSms] = useState([]);
+  const [msg,setMsg] = useState({type:"",text:""});
+  const [token,setToken] = useState(localStorage.getItem("fabadmin")||"");
+  const [showLogin,setShowLogin] = useState(!localStorage.getItem("fabadmin"));
+  const [u,setU] = useState(""); const [pw,setPw] = useState("");
+  const [updT,setUpdT] = useState("");
+  const [regions,setRegions] = useState([]);
+  const [selectedRegion,setSelectedRegion] = useState("");
+  const [regionStats,setRegionStats] = useState(null);
+  const [newRegion,setNewRegion] = useState({id:"",name:"",district:"",division:"",latitude:"",longitude:"",target:""});
+
+  const load = async () => {
+    try {
+      setStats(await (await fetch(`${API}/api/summary`)).json());
+      setVictims(await (await fetch(`${API}/api/victims`)).json());
+      setDonations(await (await fetch(`${API}/api/donations`)).json());
+      const regionsData = await (await fetch(`${API}/api/regions`)).json();
+      setRegions(Array.isArray(regionsData) ? regionsData : []);
+      const tok = localStorage.getItem("fabadmin")||"";
+      const h = tok ? {Authorization:"Bearer "+tok} : {};
+      const sm = await (await fetch(`${API}/api/sms_log`,{headers:h})).json();
+      if (!sm.error) setSms(sm);
+
+      if (selectedRegion) {
+        loadRegionStats(selectedRegion);
+      }
+    } catch(e){ setMsg({type:"error",text:e.message}); }
+  };
+  useEffect(()=>{ load(); const i=setInterval(load,8000); return ()=>clearInterval(i); },[]);
+
+  const loadRegionStats = async (regionId) => {
+    try {
+      const data = await (await fetch(`${API}/api/region/${regionId}/stats`)).json();
+      setRegionStats(data);
+    } catch(e) {
+      setRegionStats(null);
+    }
+  };
+
+  const onRegionChange = async (e) => {
+    const val = e.target.value;
+    setSelectedRegion(val);
+    if (val) {
+      await loadRegionStats(val);
+    } else {
+      setRegionStats(null);
+    }
+  };
+
+  const distributeRegion = async () => {
+    if (!selectedRegion) return setMsg({type:"error",text:"Select a region first"});
+    if (!token) { setShowLogin(true); return setMsg({type:"error",text:"Admin login required"}); }
+    if (!confirm(t.regionDistribute+" for "+selectedRegion+"?")) return;
+    setMsg({type:"",text:""});
+    try {
+      const res = await fetch(`${API}/api/region/${selectedRegion}/distribute`,{method:"POST",
+        headers:{Authorization:"Bearer "+token}});
+      const j = await res.json();
+      if (res.status === 401 && j.error && /auth/i.test(j.error)) {
+        localStorage.removeItem("fabadmin"); setToken(""); setShowLogin(true);
+        return setMsg({type:"error",text:"Session expired — please log in again"});
+      }
+      setMsg({type:j.success?"ok":"error", text:j.success?j.message:j.error});
+      load();
+    } catch(e){ setMsg({type:"error",text:e.message}); }
+  };
+
+  const createRegion = async () => {
+    if (!token) { setShowLogin(true); return setMsg({type:"error",text:"Admin login required"}); }
+    const id=newRegion.id.trim().toUpperCase();
+    if (!id || !newRegion.name.trim() || Number(newRegion.target)<=0)
+      return setMsg({type:"error",text:"Region ID, name and a positive target are required"});
+    try {
+      const res=await fetch(`${API}/api/region/${encodeURIComponent(id)}/initialize`,{method:"POST",
+        headers:{"Content-Type":"application/json",Authorization:"Bearer "+token},
+        body:JSON.stringify({region_name:newRegion.name,district:newRegion.district,division:newRegion.division,
+          latitude:newRegion.latitude===""?null:Number(newRegion.latitude),longitude:newRegion.longitude===""?null:Number(newRegion.longitude),
+          target_fund_bdt:Number(newRegion.target)})});
+      const data=await res.json();
+      if(res.status===401){localStorage.removeItem("fabadmin");setToken("");setShowLogin(true);}
+      setMsg({type:data.success?"ok":"error",text:data.success?`${id} created and added to the live map`:(data.error||data.detail)});
+      if(data.success){setNewRegion({id:"",name:"",district:"",division:"",latitude:"",longitude:"",target:""});load();}
+    } catch(e){setMsg({type:"error",text:e.message});}
+  };
+
+  const doLogin = async () => {
+    const j = await (await fetch(`${API}/api/login`,{method:"POST",
+      headers:{"Content-Type":"application/json"},body:JSON.stringify({username:u,password:pw})})).json();
+    if(j.success){ setToken(j.token); localStorage.setItem("fabadmin",j.token); setShowLogin(false); setMsg({type:"ok",text:"Admin logged in"}); }
+    else setMsg({type:"error",text:j.error});
+  };
+
+  const distribute = async () => {
+    if (!token) { setShowLogin(true); return setMsg({type:"error",text:"Admin login required"}); }
+    if (!confirm(t.distribute+"?")) return;
+    setMsg({type:"",text:""});
+    try {
+      const res = await fetch(`${API}/api/distribute`,{method:"POST",
+        headers:{Authorization:"Bearer "+token}});
+      const j = await res.json();
+      if (res.status === 401 && j.error && /auth/i.test(j.error)) {
+        localStorage.removeItem("fabadmin"); setToken(""); setShowLogin(true);
+        return setMsg({type:"error",text:"Session expired — please log in again"});
+      }
+      setMsg({type:j.success?"ok":"error", text:j.success?t.distOk:j.error});
+      load();
+    } catch(e){ setMsg({type:"error",text:e.message}); }
+  };
+
+  const doLogout = () => {
+    localStorage.removeItem("fabadmin"); setToken(""); setShowLogin(true);
+    setMsg({type:"ok",text:"Logged out"});
+  };
+
+  const updateTarget = async () => {
+    if (!token) { setShowLogin(true); return setMsg({type:"error",text:"Admin login required"}); }
+    const val = Number(updT);
+    if (!val || val <= 0) return setMsg({type:"error",text:"Enter a valid target"});
+    setMsg({type:"",text:""});
+    try {
+      const res = await fetch(`${API}/api/update_target`,{method:"POST",
+        headers:{"Content-Type":"application/json",Authorization:"Bearer "+token},
+        body:JSON.stringify({target_fund_bdt:val})});
+      const j = await res.json();
+      if (res.status === 401 && j.error && /auth/i.test(j.error)) {
+        localStorage.removeItem("fabadmin"); setToken(""); setShowLogin(true);
+        return setMsg({type:"error",text:"Session expired — please log in again"});
+      }
+      setMsg({type:j.success?"ok":"error", text:j.success?j.message:j.error});
+      setUpdT(""); load();
+    } catch(e){ setMsg({type:"error",text:e.message}); }
+  };
+
+  const fbd = n => "৳" + Number(n||0).toLocaleString('en-IN');
+  const displayStats = selectedRegion ? regionStats : stats;
+  const displayVictims = selectedRegion ? victims.filter(v => v.regionID === selectedRegion) : victims;
+  // FIX: the old condition `(!d.RegionID && !selectedRegion)` could never be
+  // true inside a region filter, and OR-ing it let GENERAL (RegionID="")
+  // donations leak into every region view. Filter strictly by RegionID.
+  const displayDonations = selectedRegion ? donations.filter(d => d.RegionID === selectedRegion) : donations;
+
+  return (
+    <div>
+      <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:20,flexWrap:"wrap",gap:10}}>
+        <div>
+          <h1 style={{fontSize:22,display:"flex",alignItems:"center",gap:9}}><span style={{color:"var(--gold)"}}><Ic.shield s={22}/></span>{t.admin}</h1>
+          <div className="muted" style={{fontSize:12.5,marginTop:4}}>{t.distDesc}</div>
+        </div>
+        <div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}>
+          <select value={selectedRegion} onChange={onRegionChange} style={{background:"var(--ink-3)",border:"1px solid var(--line)",color:"var(--paper)",padding:"6px 10px",borderRadius:"6px",fontSize:13}}>
+            <option value="">{t.allRegions}</option>
+            {regions.map(r => <option key={r.regionID} value={r.regionID}>{r.regionName || r.regionID}</option>)}
+          </select>
+          <span className="lg-badge-chain"><span className="dotlive"></span>{t.chainStatus}</span>
+        </div>
+      </div>
+
+      {token && <div className="lg-card" style={{marginBottom:18}}>
+        <h3><Ic.drop s={16}/>Add a location-aware relief region</h3>
+        <div className="muted" style={{fontSize:12,marginBottom:12}}>Use a canonical uppercase ID. Known catalog locations can omit coordinates; other locations require valid Bangladesh coordinates.</div>
+        <div className="lg-form-grid">
+          <div className="lg-field"><label>Region ID</label><input value={newRegion.id} onChange={e=>setNewRegion({...newRegion,id:e.target.value})} placeholder="JAMALPUR"/></div>
+          <div className="lg-field"><label>Region name</label><input value={newRegion.name} onChange={e=>setNewRegion({...newRegion,name:e.target.value})} placeholder="Jamalpur"/></div>
+          <div className="lg-field"><label>District</label><input value={newRegion.district} onChange={e=>setNewRegion({...newRegion,district:e.target.value})} placeholder="Jamalpur"/></div>
+          <div className="lg-field"><label>Division</label><input value={newRegion.division} onChange={e=>setNewRegion({...newRegion,division:e.target.value})} placeholder="Mymensingh"/></div>
+          <div className="lg-field"><label>Latitude</label><input type="number" step="any" value={newRegion.latitude} onChange={e=>setNewRegion({...newRegion,latitude:e.target.value})} placeholder="24.9375"/></div>
+          <div className="lg-field"><label>Longitude</label><input type="number" step="any" value={newRegion.longitude} onChange={e=>setNewRegion({...newRegion,longitude:e.target.value})} placeholder="89.9378"/></div>
+          <div className="lg-field"><label>Donation target (BDT)</label><input type="number" min="1" value={newRegion.target} onChange={e=>setNewRegion({...newRegion,target:e.target.value})} placeholder="100000"/></div>
+        </div>
+        <button className="lg-btn river" onClick={createRegion} style={{marginTop:12}}>Create region</button>
+      </div>}
+
+      {selectedRegion && regionStats && (
+        <div className="lg-card" style={{marginBottom:18}}>
+          <h3><Ic.wave s={16}/>{t.regionStats}: {regionStats.nameBangla || regionStats.regionName || selectedRegion}</h3>
+          <div className="lg-stat-grid" style={{gridTemplateColumns:"repeat(auto-fit,minmax(150px,1fr))"}}>
+            <div className="lg-stat"><div className="label">{t.affected}</div><div className="value">{regionStats.victimCount ?? "—"}</div>
+              <div className="sub">{t.regionVictims}</div></div>
+            <div className="lg-stat"><div className="label">{t.paidYes}</div><div className="value verified">{regionStats.paidCount ?? "—"}</div>
+              <div className="sub">Paid</div></div>
+            <div className="lg-stat"><div className="label">{t.allocated}</div><div className="value river">{fbd(regionStats.totalAllocatedBDT)}</div>
+              <div className="sub">Allocated</div></div>
+            <div className="lg-stat"><div className="label">{t.donated}</div><div className="value verified">{fbd(regionStats.totalDonatedBDT)}</div>
+              <div className="sub">{t.target}: {fbd(regionStats.targetFundBDT)}</div></div>
+            <div className="lg-stat"><div className="label">{t.reserve}</div><div className="value gold">{fbd(regionStats.reservePoolBDT)}</div>
+              <div className="sub">Reserve</div></div>
+            <div className="lg-stat"><div className="label">{t.distributed}</div>
+              <div className="value" style={{color:regionStats.distributed?"var(--verified)":"var(--gold)"}}>
+                {regionStats.distributed?t.finalized:"…"}</div>
+              <div className="sub">{regionStats.fundProgressPct?.toFixed(1)}% collected</div></div>
+          </div>
+          {!regionStats.distributed && (
+            <div style={{marginTop:14}}>
+              <button className="lg-btn primary" onClick={distributeRegion}>
+                <Ic.seal s={14}/>{t.regionDistribute}
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      <div className="lg-grid-2">
+        <div className="lg-card">
+          <h3><Ic.wave s={16}/>{t.fundProgress}</h3>
+          <WaterGauge pct={displayStats?.fund_progress_pct || displayStats?.fundProgressPct || 0} t={t}/>
+          <div className="lg-gauge-row"><span className="k">{t.donated}</span><span className="v">{fbd(displayStats?.total_donated_bdt || displayStats?.totalDonatedBDT)}</span></div>
+          <div className="lg-gauge-row"><span className="k">{t.target}</span><span className="v">{fbd(displayStats?.target_fund_bdt || displayStats?.targetFundBDT)}</span></div>
+          <div style={{marginTop:16}}>
+            {showLogin ? (
+              <div className="lg-login-box">
+                <div className="lg-form-row"><label>{t.admin} Login</label>
+                  <input placeholder="admin" value={u} onChange={e=>setU(e.target.value)}/></div>
+                <div className="lg-form-row"><label>Password</label>
+                  <input type="password" placeholder="••••••••" value={pw} onChange={e=>setPw(e.target.value)}/></div>
+                <button className="lg-btn primary" onClick={doLogin}>Login</button>
+              </div>
+            ) : (
+              <div>
+                <div style={{display:"flex",alignItems:"center",gap:10,flexWrap:"wrap"}}>
+                  {!selectedRegion && <button className="lg-btn primary" onClick={distribute} disabled={stats?.distributed}>
+                    <Ic.seal s={14}/>{stats?.distributed ? t.distributeDone : t.distribute}
+                  </button>}
+                  <a className="lg-btn ghost" href="multi_sig_admin.html" target="_blank" rel="noreferrer" style={{textDecoration:"none"}}>
+                    Multi-Sig Admin →
+                  </a>
+                  <button className="lg-btn" onClick={doLogout} style={{background:"transparent",color:"var(--gold)",border:"1px solid var(--gold)",cursor:"pointer"}}>
+                    Logout
+                  </button>
+                  <span style={{color:"var(--faint)",fontSize:11.5,fontFamily:"var(--font-mono)"}}>✓ {t.admin} token active</span>
+                </div>
+                <div style={{marginTop:14,paddingTop:12,borderTop:"1px dashed var(--line)"}}>
+                  <div className="lg-form-row">
+                    <label>Update Target <span style={{color:"var(--faint)",fontWeight:400,fontSize:11}}>(need-weighted allocation rescales)</span></label>
+                    <div style={{display:"flex",gap:8,alignItems:"center",flexWrap:"wrap"}}>
+                      <input type="number" min="1" placeholder={String(stats?.target_fund_bdt||1000000)}
+                        value={updT} onChange={e=>setUpdT(e.target.value)} style={{flex:1,minWidth:140}}/>
+                      <button className="lg-btn primary" onClick={updateTarget} style={{whiteSpace:"nowrap"}}>Update Target</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+            {msg.text && <div className={"lg-msg "+(msg.type==="ok"?"ok":"err")}>{msg.text}</div>}
+          </div>
+        </div>
+        <div className="lg-card">
+          <h3>{t.donationHistory} ({displayDonations.length})</h3>
+          {displayDonations.length===0 ? <div className="muted">—</div> :
+          <div className="lg-table-wrap"><table>
+            <thead><tr><th>{t.donationId}</th><th>{t.methodL}</th><th>{t.amount}</th><th>{t.status}</th></tr></thead>
+            <tbody>{displayDonations.slice(0,8).map((d,i)=>
+              <tr key={i}><td className="mono">{d.Donation_ID}</td><td>{d.Payment_Method}</td>
+              <td>{fbd(d.Amount_BDT)}</td><td><span className="lg-pill yes">{t.paidYes}</span></td></tr>)}
+            </tbody></table></div>}
+        </div>
+      </div>
+
+      <div className="lg-card">
+        <h3>{t.victimsList} ({displayVictims.length}) {selectedRegion ? `— ${selectedRegion}` : ""}</h3>
+        <div className="lg-table-wrap"><table>
+          <thead><tr><th>{t.id}</th><th>{t.name}</th><th>{t.score}</th><th>{t.amount}</th><th>{t.paid}</th><th>Fraud</th><th>{t.hash}</th></tr></thead>
+          <tbody>{displayVictims.slice(0,40).map(v=>{
+            const fs = (v.fraudStatus||"VALID").toUpperCase();
+            const fraudClass = fs==="FLAGGED"?"danger":(fs==="SUSPICIOUS"?"warn":"ok");
+            return (<tr key={v.victimID}>
+              <td className="mono">{v.victimID}</td>
+              <td>{v.name||"—"}</td>
+              <td className="mono">{Number(v.score).toFixed(2)}</td>
+              <td>{fbd(v.allocatedAmountBDT)}</td>
+              <td><span className={"lg-pill "+(v.paid?"yes":"no")}>{v.paid?t.paidYes:t.paidNo}</span></td>
+              <td><span className={"lg-pill "+fraudClass}>{fs}</span></td>
+              <td className="mono">{(v.identityHash||"").substring(0,20)}...</td>
+            </tr>);})}
+          </tbody></table></div>
+      </div>
+
+      <div className="lg-card">
+        <h3>{t.smsLog}</h3>
+        <div className="lg-table-wrap"><table>
+          <thead><tr><th>{t.time}</th><th>{t.mobileL}</th><th>{t.message}</th><th>{t.status}</th></tr></thead>
+          <tbody>{sms.length===0 ? <tr><td colSpan={4} className="muted" style={{textAlign:"center",padding:"14px"}}>—</td></tr> :
+            sms.slice(0,10).map((s,i)=>
+            <tr key={i}><td className="mono">{s.Timestamp}</td><td className="mono">{s.Mobile}</td>
+            <td>{String(s.Message||"").substring(0,45)}</td><td>{s.Status}</td></tr>)}
+          </tbody></table></div>
+      </div>
+    </div>
+  );
+}
+
+/* ================= DONOR ================= */
+function Donor({t}) {
+  const [profiles,setProfiles] = useState([]);
+  const [donorId,setDonorId] = useState("");
+  const [regions,setRegions] = useState([]);
+  const [amount,setAmount] = useState(1000);
+  const [method,setMethod] = useState("");
+  const [region,setRegion] = useState("");
+  const [mobile,setMobile] = useState("");
+  const [email,setEmail] = useState("");
+  const [donorName,setDonorName] = useState("");
+  const [otp,setOtp] = useState("");
+  const [sentOtp,setSentOtp] = useState("");
+  const [otpSent,setOtpSent] = useState(false);
+  const [donations,setDonations] = useState([]);
+  const [msg,setMsg] = useState({type:"",text:""});
+  const [busy,setBusy] = useState(false);
+  const [delivery,setDelivery] = useState([]);
+  const [campaigns,setCampaigns] = useState({active:[],previous:[],summary:{}});
+  const [lastReceipt,setLastReceipt] = useState(null);
+
+  useEffect(()=>{
+    // FIX: missing .catch on the first two fetches → unhandled rejection when
+    // the API is down.
+    fetch(`${API}/api/donor-profiles`).then(r=>r.json()).then(data=>setProfiles(Array.isArray(data)?data:[])).catch(()=>{});
+    fetch(`${API}/api/donations`).then(r=>r.json()).then(setDonations).catch(()=>{});
+    fetch(`${API}/api/regions`).then(r=>r.json()).then(data=>setRegions(Array.isArray(data)?data:[])).catch(()=>{});
+    fetch(`${API}/api/campaigns`).then(r=>r.json()).then(data=>setCampaigns(data && Array.isArray(data.active) ? data : {active:[],previous:[],summary:{}})).catch(()=>{});
+  },[]);
+
+  const selectedProfile = profiles.find(profile=>profile.donorID===donorId);
+  const availableAccounts = selectedProfile?.accounts || [];
+  const selectedAccount = availableAccounts.find(account=>account.platformID===method);
+
+  const chooseDonor = value => {
+    const profile = profiles.find(item=>item.donorID===value);
+    setDonorId(value); setMethod(""); setOtp(""); setSentOtp("");
+    setOtpSent(false); setDelivery([]); setLastReceipt(null);
+    setDonorName(profile?.donorName || "");
+    setMobile(profile?.maskedMobile || "");
+    setEmail("");
+    setMsg({type:"",text:""});
+  };
+
+  const sendOtp = async () => {
+    if(!donorId) return setMsg({type:"error",text:"Select donor profile"});
+    if(!method) return setMsg({type:"error",text:"Select payment method"});
+    if(!/^[A-Za-z0-9._%+\-]+@gmail\.com$/i.test(email.trim())) return setMsg({type:"error",text:"Enter a valid Gmail address to receive the OTP"});
+    setDelivery([]);
+    setMsg({type:"",text:""}); setBusy(true);
+    const payload = {
+      amount_bdt: Number(amount),
+      donor_id: donorId,
+      payment_method: method,
+      mobile: mobile,
+      region_id: region,
+      email: email,
+      donor_name: donorName || "Anonymous",
+    };
+    const j = await (await fetch(`${API}/api/send_payment_otp`,{method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify(payload)})).json();
+    setBusy(false);
+    if(j.success){
+      // Demo mode echoes the OTP (j.otp). In real delivery mode no OTP is
+      // returned — use a truthy marker so the OTP input + Confirm button appear.
+      setSentOtp(j.otp || j.masked_mobile || "sent");
+      setOtpSent(true);
+      setDelivery(j.channels || []);
+      const smsCh = (j.channels || []).find(c => c.channel === "sms");
+      const emailCh = (j.channels || []).find(c => c.channel === "email");
+      const parts = [];
+      if(smsCh && smsCh.delivered) parts.push(t.smsSent);
+      if(emailCh && emailCh.delivered) parts.push(t.emailSent);
+      if(!parts.length) {
+        // FIX: SIMULATED delivery no longer echoes the OTP unless the backend
+        // runs with BLOCKRELIEF_DEMO_MODE=1. Only claim "OTP shown below" when
+        // j.otp actually exists; otherwise tell the truth — the OTP went to
+        // the backend SMS log (admin viewable) and the donor needs a real
+        // channel (add an email) to receive it.
+        if (j.otp) parts.push(t.simulatedMode);
+        else if (emailCh) parts.push(t.deliveryFailed || "Delivery failed — add an email for backup OTP");
+        else parts.push("SMS gateway unavailable — OTP logged server-side; add an email to receive it");
+      }
+      setMsg({type:"ok", text: parts.join(" | ")});
+    } else {
+      setMsg({type:"error",text:j.error});
+    }
+  };
+
+  const donate = async () => {
+    if (!otpSent) return setMsg({type:"error", text:t.sendOtp+"!"});
+    setBusy(true); setMsg({type:"",text:""});
+    const j = await (await fetch(`${API}/api/simulated_donation`,{method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({
+        amount_bdt:Number(amount),
+        donor_id:donorId,
+        payment_method:method,
+        mobile:mobile,
+        otp:otp,
+        region_id: region,
+        donor_name: donorName || "Anonymous",
+        email: email,
+      })})).json();
+    setBusy(false);
+    if(j.success){
+      const parts = [`${t.donateBtn} ✓ ${j.Donation_ID}`, `Remaining balance: ${fbd(j.Remaining_Balance_BDT)}`];
+      if (j.EtherscanUrl) parts.push(`<a href="${j.EtherscanUrl}" target="_blank" rel="noreferrer" style="color:var(--gold);text-decoration:underline">View on Etherscan ↗</a>`);
+      setMsg({type:"ok",text: parts.join("  •  "), html:true});
+      setLastReceipt(j);
+      setProfiles(current=>current.map(profile=>profile.donorID!==donorId ? profile : ({
+        ...profile,
+        totalBalanceBDT:Number(profile.totalBalanceBDT||0)-Number(j.Amount_BDT||0),
+        accounts:profile.accounts.map(account=>account.platformID!==method ? account : ({
+          ...account,currentBalanceBDT:Number(j.Remaining_Balance_BDT||0)
+        }))
+      })));
+      setOtp(""); setSentOtp(""); setOtpSent(false); setDelivery([]);
+      fetch(`${API}/api/donations`).then(r=>r.json()).then(setDonations);
+      fetch(`${API}/api/campaigns`).then(r=>r.json()).then(setCampaigns);
+    } else {
+      setMsg({type:"error",text:j.error});
+    }
+  };
+
+  const fbd = n => "৳" + Number(n||0).toLocaleString('en-IN');
+  // Fabric may be temporarily offline. Campaigns contain registration-dataset
+  // fallbacks, so keep their regions available in the donation selector too.
+  const selectableRegions = [...regions, ...(campaigns.active||[])]
+    .filter((item,index,items)=>item?.regionID && items.findIndex(other=>other?.regionID===item.regionID)===index);
+  const regionOptions = [
+    {value:"", label: "— General / সাধারণ —"},
+    ...selectableRegions.map(r => ({value: r.regionID, label: `${r.regionName} (${r.regionID})`}))
+  ];
+  const chooseCampaign = campaign => {
+    if(!campaign.acceptingDonations) return;
+    setRegion(campaign.regionID);
+    setMsg({type:"ok",text:`Selected ${campaign.regionName} campaign`});
+    setTimeout(()=>document.getElementById('donation-form')?.scrollIntoView({behavior:'smooth',block:'start'}),0);
+  };
+  const campaignDate = value => value ? new Date(value).toLocaleString() : 'No donations yet';
+  const CampaignCard = ({campaign,history=false}) => <div className={'lg-campaign '+(history?'complete':'')}>
+    <div className="top"><div><h3>{campaign.nameBangla ? campaign.nameBangla+' · ' : ''}{campaign.regionName}</h3>
+      <div className="place">{[campaign.district,campaign.division].filter(Boolean).join(' · ')} · {campaign.campaignID}</div></div>
+      <span className={'lg-campaign-status '+campaign.status.toLowerCase()}>{campaign.statusLabel}</span></div>
+    <div className="lg-campaign-money"><span>Raised <strong>{fbd(campaign.collectedBDT)}</strong></span><span>Target {fbd(campaign.targetFundBDT)}</span></div>
+    <div className="lg-campaign-track"><span style={{width:`${Math.min(100,Number(campaign.progressPct||0))}%`}}></span></div>
+    <div className="lg-campaign-meta"><span>{Number(campaign.progressPct||0).toFixed(1)}% funded</span><span>{campaign.beneficiaryCount} beneficiaries · {campaign.donationCount} on-chain donations</span></div>
+    {campaign.acceptingDonations && <button className="lg-btn primary" style={{width:'100%',justifyContent:'center'}} onClick={()=>chooseCampaign(campaign)}>Donate to this campaign</button>}
+    {!campaign.acceptingDonations && <div className="lg-msg ok" style={{marginTop:8}}>{campaign.status==='COMPLETED'?'Funds distributed and recorded on Fabric.':'Target reached; awaiting verified distribution.'}</div>}
+    <div className="lg-campaign-events">
+      <div className="lg-campaign-event"><span>{campaign.startedAt?'Campaign activity started':'Campaign ready'}</span><strong>{campaignDate(campaign.startedAt)}</strong></div>
+      {(campaign.events||[]).slice(0,2).map(event=><div className="lg-campaign-event" key={event.donationID}><span>{event.donationID}</span><strong>{fbd(event.amountBDT)} · {campaignDate(event.occurredAt)}</strong></div>)}
+    </div>
+  </div>;
+  return (
+    <div>
+      <h1 style={{fontSize:22,marginBottom:4,display:"flex",alignItems:"center",gap:9}}>
+        <span style={{color:"var(--river)"}}><Ic.drop s={22}/></span>{t.donorPortal}</h1>
+      <div className="muted" style={{marginBottom:20,fontSize:13}}>{t.donorSub}</div>
+      <div className="lg-campaign-head"><div><h2>Active donation campaigns</h2><div className="muted" style={{fontSize:12}}>Live fundraising events generated from Fabric relief regions.</div></div>
+        <span className="lg-pill yes">{campaigns.active?.length||0} active</span></div>
+      <div className="lg-campaign-grid">
+        {(campaigns.active||[]).map(campaign=><CampaignCard key={campaign.campaignID} campaign={campaign}/>)}
+        {(campaigns.active||[]).length===0&&<div className="lg-card muted">No active campaigns.</div>}
+      </div>
+      <div className="lg-campaign-head"><div><h2>Previous campaigns</h2><div className="muted" style={{fontSize:12}}>Completed campaign totals and ledger events remain publicly visible.</div></div>
+        <span className="lg-pill yes">{campaigns.previous?.length||0} completed</span></div>
+      <div className="lg-campaign-grid">
+        {(campaigns.previous||[]).map(campaign=><CampaignCard key={campaign.campaignID} campaign={campaign} history/>)}
+        {(campaigns.previous||[]).length===0&&<div className="lg-card muted">No campaign has completed distribution yet. Funded and distributed campaigns will move here automatically.</div>}
+      </div>
+      <div className="lg-grid-2">
+        <div className="lg-card" id="donation-form">
+          <div className="lg-form-row"><label>Donor profile</label>
+            <select value={donorId} onChange={e=>chooseDonor(e.target.value)}>
+              <option value="">— Select donor —</option>
+              {profiles.map(profile=><option key={profile.donorID} value={profile.donorID}>{profile.donorID} · {profile.donorName}</option>)}
+            </select></div>
+          <div className="lg-form-row"><label>{t.amountL}</label>
+            <input type="number" min="10" value={amount} onChange={e=>setAmount(e.target.value)}/></div>
+          <div className="lg-form-row"><label>{t.method}</label>
+            <select value={method} onChange={e=>{setMethod(e.target.value);setOtpSent(false);setOtp("");}} disabled={!donorId}>
+              <option value="">— Select available account —</option>
+              {availableAccounts.map(account=><option key={account.platformID} value={account.platformID}>{account.platformLabel} · {fbd(account.currentBalanceBDT)}</option>)}
+            </select></div>
+          {selectedAccount && <div className="lg-wallet">
+            <div className="lg-wallet-head"><div><div className="lg-wallet-name">{selectedAccount.platformLabel}</div><div className="lg-wallet-account">Account {selectedAccount.accountNumber}</div></div>
+              <div style={{textAlign:"right"}}><div className="lg-wallet-balance">{fbd(selectedAccount.currentBalanceBDT)}</div><div className="lg-wallet-account">available balance</div></div></div>
+            <div className="lg-wallet-note">This simulated balance is debited after the donation is accepted by Hyperledger Fabric.</div>
+          </div>}
+          <div className="lg-form-row"><label>{t.regionL}</label>
+            <select value={region} onChange={e=>setRegion(e.target.value)}>
+              {regionOptions.map(r=><option key={r.value} value={r.value}>{r.label}</option>)}
+            </select></div>
+          <div className="lg-form-row"><label>{t.mobile}</label>
+            <input value={mobile} readOnly placeholder="Select a donor profile"/></div>
+          <div className="lg-form-row"><label>Gmail for OTP <span style={{color:"var(--rust)"}}>*</span></label>
+            <input type="email" value={email} onChange={e=>{setEmail(e.target.value);setOtpSent(false);setOtp("");setSentOtp("");}} placeholder="yourname@gmail.com" required/></div>
+          {otpSent && <div className="lg-form-row"><label>{t.otpL}</label>
+            <input value={otp} onChange={e=>setOtp(e.target.value)}/></div>}
+          {otpSent && /^\d{6}$/.test(sentOtp) && <div className="lg-msg ok" style={{fontFamily:"var(--font-mono)"}}>
+            Demo OTP: <strong>{sentOtp}</strong>
+          </div>}
+          <div style={{display:"flex",gap:10,flexWrap:"wrap",marginTop:6}}>
+            <button className="lg-btn ghost" onClick={sendOtp} disabled={busy}>{t.sendOtp}</button>
+            <button className="lg-btn primary" onClick={donate} disabled={busy || !otpSent}><Ic.drop s={14}/>{t.donateBtn}</button>
+          </div>
+          {delivery.length > 0 && <div style={{marginTop:10,fontSize:11.5,fontFamily:"var(--font-mono)",color:"var(--faint)"}}>
+            {delivery.map((ch,i) => (
+              <div key={i} style={{marginBottom:4}}>
+                • {ch.channel.toUpperCase()} → {ch.status} {ch.delivered ? "✓" : "✗"}
+              </div>
+            ))}
+          </div>}
+          {/* FIX: donate() sets msg.html when it embeds an Etherscan link —
+              render it as HTML there instead of showing escaped markup. */}
+          {msg.text && (msg.html
+            ? <div className={"lg-msg "+(msg.type==="ok"?"ok":"err")} dangerouslySetInnerHTML={{__html:msg.text}}/>
+            : <div className={"lg-msg "+(msg.type==="ok"?"ok":"err")}>{msg.text}</div>)}
+          {lastReceipt && <div className="lg-wallet" style={{marginTop:12,marginBottom:0}}>
+            <div className="lg-wallet-head"><div><div className="lg-wallet-name">Donation complete</div><div className="lg-wallet-account">{lastReceipt.Donation_ID} · Fabric confirmed</div></div><div className="lg-wallet-balance">{fbd(lastReceipt.Remaining_Balance_BDT)}</div></div>
+            <div className="lg-wallet-note">Previous balance {fbd(lastReceipt.Balance_Before_BDT)} − donation {fbd(lastReceipt.Amount_BDT)} = remaining {fbd(lastReceipt.Remaining_Balance_BDT)}</div>
+          </div>}
+        </div>
+        <div>
+          <div className="lg-card">
+            <h3><Ic.wave s={16}/>{t.donationImpact}</h3>
+            <div style={{color:"var(--muted)",fontSize:13}}>
+              <div className="lg-row"><span className="k">{t.impact1}</span></div>
+              <div className="lg-row"><span className="k">{t.impact2}</span></div>
+              <div className="lg-row"><span className="k">{t.impact3}</span></div>
+            </div>
+          </div>
+          <div className="lg-card">
+            <h3>{t.recentDonations}</h3>
+            {donations.length===0 ? <div className="muted">—</div> :
+            <div className="lg-table-wrap"><table>
+              <thead><tr><th>{t.donationId}</th><th>{t.methodL}</th><th>{t.amount}</th><th>{t.time}</th></tr></thead>
+              <tbody>{donations.map((d,i)=><tr key={i}>
+                <td className="mono">{d.Donation_ID}</td><td>{d.Payment_Method}</td>
+                <td>{fbd(d.Amount_BDT)}</td><td className="mono">{d.Timestamp}</td></tr>)}
+              </tbody></table></div>}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ================= RECIPIENT ================= */
+function Recipient({t}) {
+  const [query,setQuery] = useState("");
+  const [result,setResult] = useState(null);
+  const [msg,setMsg] = useState({type:"",text:""});
+  const [busy,setBusy] = useState(false);
+
+  const search = async () => {
+    if(!query) return;
+    setResult(null); setMsg({type:"",text:""}); setBusy(true);
+    const j = await (await fetch(`${API}/api/victim?id=${encodeURIComponent(query)}`)).json();
+    setBusy(false);
+    if(j.found){ setResult(j); setMsg({type:"ok",text:t.lookupFound}); }
+    else setMsg({type:"error",text:t.lookupNotFound});
+  };
+
+  const fbd = n => "৳" + Number(n||0).toLocaleString('en-IN');
+  return (
+    <div>
+      <h1 style={{fontSize:22,marginBottom:4,display:"flex",alignItems:"center",gap:9}}>
+        <span style={{color:"var(--verified)"}}><Ic.house s={22}/></span>{t.recipientTitle}</h1>
+      <div className="muted" style={{marginBottom:20,fontSize:13}}>{t.recipientSub}</div>
+      <div className="lg-card">
+        <div style={{display:"flex",gap:10,flexWrap:"wrap"}}>
+          <div style={{flex:1,minWidth:260}}>
+            <input value={query} onChange={e=>setQuery(e.target.value)}
+              onKeyDown={e=>e.key==="Enter"&&search()} placeholder={t.searchPh}/>
+          </div>
+          <button className="lg-btn primary" onClick={search} disabled={busy}>{t.searchBtn}</button>
+        </div>
+        {msg.text && <div className={"lg-msg "+(msg.type==="ok"?"ok":"err")}>{msg.text}</div>}
+        {result && <div style={{marginTop:20}}>
+          <div className="lg-grid-2">
+            <div className="lg-card" style={{marginBottom:0}}>
+              <h3><Ic.seal s={15}/>{t.regInfo}</h3>
+              <div className="lg-row"><span className="k">{t.id}</span><span className="mono">{result.victimID}</span></div>
+              <div className="lg-row"><span className="k">{t.name}</span><span>{result.name||"—"}</span></div>
+              <div className="lg-row"><span className="k">{t.score}</span><span className="mono">{Number(result.score).toFixed(2)}</span></div>
+              {result.regionID && <div className="lg-row"><span className="k">Region</span><span className="mono">{result.regionID}</span></div>}
+              <div className="lg-row"><span className="k">{t.paid}</span>
+                <span><span className={"lg-pill "+(result.paid?"yes":"no")}>{result.paid?t.paidYes:t.paidNo}</span></span></div>
+              <div className="lg-row"><span className="k">Fraud Check</span>
+                {(()=>{const fs=(result.fraudStatus||"VALID").toUpperCase(); const cls=fs==="FLAGGED"?"danger":(fs==="SUSPICIOUS"?"warn":"ok"); return <span className={"lg-pill "+cls}>{fs}</span>;})()}</div>
+              <div className="lg-row"><span className="k">Payment Ref</span><span className="mono">{result.paymentReference||"—"}</span></div>
+              {result.paid && <div className="lg-msg ok" style={{marginTop:12}}>{t.verifiedSeal}</div>}
+            </div>
+            <div className="lg-card" style={{marginBottom:0}}>
+              <h3>{t.reliefInfo}</h3>
+              <div className="lg-row"><span className="k">{t.amount}</span><span className="mono" style={{color:"var(--verified)",fontWeight:700}}>{fbd(result.allocatedAmountBDT)}</span></div>
+              <div className="lg-row"><span className="k">{t.reliefInfoD}</span></div>
+              <div className="muted mono" style={{fontSize:10,marginTop:12,wordBreak:"break-all"}}>{t.hash}: {result.identityHash}</div>
+              {result.receiptHash && <div className="muted mono" style={{fontSize:10,marginTop:6,wordBreak:"break-all"}}>ReceiptHash: {result.receiptHash}</div>}
+            </div>
+          </div>
+        </div>}
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1310
+  Victim ID       : V924
+  NID             : 73cb879b0a4ee27c69fbbcceef335165bb651a456028f93ecffa16618b910715
+  Account Holder  : Rashida Das
+  Account Number  : ACC00924
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 420.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x92e4d03f8530be73d2687b6b7d18f599d3c708b525675e821245a44983d62e3d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

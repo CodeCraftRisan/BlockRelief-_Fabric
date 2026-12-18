@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1417
+  Victim ID       : V1033
+  NID             : 889a57772b1e57b5a17e2d4ccc2c15734f66c374f63d7cbbc9645fee91ccc92f
+  Account Holder  : Hasan Sarker
+  Account Number  : ACC01033
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 351.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xda6ff578b119c08de2cdc6db32b4b7473085515ee4c455043079ce9f1929fa36
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

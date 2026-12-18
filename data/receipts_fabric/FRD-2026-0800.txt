@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0800
+  Victim ID       : V401
+  NID             : d47cca063bcf537e666cef5b9550e7fd603c7a7908d84d5ca415ec2e591a2a95
+  Account Holder  : Mariam Khandaker
+  Account Number  : ACC00401
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 607.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x056714abc469a428819884a8431a6b302394b8c2b55a76985f600b3ec8b1f902
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

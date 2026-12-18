@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2035
+  Victim ID       : V1677
+  NID             : 3d1c8561472a5b5662799dbc922628c24ff20762da5eceba39ce0d5ef411b1d3
+  Account Holder  : Rasel Hossain
+  Account Number  : ACC01677
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 265.62 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcdbfd0e95fda1c43bca01ad8878cb4c8ed6a0248e92eb49ad4af9a15d8dda02d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

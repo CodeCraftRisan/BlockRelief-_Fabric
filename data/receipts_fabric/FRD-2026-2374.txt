@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2374
+  Victim ID       : V2031
+  NID             : 9b37c2bbdca8d72bd9d0841ac74c36112723405ff82e9779a9592cec2516d9ea
+  Account Holder  : Sajid Chowdhury
+  Account Number  : ACC02031
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 327.54 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9ba8d4e2f96344cf3fb986d118f795b6979edfad1b53ac06590ff3ff52bf5a15
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

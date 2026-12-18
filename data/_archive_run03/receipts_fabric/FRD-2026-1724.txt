@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1724
+  Victim ID       : 44
+  NID             : 2dd18583616e4909b859b05f6cd09655c186432b24f1c9af090efbd5222a58d3
+  Account Holder  : Aklima Rahman
+  Account Number  : ACC00044
+  MFS Linked      : MFS-P00660
+  Mobile          : +88010
+
+  Amount Paid     : 2,871.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x52097ca63d1aa1be2ca031e2a7509763eadab4be88989524429d79fc60ac2b39
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

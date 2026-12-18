@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1988
+  Victim ID       : V1630
+  NID             : 81a513753d3a27458971407da80ec6fde4388d61631faeacb1ad55a1419744ea
+  Account Holder  : Selina Molla
+  Account Number  : ACC01630
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 417.19 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb4c2f815644d72b847abe321457f9a1a6599555b03c4849d3f46ee07fb7d4e97
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

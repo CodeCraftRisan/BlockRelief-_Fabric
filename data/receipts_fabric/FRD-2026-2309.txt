@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2309
+  Victim ID       : V1954
+  NID             : 826aa87f92e476b6a7dcca983100bae71164f1a66a9b11cf92c8bc14a5439325
+  Account Holder  : Rafi Aktar
+  Account Number  : ACC01954
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 222.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb3efe30890dd4dd87239a77828a88d07749f3ffc2a014826abf1d471dd153150
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

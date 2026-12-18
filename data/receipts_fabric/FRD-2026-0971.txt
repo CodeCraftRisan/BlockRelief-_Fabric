@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0971
+  Victim ID       : V575
+  NID             : f7e6498b7b814fddb0a55dda93fd790c317780ff1b7bfe51611b23ce3e20d0a2
+  Account Holder  : Shirin Chowdhury
+  Account Number  : ACC00575
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 590.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x686ea9af4051c629d8f0ce5703507fb4a1748fa05d5bb135ecdeb265a060eef8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

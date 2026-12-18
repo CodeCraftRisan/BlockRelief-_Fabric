@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2436
+  Victim ID       : V2093
+  NID             : b37b347412ef38d2259a353b19e0663415c5f362371617f7004acf960d10c7bc
+  Account Holder  : Momena Haldar
+  Account Number  : ACC02093
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 106.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x22e1964126f15e4742b928a1ef1de9293fed76b6e2ebe133f576318faf350a58
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

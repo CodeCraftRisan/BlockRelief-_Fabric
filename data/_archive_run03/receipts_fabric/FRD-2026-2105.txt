@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2105
+  Victim ID       : 5
+  NID             : 079185571e36cf32829f872146f2e79fdcbcdf26b751e765cf0cab67e04be4bc
+  Account Holder  : Nasima Hossain
+  Account Number  : ACC00005
+  MFS Linked      : MFS-P00146
+  Mobile          : +88016
+
+  Amount Paid     : 3,359.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x62deaa737514e58031210a9538c32bed6bbd000fbc89e453ecde67ad2e8c5f71
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

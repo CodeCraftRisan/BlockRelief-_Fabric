@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0918
+  Victim ID       : V519
+  NID             : e5fdc72bdbba8defe4beaef8970f47d0c59ec0a23a8a7c3519deb59b73e2e009
+  Account Holder  : Tarek Salim
+  Account Number  : ACC00519
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 575.32 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x278c2d80cfcebd1bee848ba098abe8c49700e3eacc80abebbd7843c458df51ea
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2369
+  Victim ID       : 269
+  NID             : 156314828e233b315e6ec5d4f8601a4e1f670e46405dbc23308312037ea0a6a9
+  Account Holder  : Kamal Ahmed
+  Account Number  : ACC00269
+  MFS Linked      : MFS-P00114
+  Mobile          : +88014
+
+  Amount Paid     : 1,921.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb87681d220903b5d479fadca28426fe49b0c2d66cf696e6f5cdb19993d317873
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

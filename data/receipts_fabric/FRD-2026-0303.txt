@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0303
+  Victim ID       : V304
+  NID             : dc554686bdb73c94d01c211e645101275c680f5db345f25142f0b6ede9c1778a
+  Account Holder  : Mariam Gazi
+  Account Number  : ACC00304
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 871.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x00b2d6c206e0a6d9abe50e8917e6cf1f0db9d23e1825e88bffcea7c21ce91575
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

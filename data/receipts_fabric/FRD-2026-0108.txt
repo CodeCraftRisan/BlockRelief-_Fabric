@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0108
+  Victim ID       : V109
+  NID             : fd0300e7b80a49969540b6b03203e3f172c19a933ef176f5c66d5a87d67b652d
+  Account Holder  : Tarek Mondal
+  Account Number  : ACC00109
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,226.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x108dffbaef9f82425944bd9758a90e14971d4d87f5d8549da7c900d9f69e51e7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1627
+  Victim ID       : V1257
+  NID             : b1337e5cbe45350e754b578ddb890b880a1b59446cabc14e8d216af031f5d7d6
+  Account Holder  : Jubayer Biswas
+  Account Number  : ACC01257
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 364.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd571ae68910b43af27495f4abdfd480b0943d9e99e7421a69a4bbde5b92a6c13
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

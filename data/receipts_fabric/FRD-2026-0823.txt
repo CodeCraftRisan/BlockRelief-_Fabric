@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0823
+  Victim ID       : V424
+  NID             : 9c1506ed634a698f8e5c03e0ea0563387ae6c400f3e2c530dd04225839d35a3d
+  Account Holder  : Imran Salim
+  Account Number  : ACC00424
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 536.98 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3524b99cf15fb4d049d8bcf4e791f36d6711b731614b802a4188fef38bc24667
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

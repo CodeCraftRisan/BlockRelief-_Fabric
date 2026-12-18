@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0870
+  Victim ID       : V471
+  NID             : 52063c19fefe8cfa0bcba362e37efac25c3ba8e2edf03fbf6d809223e5f7eb5a
+  Account Holder  : Rashida Khan
+  Account Number  : ACC00471
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 662.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7404d6484cc507695755f3ee490b7c785d1a743ccc88f204f2da14ecd1b13119
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

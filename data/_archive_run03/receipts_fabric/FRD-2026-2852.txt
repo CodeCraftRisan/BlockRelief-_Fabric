@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2852
+  Victim ID       : V332
+  NID             : 7e8535b14629fb26925a314bc45f2c65ed93e6a042bdb9acd0852171fe4c0db2
+  Account Holder  : Shahnaz Bhuiyan
+  Account Number  : ACC00332
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,278.86 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf64124d791ec1f4ac6208588df9136ce97f30d2e77812f0033fd00aac90f301d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

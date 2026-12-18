@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0962
+  Victim ID       : V564
+  NID             : dae44e15b35f6e34dc488f6306e1d726120b68c8c729c0080e5bd50702e41b13
+  Account Holder  : Mizanur Rahman
+  Account Number  : ACC00564
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 582.69 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:21
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc270ea403c042352b6882a45b0835b1309408c80bc6f1f7f3434b7eb713ad1a8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0416
+  Victim ID       : V417
+  NID             : 5535c313e18b8a3af3e2f01dcca3eea8c2e54d0d050cb2fb5a188908bce145ae
+  Account Holder  : Shafiq Islam
+  Account Number  : ACC00417
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 963.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0aa7d2bc0252f2bf5c5ae8f0f9065c664a5e177ac6d92a280ea565428fb50546
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

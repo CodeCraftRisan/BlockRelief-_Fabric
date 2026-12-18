@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1570
+  Victim ID       : V1200
+  NID             : db52f067fa236cfd320d9145f2112d2b02326820e0643ecc489f072dfdaf5fca
+  Account Holder  : Khadija Khan
+  Account Number  : ACC01200
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 398.30 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x10925a322da596202b4670a7e5773e688c0ac7ff106996d66db844747c350afd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

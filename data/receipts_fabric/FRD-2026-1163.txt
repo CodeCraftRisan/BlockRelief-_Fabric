@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1163
+  Victim ID       : V771
+  NID             : 50388f8e832f58b8e0cc7365b60d564148b4e8656c53e42128a635d39fa42fc9
+  Account Holder  : Saiful Molla
+  Account Number  : ACC00771
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 576.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb81eb87caa29cc027a0831c05b598d46712fc724c5359b4b6dadaa0ca8213e22
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

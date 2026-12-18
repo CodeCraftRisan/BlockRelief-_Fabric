@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0659
+  Victim ID       : V250
+  NID             : bcc35df7755337fd62d6b3bc04ffde486c0f616543e250fe98b0f899a0ef801b
+  Account Holder  : Asif Talukder
+  Account Number  : ACC00250
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 682.06 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x09b53f7516bc4ac4c8aee26abd528877c937bf529ce47461e391f0af22d8fb62
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

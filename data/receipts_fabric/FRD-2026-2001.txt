@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2001
+  Victim ID       : V1643
+  NID             : 0ac205216c561f971723f854d3a2f5612ba97ac93087b88b1d906b983a8d0351
+  Account Holder  : Rasel Haque
+  Account Number  : ACC01643
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 293.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5d2ee2104a6bdd8aa6bc771e6dcc64fffc6ec7bbeebc3646be1b2924c2259492
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

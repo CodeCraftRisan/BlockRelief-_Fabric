@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2134
+  Victim ID       : V1776
+  NID             : 8dc7fdae096b345b759cfc54f191041f7579979b09975dcd469de666655ab526
+  Account Holder  : Milon Molla
+  Account Number  : ACC01776
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 248.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1ee2c22ad21b385857859ed84964d7bbda759ff3b545b6384220bdf843826a2f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

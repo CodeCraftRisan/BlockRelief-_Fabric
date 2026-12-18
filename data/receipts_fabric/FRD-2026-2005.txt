@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2005
+  Victim ID       : V1647
+  NID             : cbe67f95d98190fcd4cf2310ebdfd07fd65d4d499925a9cb603f2b82198cff47
+  Account Holder  : Selina Khandaker
+  Account Number  : ACC01647
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 374.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xda611276a750dcd83ca80ef40eac5d6d0fdb677c2039fa14b8f1548246531cf9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

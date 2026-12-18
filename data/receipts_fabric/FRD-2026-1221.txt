@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1221
+  Victim ID       : V835
+  NID             : a9c7923ef9b92525981280a5883a80ee70ff6aff0e7f62befd979a0afe5e908f
+  Account Holder  : Shirin Das
+  Account Number  : ACC00835
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 329.73 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x533ff303108efe6c6a263678a7c99dcdce2bebcf00d0f8f213782a97019b51fd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

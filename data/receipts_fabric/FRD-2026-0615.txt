@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0615
+  Victim ID       : V206
+  NID             : f5f07281de02238fb1407e2a8e1a6bbf40c191bfd5330d4fbc5aaea7c5aff513
+  Account Holder  : Jubayer Kabir
+  Account Number  : ACC00206
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 709.73 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc0bf6aceb59c5d66524e4c9295d99cb265930b49ae299854aa2c26ee22798dbe
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

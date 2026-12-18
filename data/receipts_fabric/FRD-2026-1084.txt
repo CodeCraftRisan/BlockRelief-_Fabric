@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1084
+  Victim ID       : V690
+  NID             : 345ca00ce3bd390158af0af84c0f0f741161a29e2903453af41d7f59867f25a8
+  Account Holder  : Fahim Molla
+  Account Number  : ACC00690
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 283.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd2be8b73c4a7cbfbe93f44c05e16cbe65886b3fea8419e665bc8a95bec6d93b3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

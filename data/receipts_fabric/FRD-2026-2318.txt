@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2318
+  Victim ID       : V1965
+  NID             : bcb1fd40e63759e9f98489ca7450698e8042e5759a5fff551bc99e6214bf1f10
+  Account Holder  : Taslima Uddin
+  Account Number  : ACC01965
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 190.47 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfde5595ecbe2b85b2e3167dc728ece5c4ef2548ce87008fa58e60ec42cac89cf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

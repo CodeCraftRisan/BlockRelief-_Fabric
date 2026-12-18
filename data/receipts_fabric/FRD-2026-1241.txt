@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1241
+  Victim ID       : V855
+  NID             : f3f9b4ad36d0d84cbb8e95076ea1f7f9e6955b0d59913fd632e83860ab86229d
+  Account Holder  : Mahbub Haldar
+  Account Number  : ACC00855
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 640.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x806546d043b614fd3fc76a67d97103b6bf4ab672e6a0f08e2514acadfe26dcdd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

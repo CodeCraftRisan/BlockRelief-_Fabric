@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1877
+  Victim ID       : V1510
+  NID             : e0918f58a0a7abcc7659144e81151b83aa63a1c65a4d563e91c15cfbd78892d9
+  Account Holder  : Anwara Haldar
+  Account Number  : ACC01510
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 293.77 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0d855ddf20945b11a1d49ca5576c547e2eb3b020b1d0f2ab4e71a47853048191
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1291
+  Victim ID       : V905
+  NID             : 7932f8d6a390a7a7951a98c5380308e48a8a890456752b64ec09ec6fdd4c8ccc
+  Account Holder  : Karim Miah
+  Account Number  : ACC00905
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 459.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49ba1dbcf421adc4a4d2bcbf52087e9e5dc7b12aa44f372663e631725e96b89b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

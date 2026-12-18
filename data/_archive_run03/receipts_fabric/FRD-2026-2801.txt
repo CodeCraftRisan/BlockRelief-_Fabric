@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2801
+  Victim ID       : V281
+  NID             : 23d05b7bb7a48fc51845135efd0eee91cc303f9707c52c26b3187c6555a95b29
+  Account Holder  : Shohag Talukder
+  Account Number  : ACC00281
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,424.34 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x18a8a3d1a0d87c9beaf9bd2a3374abeb8fa3a3ed0f75bd3cd3ffcb0894f0a086
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

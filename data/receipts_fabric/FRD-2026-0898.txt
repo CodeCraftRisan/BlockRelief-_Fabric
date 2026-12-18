@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0898
+  Victim ID       : V499
+  NID             : eddc91e9d5b4f233a1e74260565a52c577a346906efb0ca4f3a51cada7d38b28
+  Account Holder  : Hasina Rahman
+  Account Number  : ACC00499
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 760.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6c82963b6758f6fa2d83cb24567509412333f08f2d6d39189f28e3214a9106df
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0211
+  Victim ID       : V212
+  NID             : 835057db364caf80db368bc3edef035e161fa0b67501ac768356f733daf8b14d
+  Account Holder  : Shohag Khandaker
+  Account Number  : ACC00212
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,483.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf3f2beada737c17f21c9e7da34dada058725b9f72ddb947240d4490b81b4b015
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

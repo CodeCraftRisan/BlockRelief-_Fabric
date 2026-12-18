@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2415
+  Victim ID       : V2072
+  NID             : b08643b08c97afeb1643722369760a029c3044376735276a0f6df684fc377bb5
+  Account Holder  : Hasan Uddin
+  Account Number  : ACC02072
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 248.99 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbc8f7d097bd6f93d9b18fd34479d2b128a13241ccf4deb700cf6ea755961bbe3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

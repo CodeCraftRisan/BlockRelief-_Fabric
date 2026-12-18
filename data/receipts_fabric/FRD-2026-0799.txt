@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0799
+  Victim ID       : V400
+  NID             : 4e63ceac34e6995b6accdd9d6cdaa0ee9a0da888c8e9ac1db3bcae19931a5316
+  Account Holder  : Jubayer Uddin
+  Account Number  : ACC00400
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 574.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf8da8e9af197236fcbc9f20ab18f6aa3510543775afc3428ac1e1f82781d83de
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1018
+  Victim ID       : V623
+  NID             : 1115842be600fd528f43ea2b6f42720ed722246112f5a207e394551f5dcd6535
+  Account Holder  : Tanvir Islam
+  Account Number  : ACC00623
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 685.31 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8a5a23a2be08f21ad662b155ee520563191c240de4bf3dffa4e708186ee00b13
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

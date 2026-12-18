@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1638
+  Victim ID       : V1268
+  NID             : 7cc550c96263b06e3f5216ea5b7718cf4b13436912833d2bf39faf0c1cf2e767
+  Account Holder  : Runa Miah
+  Account Number  : ACC01268
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 401.65 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5961ae541976bcd189ccf4cd769ae096665a6e76166b51a62e4f39d72f4ed006
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

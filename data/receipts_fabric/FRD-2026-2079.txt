@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2079
+  Victim ID       : V1721
+  NID             : 578d79f71c7874145af90a577d231cd2ff229a139ac72ed98fb03bf17665cb00
+  Account Holder  : Farida Kabir
+  Account Number  : ACC01721
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 153.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2f698aebf6ed152b3374c2d807368641de4d3361bac0c1ba262b4edc342987ad
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

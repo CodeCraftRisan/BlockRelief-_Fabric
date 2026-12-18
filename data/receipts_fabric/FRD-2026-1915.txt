@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1915
+  Victim ID       : V1550
+  NID             : ee22229bc811e2cc824b678eeb894a8168316c83df849b2309e6b8e302db73ee
+  Account Holder  : Mokbul Hossain
+  Account Number  : ACC01550
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 423.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x59a9a91a4a8d0f2979255f20359c06cff7fcdea31ca9f50c4b5b3600f887d727
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

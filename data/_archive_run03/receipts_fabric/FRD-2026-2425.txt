@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2425
+  Victim ID       : 325
+  NID             : d73fd194a35da39eaed756ef13eb05588e8f31a09842eeae9a137ed44f83243c
+  Account Holder  : Fatema Uddin
+  Account Number  : ACC00325
+  MFS Linked      : MFS-P00701
+  Mobile          : +88011
+
+  Amount Paid     : 1,734.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49d237f59046c3f146e5e8f9957f0c62136edd07baf918ec747abba992eccbf4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0044
+  Victim ID       : V045
+  NID             : 6fc122545508854e8aa8a88d3ea572832319fffcb852b27e11f2363de2f3dcc9
+  Account Holder  : Runa Bhuiyan
+  Account Number  : ACC00045
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,464.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:08
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1da850203a6a3954d40830d6c1c1470b5547d3f11e2974fc29193257bf21c28d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

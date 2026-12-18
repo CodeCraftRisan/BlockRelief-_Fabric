@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2365
+  Victim ID       : V2022
+  NID             : 6287fa3917c0d2dbaad90dca6c71d3069a8ec9c814dd1ac0d95cad57adf429d3
+  Account Holder  : Sabbir Sarker
+  Account Number  : ACC02022
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 286.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x92eca2db0857a28d39e08bdd7507967be71101c38f620065e61167f1c8b766aa
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

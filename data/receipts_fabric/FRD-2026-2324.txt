@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2324
+  Victim ID       : V1971
+  NID             : 9fbefae459018d88744fb4a13cc4dc8fb0753e4a5d553072c27f303823738a7a
+  Account Holder  : Tarek Bhuiyan
+  Account Number  : ACC01971
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 152.20 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x64e38170c78001770378e0d35917637b07bbce4d6c0be2ca4069eba3513195f7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

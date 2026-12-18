@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2822
+  Victim ID       : V302
+  NID             : 1814de5a0988f52b1778407fb43151f2c115fc9de197265babeb8ed7f7dfe48c
+  Account Holder  : Milon Sarker
+  Account Number  : ACC00302
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,532.41 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6fc2ed71e7e5f2b9d24820084359634f491357cc02b2efa5a573ce632aae7368
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

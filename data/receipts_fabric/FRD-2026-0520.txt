@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0520
+  Victim ID       : V104
+  NID             : cb197af8b17a63dbc8a373e2c5bf8e9fecb4f2c15917589d912d70e4d932ffb7
+  Account Holder  : Jubayer Molla
+  Account Number  : ACC00104
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 475.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x23ed31911aff6c925307be0e8d61583a5ead7cab90130ff5b6d1bda88a8ea5b8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

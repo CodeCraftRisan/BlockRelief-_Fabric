@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1192
+  Victim ID       : V806
+  NID             : 6f79835ff42a8d7a84dfc524de70f5261df6d8291485bc3a16c60b44c7f3e8ea
+  Account Holder  : Rashed Alam
+  Account Number  : ACC00806
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 303.15 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb375cb9ecbfb8c0f8db16595a3b2c0a85f5e6e3049446c8c13c60a4eddda4d92
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

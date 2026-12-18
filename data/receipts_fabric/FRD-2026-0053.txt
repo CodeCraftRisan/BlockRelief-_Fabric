@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0053
+  Victim ID       : V054
+  NID             : 3f2e0410e5c46491c446d84448fe4dfc2939d0e5c538985e27a9bfa797ca5333
+  Account Holder  : Fahim Aktar
+  Account Number  : ACC00054
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,438.69 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfebbccd1bcdd17f5cc91262ffd5f42b8126162948480a6c5c208e0f251632a59
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

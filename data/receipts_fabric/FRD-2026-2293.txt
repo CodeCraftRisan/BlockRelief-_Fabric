@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2293
+  Victim ID       : V1938
+  NID             : b6792c94c02b1939450135e1034ee06d9e08df102e3465945f624690ac180a83
+  Account Holder  : Sajid Islam
+  Account Number  : ACC01938
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 174.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9465ec775c06358e437865529e2bd3b47ff89a6e211a2aeb6ff58a8390c1faaf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

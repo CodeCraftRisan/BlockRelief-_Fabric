@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1943
+  Victim ID       : V1580
+  NID             : 0e895824e30aad6fbea54564acb7b7c3db8699f4dd6dcfc1e4badb42b5e737f6
+  Account Holder  : Shohag Chowdhury
+  Account Number  : ACC01580
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 327.50 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa87ac6c1c6b111cfaf7c43fbf9ac5f154c748c17a3addfc4710e23e0b9303473
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

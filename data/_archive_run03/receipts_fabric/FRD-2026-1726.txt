@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1726
+  Victim ID       : 46
+  NID             : 725fb065ffc4f1e2ca0094bda332890681270f82bfa3c14d6ee74495e79bf5f4
+  Account Holder  : Sabbir Begum
+  Account Number  : ACC00046
+  MFS Linked      : MFS-P00088
+  Mobile          : +88018
+
+  Amount Paid     : 2,861.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x14d35e3fffa3ef776b9d637805755977197e5df3349289bbbeb3800ec26828ad
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

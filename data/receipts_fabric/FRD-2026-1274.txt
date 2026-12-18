@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1274
+  Victim ID       : V888
+  NID             : 522731e34f20a78d48186822ebe7c5b74150ed56473752992734f67259b59edc
+  Account Holder  : Farida Sheikh
+  Account Number  : ACC00888
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 379.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x476bf413aa4ee8f16da94ea68e377c34ead7fdcc1d5a03222ceee662e49f1bb7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

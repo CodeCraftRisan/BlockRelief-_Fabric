@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0257
+  Victim ID       : V258
+  NID             : 9328ba8b1524632343ca4dfd2a29a77011e471f8641d43ed9ae4b4664c824509
+  Account Holder  : Parvin Kabir
+  Account Number  : ACC00258
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,929.52 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x00250dbdab53339cf572852b1be90badbbfe844fe43a086c1c48b590d67a239b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

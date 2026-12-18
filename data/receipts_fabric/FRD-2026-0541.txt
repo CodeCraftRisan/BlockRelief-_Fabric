@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0541
+  Victim ID       : V125
+  NID             : f10ec40bae557ff4a4ddb93013d8898972f656b6592851f7a62367fb2122f5fb
+  Account Holder  : Saleha Haldar
+  Account Number  : ACC00125
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 632.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5577f86cda4f5cfb76719807929aab85859da140aa3c995cb5da98e0f8d17f06
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

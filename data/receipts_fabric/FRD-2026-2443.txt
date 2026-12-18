@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2443
+  Victim ID       : V2100
+  NID             : fd803b6db221b6d0b144d06b9d1ed24b0e40c560d51b08222f5dd87fe854baba
+  Account Holder  : Rahima Mondal
+  Account Number  : ACC02100
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 187.46 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:54:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xadafe175c5457c770eee47785b26b1d9e9c924157fdad9d97ef079f595a869b6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

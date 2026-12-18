@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1182
+  Victim ID       : V791
+  NID             : d8f33e4c1863fd98142148a95b6701d5e1c660b6a42558e8325d93a24ef5ece5
+  Account Holder  : Ayesha Mondal
+  Account Number  : ACC00791
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 515.57 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc8940a80240eb36211efd08b5421bf10b1807ecb6ba89cd833a6c2aa5b3f260c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

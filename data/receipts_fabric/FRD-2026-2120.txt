@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2120
+  Victim ID       : V1762
+  NID             : e5478175e7957da9b82b25018379a6902aff801fcf4b07ccbe3cb417098a38f8
+  Account Holder  : Rashida Hossain
+  Account Number  : ACC01762
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 159.34 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x92973d31120d1bd12ae84d07a44cea7bf365a27d6357fa52da180c607e70ba2c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

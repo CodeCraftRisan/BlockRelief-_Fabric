@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1295
+  Victim ID       : V909
+  NID             : 10523df336c996031b0887b9273e6a49fad47dbb38642945d930fa2ded9922c3
+  Account Holder  : Abdul Mondal
+  Account Number  : ACC00909
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 377.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x08a9b46a7a09e6939f98e96bd6bdd8935b6edd0777f99d7599a0b0832fcc675a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

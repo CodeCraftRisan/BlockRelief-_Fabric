@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2667
+  Victim ID       : V147
+  NID             : bf1acb1061c42af469908583e01cd38a0d9bda0450225de62b391c6a0eb809bf
+  Account Holder  : Anwara Sheikh
+  Account Number  : ACC00147
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,635.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4c0ac95af7cc768f97636a78734f30046f6747c900e4c58645677261dfc282e5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

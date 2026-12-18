@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1013
+  Victim ID       : V618
+  NID             : 14a4a647b8f0d4f25609f229359f0e08053e88341ac5508ecf1e223a9a35c8ff
+  Account Holder  : Saleha Talukder
+  Account Number  : ACC00618
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 264.77 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd86ac710f14dbe84b5c251ff64147de44c4c14f71a40f7dfc22efb0d02d565dc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

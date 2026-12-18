@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0505
+  Victim ID       : V087
+  NID             : ab335c3afc0cecff006eb69357ad01c549920c6dcead541cc4bd15646d0d7dce
+  Account Holder  : Abdul Haque
+  Account Number  : ACC00087
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 795.50 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x86cc381370fd41b46a9ed9647618ca4c5208e71b8a42cdd2d42c4088baffedfc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

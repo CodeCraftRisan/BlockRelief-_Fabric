@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0988
+  Victim ID       : V592
+  NID             : 21c3a94a237b791854014e6bd165078406bb34b6a1b101f27d06ed259987b521
+  Account Holder  : Rekha Uddin
+  Account Number  : ACC00592
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 360.06 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xee9fb9b322a9d6fcd9cf73f8dfbbd92131fdfc5a1e20bdc9bd8fda311b8ec72e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

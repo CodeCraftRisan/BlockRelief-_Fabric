@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2892
+  Victim ID       : V372
+  NID             : c831b6c49d80c273f83cce2a5bea1bcbb944fbecbadb07f5aa70800d6a537c25
+  Account Holder  : Rahim Haldar
+  Account Number  : ACC00372
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 707.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfc5214471d801c801203a64b3d8868860008de49e6dec7624a39e93ce9d26360
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

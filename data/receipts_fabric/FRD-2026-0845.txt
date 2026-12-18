@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0845
+  Victim ID       : V446
+  NID             : f99cc063e48160a67dbd50299cf4ed450a779d6c2ec585859754601b1fe57d34
+  Account Holder  : Sabina Mondal
+  Account Number  : ACC00446
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 387.29 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x68b2864f98093d65b254f44946c8249a2ff011dc17f600b10d8ef843bca7c961
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

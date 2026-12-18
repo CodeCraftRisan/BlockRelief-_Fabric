@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1800
+  Victim ID       : 120
+  NID             : dc7e61898cbb3ae86f855dccb0cc2ceed457c78933919ec394df4ccf7fc07589
+  Account Holder  : Karim Akter
+  Account Number  : ACC00120
+  MFS Linked      : MFS-P00664
+  Mobile          : +88014
+
+  Amount Paid     : 2,419.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:38:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0c8a3e57298316aea3cccb3e7575526765309fbc6f0437c4e8f69f57af98aeb5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

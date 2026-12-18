@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2499
+  Victim ID       : 399
+  NID             : b346a5dc062fb42bf5a7e739ba08a782986f2282bcb5fe50d5d9eabf009de283
+  Account Holder  : Rafiq Begum
+  Account Number  : ACC00399
+  MFS Linked      : MFS-P00865
+  Mobile          : +88015
+
+  Amount Paid     : 1,292.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc719f66e0c894e520313a3243d265c68bc2d0404ddb4f3473b41937783369dd8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

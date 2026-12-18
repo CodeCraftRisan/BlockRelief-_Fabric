@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2564
+  Victim ID       : V044
+  NID             : 7c3ca3fb4283d3a8e09fb060b7172c698a26407d74a2d6ba007d113ac17cb55f
+  Account Holder  : Sabbir Khandaker
+  Account Number  : ACC00044
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,484.93 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x199a0c5d88c716f35e01bdd5ff155e5a92708480c4dcce49f7214785791e40ea
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

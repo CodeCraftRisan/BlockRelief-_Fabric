@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1658
+  Victim ID       : V1289
+  NID             : 619e9f24a3f234e5fa8d26c492ff33757bf05f7d6709a13b0da16713026e8553
+  Account Holder  : Runa Mondal
+  Account Number  : ACC01289
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 446.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa8479e65867f31777a9885721044afdd1748de80aec6d9d98915c69a8b515868
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

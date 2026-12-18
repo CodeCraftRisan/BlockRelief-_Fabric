@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1334
+  Victim ID       : V948
+  NID             : d7f76292c7629a548a562939b3b3812517ff650a030602893c7a7e1e562cee81
+  Account Holder  : Jubayer Talukder
+  Account Number  : ACC00948
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 515.80 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xed12ca46f35d0cced60834648ca600440f79b392118f48304c48783171787e5e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

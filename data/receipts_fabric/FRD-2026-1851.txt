@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1851
+  Victim ID       : V1484
+  NID             : 7c61562a8dd7d90c1fd712c94ee6ba5c8c2a201564d057bfb80b9da895e477f7
+  Account Holder  : Ayesha Khandaker
+  Account Number  : ACC01484
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 312.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1c58191cea9a64db8cc0478b81dcf6969ba47d49df5ca11b495ad8bda7a25517
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

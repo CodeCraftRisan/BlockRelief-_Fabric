@@ -1,0 +1,25 @@
+{
+  "network": "fresh, chaincode blockrelief v2.0 seq2 (s10 fixes + allocation check)",
+  "victims": 2120,
+  "regions": {
+    "SYLHET": 460,
+    "KURIGRAM": 430,
+    "SUNAMGANJ": 420,
+    "NETROKONA": 410,
+    "FENI": 400
+  },
+  "donated": 1000000,
+  "victim_pool_distributed": 900000,
+  "reserve": 100000,
+  "paid_on_chain": 2045,
+  "flagged_hold": 75,
+  "chain_paid_sum_bdt": 862088.31,
+  "multisig_demo": {
+    "victim_range": "V004-V006",
+    "flows": "all 4 PASS (execute/reject/pending-hold/double-approve-block)"
+  },
+  "flagged_gate": "V200 blocked pre-review, released via ReviewFlaggedVictim, then paid-flow allowed (proposal rejected as test cleanup)",
+  "amount_validation": "wrong-amount propose blocked live (1912.40 vs allocated 340.60)",
+  "verify_all": "19 PASS / 0 FAIL / 0 SKIP",
+  "api": "rate-limit 429 live-verified; name masking live; proposals/all + victims/flagged + review endpoints live"
+}

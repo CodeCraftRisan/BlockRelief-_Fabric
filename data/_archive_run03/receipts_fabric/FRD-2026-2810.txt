@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2810
+  Victim ID       : V290
+  NID             : e8f581abae12d84bd79e24d6f4e57117bcf291c6a7fa1e01441a68f4610e18e9
+  Account Holder  : Jubayer Kabir
+  Account Number  : ACC00290
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,939.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x91ff4fdded191c9a67f124f3f3e2ca2eacd0faa603675b5dd9f4eb2432159378
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

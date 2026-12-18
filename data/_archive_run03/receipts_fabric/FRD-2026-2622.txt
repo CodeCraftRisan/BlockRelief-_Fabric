@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2622
+  Victim ID       : V102
+  NID             : 29339e7ea9c73a8d35ef46943221ad48029d96a5d13ded2dd67aa00e34065850
+  Account Holder  : Rahim Talukder
+  Account Number  : ACC00102
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,960.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x716615fb34c5a2c2e822689de5862cfde80cb3312d35a9904eb3b6077dae1f28
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1104
+  Victim ID       : V710
+  NID             : f6143c5172d82f08b083fb58d41f7db6c2aca7ade20c6fb77e5d33743572e832
+  Account Holder  : Jubayer Gazi
+  Account Number  : ACC00710
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 452.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8ac738e3523a7857a5729cb47270f01452248c3c97d3bf7e8fcdeb9e042130be
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

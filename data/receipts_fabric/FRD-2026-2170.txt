@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2170
+  Victim ID       : V1812
+  NID             : f05d0bbef09640bb997787f876f7930c39cdb85dbee10f4525078fd7a4a32470
+  Account Holder  : Halima Gazi
+  Account Number  : ACC01812
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 235.09 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:31
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6d1df54e955913e9b0915d11b59994077b52aca9e1630515e7d7782da1cba0fe
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

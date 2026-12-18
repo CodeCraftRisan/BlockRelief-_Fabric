@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2308
+  Victim ID       : 208
+  NID             : fb02b7b52a0c2295c10b6695d4dd4f525ccb7e1f44df14f7ef1db1392870c03c
+  Account Holder  : Rafiq Ahmed
+  Account Number  : ACC00208
+  MFS Linked      : MFS-P00153
+  Mobile          : +88013
+
+  Amount Paid     : 2,150.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x196fba083c5c7acd370e228a05e950fe95fb3e22fc112c6f5fee198ec3bf7ea7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

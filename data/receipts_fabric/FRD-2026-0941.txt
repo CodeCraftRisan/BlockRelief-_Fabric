@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0941
+  Victim ID       : V542
+  NID             : aa27bd61663576a22db61f036aafc63c5e457c89069d10f9a76188b3644e61e3
+  Account Holder  : Rakib Gazi
+  Account Number  : ACC00542
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 664.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x551b8c356a687755b073be61d4730c7d1391be54899d14468cdca99820063398
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

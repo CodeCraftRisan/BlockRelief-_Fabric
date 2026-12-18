@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0678
+  Victim ID       : V269
+  NID             : 4437da89fbf071a7a44fd00feb2c9d7e4732bf5122be18fea6ef77a8da121b91
+  Account Holder  : Imran Alam
+  Account Number  : ACC00269
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 576.02 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x25f3df280670ebc6d714b3532dbf1b98c4a30485dd06efd2212529a83da4627f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2646
+  Victim ID       : V126
+  NID             : 4e3169362ad27fd95cee2ca9502564cc0143383ee9053307b906509576c65f55
+  Account Holder  : Runa Molla
+  Account Number  : ACC00126
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,230.47 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2dc34d6bf39f4e9bd1d3b4c68fdef0445678f54ea1ad0d91b9498a1626e6e092
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

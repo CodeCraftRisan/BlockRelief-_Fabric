@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1683
+  Victim ID       : V1314
+  NID             : 41d1647189fbaa4ce31104036e0c3c2a2274a0a4de681730d14a142f85a5bf26
+  Account Holder  : Ruble Bhuiyan
+  Account Number  : ACC01314
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 141.98 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd204c3affaef31e92f112111ced6dee9f2e3332961ae6058e832b7a7d6590860
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1465
+  Victim ID       : V1082
+  NID             : f68d72a1d33f37ab2cbb43ff18b4a46818ee49017b150b41968b7e52cbfe0603
+  Account Holder  : Kamal Chowdhury
+  Account Number  : ACC01082
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 237.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe62c39c6773e6aef58433d9847e041695874088349fe547a8fc04b1ada9e62c9
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

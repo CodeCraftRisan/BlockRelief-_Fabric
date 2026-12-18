@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0965
+  Victim ID       : V567
+  NID             : 4cc5546447febf481a17ef0b1f5ce005f20040ea95fcc32e9eba3bf7c648a34e
+  Account Holder  : Saiful Islam
+  Account Number  : ACC00567
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 461.32 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5a9a0548fc65d713bf03d975392979eb212e4127d36df4bfcd896b994748981c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

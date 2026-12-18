@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2613
+  Victim ID       : V093
+  NID             : 898f7645811cb90fdb87c40270414b67b292f56c790a8590e837c67bb59662ef
+  Account Holder  : Khadija Gazi
+  Account Number  : ACC00093
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,529.88 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0d0394f505ca677861b889a4a8fcd1db12126964c7ee49bf0f2692e853e52429
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

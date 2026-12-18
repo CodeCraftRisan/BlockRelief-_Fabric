@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2163
+  Victim ID       : V1805
+  NID             : 23c1ce887ae0624a8875eeaed8b511927ecb56d962919a65bd30d1feaf426088
+  Account Holder  : Anwara Biswas
+  Account Number  : ACC01805
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 236.10 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:28
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9662583b05516d68441a15c2c8fef8777ecf41f0891d2529b65fb430d1414396
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

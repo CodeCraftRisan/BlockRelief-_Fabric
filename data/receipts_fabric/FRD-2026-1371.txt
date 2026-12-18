@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1371
+  Victim ID       : V986
+  NID             : 63dc85ec1c04fa16adf12ba4e2f4ac9fe460ab1e458f33f8296b396d24a78771
+  Account Holder  : Rashida Alam
+  Account Number  : ACC00986
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 379.05 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf0a0ff568b3a68edd86a7592086b2d53e99a76b86337a4ba4f3ea68f0a6572b7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1435
+  Victim ID       : V1051
+  NID             : 730866834c8a47fc75bb88cd34c088d30c92f07f9f369ce82fb913ed9cb8a08c
+  Account Holder  : Hasina Molla
+  Account Number  : ACC01051
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 466.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x15c987a82cc84c9cfda7af7f775b8b8f7ede68f4c974f454079c75bc442a3b1e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2049
+  Victim ID       : V1691
+  NID             : 2887e813fe0fe4655ce4683d78315d24b6bdf8d8d50411b51abbfde664c649e3
+  Account Holder  : Shafiq Haldar
+  Account Number  : ACC01691
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 356.78 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xac90010f5eda605cbfebbde983e733c30f26fa695ac447df274e0e45a114eb4b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

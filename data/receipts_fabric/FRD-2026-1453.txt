@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1453
+  Victim ID       : V1069
+  NID             : d3d1cb2953e9fff5e952e2f1f17278aef34b8524e073f015e13e11c78a4354d4
+  Account Holder  : Kamal Khandaker
+  Account Number  : ACC01069
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 608.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf99fbba1203da82c779941c663644cd037a00989d7e2d2a8bdb4a10f3bc0cfca
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

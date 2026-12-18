@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2354
+  Victim ID       : V2011
+  NID             : 488d28f5b9e23236df05b19a41beff3d6f7521d3cdbe64fc0e01ba66aa4ac836
+  Account Holder  : Roksana Das
+  Account Number  : ACC02011
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 222.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa778fce5111d7bf3cec8829ccda98e1ebff2df46c066787688bae4e5800a627e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

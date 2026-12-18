@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0964
+  Victim ID       : V566
+  NID             : 4fef0e1f44f885b6e77511dd2a43e1e21207f3c9e2768f2d88c6652172e007a6
+  Account Holder  : Rekha Bhuiyan
+  Account Number  : ACC00566
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 482.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:21
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc06ecc42f529bede9db819fc684d6a346884b34ef1d120d34c3787da5e90bebd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

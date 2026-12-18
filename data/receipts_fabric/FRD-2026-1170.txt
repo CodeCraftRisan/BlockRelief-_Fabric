@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1170
+  Victim ID       : V779
+  NID             : 7ae6af9cbdc0ae4f55f182e24c8ebc6b0af5409fe0dfd7df52a270e4b18c1c69
+  Account Holder  : Shohag Bhuiyan
+  Account Number  : ACC00779
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 518.72 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:17
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5c5f2b7e97928de6293e4248728a1d47a6c9ea2927b93015a9bac9b0fb6c8b50
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

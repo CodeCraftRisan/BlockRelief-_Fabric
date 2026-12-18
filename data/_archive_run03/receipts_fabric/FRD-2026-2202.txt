@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2202
+  Victim ID       : 102
+  NID             : 33c23516eb5d9826f48477019353297853d441a06595e45ec80a7d62ee3917a4
+  Account Holder  : Kamal Akter
+  Account Number  : ACC00102
+  MFS Linked      : MFS-P00476
+  Mobile          : +88016
+
+  Amount Paid     : 2,483.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xba58648487a08390daf53d05943e7f71ca56a97ff12959c44ab2ec2fd0890ef5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

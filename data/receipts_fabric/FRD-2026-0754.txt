@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0754
+  Victim ID       : V349
+  NID             : baed17da2f56bc399a2adc11f1a25b2fabddccc416af3a4a0e9ff8b1ef83f561
+  Account Holder  : Shafiq Das
+  Account Number  : ACC00349
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 790.49 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1ec897f90867eef820bcf491d62216c126125bbdacc93619807cc3c8b1a03004
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

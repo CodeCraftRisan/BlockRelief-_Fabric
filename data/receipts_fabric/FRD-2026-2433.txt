@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2433
+  Victim ID       : V2090
+  NID             : bf962bca24c67412e4ded82cc7492df82a43d7c418249f67397d04300eb9fc87
+  Account Holder  : Saiful Haldar
+  Account Number  : ACC02090
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 222.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa5e3adcf98099fcba52f718b3ebf33dbc7c79c350bda1c78c7a0335dc986941b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0200
+  Victim ID       : V201
+  NID             : 444705145f87ca2af0fba655fbb23310d3cc11b3efbe9e7e9dc20b514d6e7c22
+  Account Holder  : Ayesha Bhuiyan
+  Account Number  : ACC00201
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,206.70 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd3fb4df056c7a3e3de3c054ab6cc000af090fd0ed1a20a6ad644a2079d83d28f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

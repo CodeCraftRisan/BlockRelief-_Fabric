@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1979
+  Victim ID       : V1621
+  NID             : f7802364ad0362781065a11d37ba23c1973f5b10c981432e69cefb685063ba35
+  Account Holder  : Zahura Haque
+  Account Number  : ACC01621
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 113.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4d86bf8edcef17cecca23a2a637dc1202d1ae1eade9d4fe3f30211fbfb50cbf1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

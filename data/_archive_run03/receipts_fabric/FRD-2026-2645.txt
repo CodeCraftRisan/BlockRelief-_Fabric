@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2645
+  Victim ID       : V125
+  NID             : f10ec40bae557ff4a4ddb93013d8898972f656b6592851f7a62367fb2122f5fb
+  Account Holder  : Rekha Sarker
+  Account Number  : ACC00125
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,710.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x365921f12fe9a002d3613f07d60e765b8cb76bc1fd477f7ac92e20901ace7b1c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0806
+  Victim ID       : V407
+  NID             : 60b935231af65fc172bcc7bff60fc5dc6bede630cf0b227a97fb1bc710b7a25f
+  Account Holder  : Imran Chowdhury
+  Account Number  : ACC00407
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 895.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xaf234cfc397f6079a26ea141e03335c849049790c641a1a710b0aaa334c58e99
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

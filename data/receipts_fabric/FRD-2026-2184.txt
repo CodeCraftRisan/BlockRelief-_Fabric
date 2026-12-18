@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2184
+  Victim ID       : V1828
+  NID             : 5b4b0482dc7f462d1287b7c3820187656ecae668b57d7a75197d003110edaacf
+  Account Holder  : Momena Gazi
+  Account Number  : ACC01828
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 85.73 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3388d5e82cafdee95c1f699cd4a8df806e6d198c4816326210de7bb5f2c8d5b7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

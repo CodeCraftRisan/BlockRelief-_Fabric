@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1529
+  Victim ID       : V1149
+  NID             : e871cfa69856f74a148d1e5c9fec6ca74480c8c227d43d0721024ce9c8761149
+  Account Holder  : Arif Uddin
+  Account Number  : ACC01149
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 470.12 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xde04cd9e882976d10c24e737f9aec2a79580db4f9e99a7a5d8ca5a587c51b69a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1112
+  Victim ID       : V718
+  NID             : 5d0e1a0f533b45211e8d02869e29fa4e0aa1e7579597ba2e63b3fbae017d2679
+  Account Holder  : Imran Islam
+  Account Number  : ACC00718
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 676.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x64422e364dc26f00e2797870bf05a40283ef51a6bb5a603338c2e21b35cebecc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

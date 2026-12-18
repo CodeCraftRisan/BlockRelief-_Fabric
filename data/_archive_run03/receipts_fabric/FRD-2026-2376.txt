@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2376
+  Victim ID       : 276
+  NID             : 81b8d7264fa421f9d7ca40677e14c63168eac0ebecf7f0644879e842875e7fb3
+  Account Holder  : Salma Akter
+  Account Number  : ACC00276
+  MFS Linked      : MFS-P00118
+  Mobile          : +88018
+
+  Amount Paid     : 1,894.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:06
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x39556ae18b598b036c8ef6a579ec134489b3192607debb93184f29c8ab3da9d0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

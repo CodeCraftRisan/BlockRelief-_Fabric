@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1189
+  Victim ID       : V800
+  NID             : ec0698856c7e31b1991ba5f7163d905baf9d536708f939643d1f9e90653d9106
+  Account Holder  : Ayesha Chowdhury
+  Account Number  : ACC00800
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 505.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc70640aa8dd08f543bf36a344cfb68df3a764dad07a5eed50a166939d86e1b5d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

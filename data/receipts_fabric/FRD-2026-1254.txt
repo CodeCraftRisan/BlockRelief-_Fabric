@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1254
+  Victim ID       : V868
+  NID             : 3e7e97a7d6d2d89a00304dcc467c519e825e75be25004ae4ea7623eaf2ea8c91
+  Account Holder  : Shohag Biswas
+  Account Number  : ACC00868
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 428.03 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc147c55f282af2e94d2b00e0a0db331907332c7cce835aec6363efd7d943e17f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

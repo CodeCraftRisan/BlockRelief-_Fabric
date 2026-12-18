@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1081
+  Victim ID       : V687
+  NID             : 1ca4fd90dda4856a102406e86f6a4970e0be654c92d00f1fb37bdef32481b8dd
+  Account Holder  : Runa Sheikh
+  Account Number  : ACC00687
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 580.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6cb6bdf18c779e663456ca5114b00f8a31b5d79b154d8189be83f047cde7dccd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2600
+  Victim ID       : V080
+  NID             : d2102acda9223a4bed99a2cffe532f30a34009529d16abd1a559ca4b2eb27f0a
+  Account Holder  : Abdul Rahman
+  Account Number  : ACC00080
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,804.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x01300da54d59504a2b84a0bbf99a068a4e3881f054ab74c70be7dfd314633e28
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1346
+  Victim ID       : V960
+  NID             : e8a1e417b1051b964301b7d8a1ac4ef0607a6bf71474504cbd0241bd2d2d3d85
+  Account Holder  : Rokeya Haldar
+  Account Number  : ACC00960
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 363.36 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1ddaa3ceb3ac305fb618d86ce7624882a0988db04b41daedbcd9ff2d3e9a535c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

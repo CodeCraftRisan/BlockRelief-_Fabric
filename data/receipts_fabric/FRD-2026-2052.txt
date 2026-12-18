@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2052
+  Victim ID       : V1694
+  NID             : 17414a65966ff3409b17365fb1f5875a0fccf6eed774eb5e13d503d4b700cfbf
+  Account Holder  : Ruble Gazi
+  Account Number  : ACC01694
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 429.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe7a41b372aad02982fb8a1393f08e936b4243b8c702535afd3bb948fd5de29a0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

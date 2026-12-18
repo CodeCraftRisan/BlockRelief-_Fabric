@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1551
+  Victim ID       : V1174
+  NID             : bb62cec853a30c4912bd7a7d5ea48fe7115b20f196cfdf19af57789cd5994683
+  Account Holder  : Zahura Biswas
+  Account Number  : ACC01174
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 301.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe24c33126476216220628280856bb7b5e7ff0c6e560f6647d6429be1b9911f86
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

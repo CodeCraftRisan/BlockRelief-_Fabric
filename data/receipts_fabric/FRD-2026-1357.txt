@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1357
+  Victim ID       : V972
+  NID             : 1e7cc401cbb19e9a952d616f3e50e42506e8efa92568bab60fd1ecb50dd1404f
+  Account Holder  : Tarek Sarker
+  Account Number  : ACC00972
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 406.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1244c9d821c815dd7e9e8241bd0cdf7b8e0736e9791900694072214f84f6ce1e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

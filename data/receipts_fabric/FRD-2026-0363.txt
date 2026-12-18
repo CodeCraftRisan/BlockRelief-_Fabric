@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0363
+  Victim ID       : V364
+  NID             : 54ee52a0bad04458f4b576505002f1ded4e3bc3bf66edab2e0d44d0a0473c4d2
+  Account Holder  : Ayesha Khan
+  Account Number  : ACC00364
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,151.57 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa2a7b29f7c5734d3fdafa4c9f0a94b73f1dc80e7068e67d03acdf106eb0a9fd6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

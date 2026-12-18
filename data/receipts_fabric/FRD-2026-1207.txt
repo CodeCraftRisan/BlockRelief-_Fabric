@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1207
+  Victim ID       : V821
+  NID             : 73adefa3366794cb2d38e6686f9f0415917d950799fa9544c6687afd10958b7c
+  Account Holder  : Tarek Biswas
+  Account Number  : ACC00821
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 498.64 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1ff210d857fe809c3657d4e992cb9567c42b5ddd8e88ffb1c2480a8aec4da22b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

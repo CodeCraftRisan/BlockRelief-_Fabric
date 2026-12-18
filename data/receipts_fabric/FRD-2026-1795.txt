@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1795
+  Victim ID       : V1428
+  NID             : 49915fd26f902088640aef78cdbf724a10e7447d45c29eb88cc1e7aaa7b92d26
+  Account Holder  : Halima Chowdhury
+  Account Number  : ACC01428
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 347.89 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x67c97bdd820bdd1bce29af5b6c64041f317079b446ba2ca98ba49ba36fde3c36
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

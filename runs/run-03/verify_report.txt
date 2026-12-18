@@ -1,0 +1,20 @@
+BLOCK-RELIEF : END-TO-END VERIFY (run-01 checks)
+============================================================
+  [PASS] stats.victimCount==420 — got 420
+  [PASS] stats.totalDistributed≈900k — got 900,000
+  [PASS] stats.reservePool≈100k — got 100,000
+  [PASS] stats.distributed==true
+  [PASS] distribution records==5 — got 5
+  [PASS] all distribution finalized — got 5/5
+  [PASS] all regions distributed
+  [PASS] region FENI donated>=target — 100,000 vs 100,000
+  [PASS] region KURIGRAM donated>=target — 250,000 vs 250,000
+  [PASS] region NETROKONA donated>=target — 150,000 vs 150,000
+  [PASS] region SUNAMGANJ donated>=target — 200,000 vs 200,000
+  [PASS] region SYLHET donated>=target — 300,000 vs 300,000
+  [PASS] registration_log 420 REGISTERED — got 420
+  [PASS] receipt hash match (10 sampled) — 10/10 matched
+
+============================================================
+SUMMARY: 14 PASS | 0 FAIL | 0 SKIP
+============================================================

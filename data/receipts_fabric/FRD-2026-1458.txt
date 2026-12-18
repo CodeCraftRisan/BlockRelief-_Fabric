@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1458
+  Victim ID       : V1074
+  NID             : 3fa533805bab2082fa8bdf72b18609e040457856e8ff847983f713524f019040
+  Account Holder  : Farida Haque
+  Account Number  : ACC01074
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 195.09 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd9bea08658c5bb75c570dea187465e747cc28dff254415ad0f0b0fdf8a8d7b71
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

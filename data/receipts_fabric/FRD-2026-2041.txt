@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2041
+  Victim ID       : V1683
+  NID             : a810d9d972fd0416d80abc5a7d0fb9ecf87727774e8212569c7a0380169d0c36
+  Account Holder  : Hasina Gazi
+  Account Number  : ACC01683
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 347.20 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe6da27a8008be662f573652db2e9490e169832cee4aecc0e1d4d280bb1ccdff5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

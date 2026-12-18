@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2061
+  Victim ID       : V1703
+  NID             : 02d21deb3f3c954ea46f25a643f520df49117293a9c5dcde772c97665ca6b0b6
+  Account Holder  : Nasrin Das
+  Account Number  : ACC01703
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 416.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa3a37d8c5b37f091e79f7ad678faa5ce4b537c0490dac5c0154e9d2d9636cf05
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

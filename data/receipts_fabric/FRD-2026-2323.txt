@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2323
+  Victim ID       : V1970
+  NID             : 58599b78acedccd96885d88d7fb36d953d7188d6f9bb9f82a4700c1ec1975ac9
+  Account Holder  : Jahangir Molla
+  Account Number  : ACC01970
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 224.19 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd037774ead3149a79ffde60c570052f3cb8bdc2c277d05e87bcebd4df1e96b95
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

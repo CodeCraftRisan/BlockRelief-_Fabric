@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0930
+  Victim ID       : V531
+  NID             : e87d20c66ea68cd06eae68fb42f5eed84bd8c4af35c5e0bbe8474b8035b75230
+  Account Holder  : Zahura Gazi
+  Account Number  : ACC00531
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 320.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbe4d26bc5bf0afaee497d406b45d08b3544087052ec787a3d86f20a73f3248ab
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

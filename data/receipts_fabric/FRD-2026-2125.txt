@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2125
+  Victim ID       : V1767
+  NID             : 619720c6b91bec5dec610dbb00be58b96a8c70a98daec3b0fad93946223a88b1
+  Account Holder  : Tanvir Miah
+  Account Number  : ACC01767
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 206.02 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8adc4e28ab59b69a70b19d21eb9ace998e3a1139e3fa8a4131ecff73fa3ce3f8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

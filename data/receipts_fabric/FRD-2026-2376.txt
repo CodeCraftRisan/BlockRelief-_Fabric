@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2376
+  Victim ID       : V2033
+  NID             : edd233853b45398ccf03e8c232977cdb1b76779f513b9edde3982aa608de987a
+  Account Holder  : Ayesha Sarker
+  Account Number  : ACC02033
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 189.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x386f5851abedc74ce9046862103594414ce020f1a8b1662960d3a5308321453a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

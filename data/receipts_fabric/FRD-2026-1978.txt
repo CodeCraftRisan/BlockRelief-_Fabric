@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1978
+  Victim ID       : V1620
+  NID             : 6bd04f0da51104f7d58e0328b426e8b3cab400de80ccb7a65a1bd52b9fe04dcd
+  Account Holder  : Salam Chowdhury
+  Account Number  : ACC01620
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 347.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4873f2a11230371bec2d672c80704ed37172d7976764924036f1f90a04c9a098
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

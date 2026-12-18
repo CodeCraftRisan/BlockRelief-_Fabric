@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0959
+  Victim ID       : V561
+  NID             : c1773bb2b1321663ca8bf12dddeedeab1bcc13d37b97acc641d574233cc995a1
+  Account Holder  : Jubayer Uddin
+  Account Number  : ACC00561
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 385.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x45cdc3abf0931df3625cba45bae504e32fc139e50b75713df4e9fb32ed5f4f2f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

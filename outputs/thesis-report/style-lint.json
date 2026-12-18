@@ -1,0 +1,170 @@
+{
+  "input": "C:\\Users\\User\\Downloads\\BlockRelief-Fabric - Copy\\BlockRelief-Fabric - Copy\\outputs\\thesis-report\\BlockRelief_Detailed_Project_Report.docx",
+  "fonts_by_char_count": {
+    "Arial": 40
+  },
+  "direct_run_formatting_runs": 847,
+  "direct_paragraph_formatting_paragraphs": 99,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "Detailed Project Report for Thesis Development",
+      "style": "Normal"
+    },
+    {
+      "para_index": 13,
+      "text": "1.  Chapter 1 Introduction",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 14,
+      "text": "2.  Chapter 2 Background and Related Technologies",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 15,
+      "text": "3.  Chapter 3 Research Methodology and Requirements",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 16,
+      "text": "4.  Chapter 4 System Architecture",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 17,
+      "text": "5.  Chapter 5 Fuzzy AHP Vulnerability Model",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 18,
+      "text": "6.  Chapter 6 Blockchain and Smart Contract Design",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 19,
+      "text": "7.  Chapter 7 Data Pipeline Backend and User Interfaces",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 20,
+      "text": "8.  Chapter 8 Security Privacy and Reliability",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 21,
+      "text": "9.  Chapter 9 Implementation and Deployment",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 22,
+      "text": "10.  Chapter 10 Evaluation and Results",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 23,
+      "text": "11.  Chapter 11 Limitations and Threats to Validity",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 24,
+      "text": "12.  Chapter 12 Conclusion and Future Work",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 25,
+      "text": "13.  Appendix A API Reference",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 26,
+      "text": "14.  Appendix B Chaincode Reference",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 27,
+      "text": "15.  Appendix C Data Dictionary",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 28,
+      "text": "16.  Appendix D Testing and Thesis Completion Checklist",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 29,
+      "text": "17.  References",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 287,
+      "text": "Prepared by",
+      "style": "Normal"
+    },
+    {
+      "para_index": 289,
+      "text": "Student ID",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "Detailed Project Report for Thesis Development",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "Project state documented on 26 September 2026",
+        "style": "Normal"
+      },
+      {
+        "para_index": 9,
+        "run_text": "Keywords  ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 13,
+        "run_text": "1.  ",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 14,
+        "run_text": "2.  ",
+        "style": "Body Text"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 13,
+        "text": "1.  Chapter 1 Introduction",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 14,
+        "text": "2.  Chapter 2 Background and Related Technologies",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 15,
+        "text": "3.  Chapter 3 Research Methodology and Requirements",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 16,
+        "text": "4.  Chapter 4 System Architecture",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 17,
+        "text": "5.  Chapter 5 Fuzzy AHP Vulnerability Model",
+        "style": "Body Text"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

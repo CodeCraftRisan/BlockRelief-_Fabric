@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0741
+  Victim ID       : V336
+  NID             : 1061449999c2245d66bca2342cf99f2b4f50e84a88cbfa0ac38230dcb9d09247
+  Account Holder  : Zahura Ahmed
+  Account Number  : ACC00336
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 509.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbe0ab628618d3df25af321fa09c9c8914bd082ba5a2b629c8fc07ef4172232b5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

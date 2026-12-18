@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2277
+  Victim ID       : 177
+  NID             : 5c9a5b46bce61ba34aa7e8e8050467bb575bc6236c6ee49c5f7b1a2ae099096d
+  Account Holder  : Hasan Rahman
+  Account Number  : ACC00177
+  MFS Linked      : MFS-P00795
+  Mobile          : +88015
+
+  Amount Paid     : 2,218.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x31ce05a6e669edca9ac2765161990518cf755168fc520a823d80b483e7cd9b49
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

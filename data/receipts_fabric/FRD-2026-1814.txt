@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1814
+  Victim ID       : V1447
+  NID             : 635ad03bb77ce845834188af72172270ebaead277952246dc2adcce3b371708a
+  Account Holder  : Fahim Chowdhury
+  Account Number  : ACC01447
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 161.05 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:31
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe55ac8d9142b55378ed2ce8eb7d311fff60dfdc4e2cefda9df887134f6f70e0a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

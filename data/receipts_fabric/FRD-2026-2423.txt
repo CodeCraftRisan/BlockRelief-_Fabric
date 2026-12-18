@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2423
+  Victim ID       : V2080
+  NID             : cd00c487d45c46e4316cc55bea523ba1a425fa8752540e3bdf2f2d007a0079fc
+  Account Holder  : Asif Mondal
+  Account Number  : ACC02080
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 245.65 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x03332bc9008df28f160a82926566681fae775d3864df10080a73c4f1379032cf
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

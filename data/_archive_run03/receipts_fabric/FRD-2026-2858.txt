@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2858
+  Victim ID       : V338
+  NID             : 22e55e7d159dcf1635d2ed47bee2bacaa43e0eb8c983268ddff89a26a2284475
+  Account Holder  : Kamal Aktar
+  Account Number  : ACC00338
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 916.90 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x272939024dcfb7cadefcc88aeb0ea8f0ba21dcbb5ff9b941c9f7fb390543ccc4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

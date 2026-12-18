@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0914
+  Victim ID       : V515
+  NID             : 1067c1c7d8e48ace37bf371f20bdab0fcd3ba6931bb97d91f10c184296b39ea7
+  Account Holder  : Nazrul Haldar
+  Account Number  : ACC00515
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 281.21 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc09983f82385c1c5f682b8c029591257677d8851b7a4dd45ec9248664c142292
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

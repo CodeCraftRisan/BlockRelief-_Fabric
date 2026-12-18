@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1668
+  Victim ID       : V1299
+  NID             : c9e449a76298b92d2e573c7d8959ee3f73a2946561d701bb8beeba5367884956
+  Account Holder  : Rafi Khan
+  Account Number  : ACC01299
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 456.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5f1248babf49af718e3c102b040311724ec05b7474d87efcb69539c3d2c39250
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

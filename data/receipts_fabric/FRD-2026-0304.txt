@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0304
+  Victim ID       : V305
+  NID             : 4cc06c7f653299ceb672a46392230b1be6cf712379626e9bbbda515c5ecdcf2b
+  Account Holder  : Rashida Mondal
+  Account Number  : ACC00305
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,029.88 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3c78267edab70b419ea7a31ee4986657ea40a466bec65a5a3f109c641bc61cb2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1007
+  Victim ID       : V612
+  NID             : 3034c1060348738c990aed24678e93de8ba303de67b5d58eed8bb597cfc3ebd8
+  Account Holder  : Salam Mondal
+  Account Number  : ACC00612
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 579.49 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x80fa66c3585679d22a04b16344ef2cb0226c250bd4d51176b51ae6c2840012dd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

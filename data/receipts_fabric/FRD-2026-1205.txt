@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1205
+  Victim ID       : V819
+  NID             : f4b77abc365b89d9ff395526ea950d3375f41947e038d65bade1a7466581353c
+  Account Holder  : Sabbir Molla
+  Account Number  : ACC00819
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 481.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6ecb15e9d1689ee8b8f8fb4bef014633709afb736d487d471e87f15b668df75c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

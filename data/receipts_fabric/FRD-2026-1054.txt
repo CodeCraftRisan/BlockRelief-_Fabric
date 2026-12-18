@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1054
+  Victim ID       : V659
+  NID             : c2833e5201c60e8432aec5d1c4ae404bfb48c002cc37f32ac8dba25812124b2e
+  Account Holder  : Khadija Khan
+  Account Number  : ACC00659
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 594.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfe106ba85667cdd433fb7e962376e1faa97948e0aafdbd2528a6fc084afdb42b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

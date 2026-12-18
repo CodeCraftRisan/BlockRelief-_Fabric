@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2337
+  Victim ID       : V1989
+  NID             : da7861f9a2601294140e7c971401df5ce9f63b09bde5670af2aa5d31ff3604d3
+  Account Holder  : Rahim Salim
+  Account Number  : ACC01989
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 202.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcf056b637dbfd448965d8d1c526f952dbd2b4a2cce10b01d683a1950252cffa0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

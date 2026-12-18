@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0858
+  Victim ID       : V459
+  NID             : 3a6b8772b4986537663b5c4054b886f93c9b649fabf026fa831966f219de5001
+  Account Holder  : Jahangir Aktar
+  Account Number  : ACC00459
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 836.54 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcb88bba589b2745cce6ef35c56b04910fc5960b61eb2a6420d706c3a71819e00
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2405
+  Victim ID       : 305
+  NID             : fbc8f23a592f2adba058d9a40128dd24ae6aa9f4894c630f2b3621f69f354302
+  Account Holder  : Momena Khatun
+  Account Number  : ACC00305
+  MFS Linked      : MFS-P00814
+  Mobile          : +88014
+
+  Amount Paid     : 1,803.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x897a0e9d7dfc3f586d6c67df9ec5bfe07ed7242ab13f9531f8cb9354bcfb9570
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1492
+  Victim ID       : V1109
+  NID             : 2488b666fe400e62d13fe9eb67f0958d477007180d5102a1ec11dc0989b4ae3d
+  Account Holder  : Momena Khandaker
+  Account Number  : ACC01109
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 333.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xef1086fd1bfb5b327f2cea9a038f8c9cf7a9527cf36d45c5a13c30255a98fb81
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

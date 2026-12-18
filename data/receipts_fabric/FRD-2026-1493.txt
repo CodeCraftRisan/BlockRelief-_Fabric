@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1493
+  Victim ID       : V1110
+  NID             : 0caf63c3b039b25c47809eaee0d22ffe20b74a99590e9f1eb3bc1e2b4ca3781a
+  Account Holder  : Kamal Haldar
+  Account Number  : ACC01110
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 413.72 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x198c58dc7716388951e988d50504a9d7ec099c73daaae948fc31e60e5c46ab9e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

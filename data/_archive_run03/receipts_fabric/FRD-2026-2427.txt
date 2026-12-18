@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2427
+  Victim ID       : 327
+  NID             : e59571a708836e8b89a41ad3e850319eb004adc5ac9d87d8bbd657eeac48eb49
+  Account Holder  : Nasima Ahmed
+  Account Number  : ACC00327
+  MFS Linked      : MFS-P00308
+  Mobile          : +88018
+
+  Amount Paid     : 1,730.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:16
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd6ed2eac45e924ee70e3feae83f071e51f2a6d46743f4923915d949ea478e872
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

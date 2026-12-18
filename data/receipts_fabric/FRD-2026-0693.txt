@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0693
+  Victim ID       : V285
+  NID             : 29dc5fab128265eb4ea90a09c69f5519daabcf8790f60a6363b7259ab5f3ca18
+  Account Holder  : Mizanur Talukder
+  Account Number  : ACC00285
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 831.23 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x85893e60455412bd791210a1b393c6c4771e28b7f245537e7084013260aa10c7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0404
+  Victim ID       : V405
+  NID             : af032d05b5b01acd48b20869e3a380bf570b58d3d4ddd7b6eda5623d1c36c28c
+  Account Holder  : Zahura Das
+  Account Number  : ACC00405
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,112.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7daf81c890cfce347bcc17f9168e703fb7d0126ced68602a45e54205e0a6b585
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1430
+  Victim ID       : V1046
+  NID             : d656b15b0353a17aba338e6f9f83887597ff9c08bd3666ab193bec58361a7f01
+  Account Holder  : Jalal Uddin
+  Account Number  : ACC01046
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 597.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1719f8571c0f7ad23c6699f0ed3c6730cfff342c9bdee6c45d799d76c387427d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

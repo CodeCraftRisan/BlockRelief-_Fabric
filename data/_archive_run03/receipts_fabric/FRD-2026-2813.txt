@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2813
+  Victim ID       : V293
+  NID             : 9c9caaa6d5377f7a96f138ff658bdce1fd57e20deac032e178e2a182c64775b2
+  Account Holder  : Saiful Sarker
+  Account Number  : ACC00293
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,872.53 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb6755e0b1996cb47022a7af53de6ee4e770773be4865a4a2bb466c9e0a11061a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

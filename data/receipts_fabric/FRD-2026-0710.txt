@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0710
+  Victim ID       : V302
+  NID             : 1814de5a0988f52b1778407fb43151f2c115fc9de197265babeb8ed7f7dfe48c
+  Account Holder  : Milon Gazi
+  Account Number  : ACC00302
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 378.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd285c29c394e6d37f1ef2f5fc76cdb21e0be72297d3c027c51164f9293e75363
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

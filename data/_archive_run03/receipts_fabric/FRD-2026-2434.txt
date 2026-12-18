@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2434
+  Victim ID       : 334
+  NID             : f4ac296772d0ccf54a5b13f68704cc8cee345f96c17761df8ed0c8ec0c4ac7b2
+  Account Holder  : Momena Akter
+  Account Number  : ACC00334
+  MFS Linked      : MFS-P00924
+  Mobile          : +88014
+
+  Amount Paid     : 1,693.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6a5463133db514311ef2aaaf4e88e34bdd010067f28c157a65bb849afa74b1db
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

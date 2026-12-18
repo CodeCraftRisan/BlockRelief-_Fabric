@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0838
+  Victim ID       : V439
+  NID             : 1d9ab02a318d8b1abe30c3d1d14df7ae0493c0ac023d421d5d33cc1c2e181d7d
+  Account Holder  : Sabina Salim
+  Account Number  : ACC00439
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 296.95 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8a9e7bd785b14643ae249b36e4bb008ea81e5bcfc9cbfbe9fb77950c9bd7b46c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

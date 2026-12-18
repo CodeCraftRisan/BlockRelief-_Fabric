@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0181
+  Victim ID       : V182
+  NID             : 44d54f149855017024e3f1c0c057a8f39af3e8ea3ec851b00896f342855da536
+  Account Holder  : Milon Bhuiyan
+  Account Number  : ACC00182
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,440.88 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfa3576ce9c31cb0ad9314a6643c3c36b1a55f61fcc72b9f64bc06cd13fdaa55d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

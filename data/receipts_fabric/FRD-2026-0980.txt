@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0980
+  Victim ID       : V584
+  NID             : 6d6491260fd39ba8f7e9677c414c15e006400f8be148ac16737af89a44ae7b42
+  Account Holder  : Asif Molla
+  Account Number  : ACC00584
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 515.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:25
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x51bb0024c59480ecd7480caa18be459399560c251b19a48ed433608f812d5225
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

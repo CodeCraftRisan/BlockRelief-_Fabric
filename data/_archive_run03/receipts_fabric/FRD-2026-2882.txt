@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2882
+  Victim ID       : V362
+  NID             : e0c7ab51f92c7d3365e99df4135f3227937e895b2f0d4367c3fa8a9a42b805e3
+  Account Holder  : Mariam Rahman
+  Account Number  : ACC00362
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,367.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4305a84c557c211925fccb6ffe3e289213c3ab8edfa01cfec4a53733bf17b91f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

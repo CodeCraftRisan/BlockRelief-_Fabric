@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2037
+  Victim ID       : V1679
+  NID             : 6ce87f332f4b6f4412229bb6112eb7b50dc84e7e9852202990f7c90861e7c95b
+  Account Holder  : Hasina Kabir
+  Account Number  : ACC01679
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 373.27 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:46
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xeedabb9f81eeeaaa4f87ee98602e7370d1f004ebd3b8e342c1bcd9f5d314b11f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

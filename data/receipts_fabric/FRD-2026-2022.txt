@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2022
+  Victim ID       : V1664
+  NID             : a38f85677fed235aceffdc305f42ee01d9a518028de60f7a94f9e36b9dced49d
+  Account Holder  : Farida Molla
+  Account Number  : ACC01664
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 436.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x848914055174c2d2345155a2b63be74f713b316b6e28e8c9beccf3135c36908e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0351
+  Victim ID       : V352
+  NID             : af77c0988be1447516a1d557eaa7b2e855c0bc883ec6011c6344a40fb9bc8468
+  Account Holder  : Sajid Biswas
+  Account Number  : ACC00352
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,628.23 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7ed0d6ba2b1a6cddb896bac66a4697546a845fb7176c2ac77095d772e72deffc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

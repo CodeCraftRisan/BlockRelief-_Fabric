@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1407
+  Victim ID       : V1023
+  NID             : dc781ae8785e36dfdc245b5f878959ca4bf9f9f3a900d08cd852106eee18f5d1
+  Account Holder  : Taslima Sheikh
+  Account Number  : ACC01023
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 397.88 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x95ed9dd3fed8a47bb92bc4ed5a2251132566ac782edb215c28afb0ba784e4cb2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,161 @@
+\documentclass[conference]{IEEEtran}
+
+% ---- Packages ----
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{balance}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{multirow}
+
+\newcommand{\blockrelief}{BlockRelief}
+
+\begin{document}
+
+\title{BlockRelief: A Multi-Regional Permissioned Blockchain Framework with Multi-Organizational Consensus, ML-Augmented Fraud Detection, and Cross-Chain Transparency for Disaster Relief Management}
+
+\author{
+\IEEEauthorblockN{[Author Name]}
+\IEEEauthorblockA{[Affiliation]}
+\IEEEauthorblockA{[Email]}
+}
+
+\maketitle
+
+\begin{abstract}
+% --- ABSTRACT: measured numbers ONLY (Phase 0 integrity sweep) ---
+Disaster relief distribution faces transparency, fraud, and multi-stakeholder coordination challenges.
+We present \blockrelief, a Hyperledger Fabric-based system with:
+(i) multi-regional disaster management across five regions,
+(ii) application-layer 3-organization multi-signature payment approval (2-of-3),
+(iii) ML-augmented fraud detection using Isolation Forest,
+(iv) Fabric-to-Ethereum lightweight proof-of-record anchoring, and
+(v) MVCC-safe append-only donation accounting.
+The system manages 420 synthetic beneficiaries across five flood-affected regions of Bangladesh.
+We evaluate the framework through automated end-to-end verification, a labeled synthetic ML benchmark (5-fold CV), and Caliper-configured performance measurements on a single-node Fabric test network.
+%TODO: Insert measured TPS/latency figures from ml/evaluation/metrics.json and Phase 3 benchmarks after run-01 completion.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Hyperledger Fabric, disaster relief, multi-signature approval, fraud detection, blockchain, Ethereum
+\end{IEEEkeywords}
+
+%% ----------------------------------------------------------------
+\section{Introduction}
+\label{sec:intro}
+
+% TODO: Problem statement (corruption in disaster relief), research gap (lack of multi-org approval + ML fraud detection in blockchain relief), contributions.
+
+% Contribution list (locked per SCOPE.md):
+% C1: Multi-regional relief architecture
+% C2: 3-org multi-sig payment approval (application-layer, 2-of-3)
+% C3: MVCC-safe accounting pattern (range-query)
+% C4: ML fraud detection (evaluation protocol)
+% C5: Lightweight proof-of-record anchoring (Fabric -> Sepolia)
+% C6 (evaluation): Fabric vs EVM comparative axis
+
+%% ----------------------------------------------------------------
+\section{Related Work}
+\label{sec:related}
+
+% TODO: Build comparison table of 10--15 papers: Fabric disaster relief systems, multi-sig approval workflows, ML anomaly detection in relief, cross-chain anchoring.
+% Table columns: [Paper, Year, Platform, Multi-Region, Multi-Sig, ML Fraud, Public Audit, Limitation]
+
+%% ----------------------------------------------------------------
+\section{System Architecture}
+\label{sec:architecture}
+
+\subsection{Two-Layer Security Model}
+% LOCKED: Layer 1 = endorsement AND(Org1,Org2) for all writes; Layer 2 = application-level 2-of-3 vote (ApprovePayment).
+% Architecture figure (Mermaid or TikZ).
+
+\subsection{Multi-Regional Design}
+% 5 regions; region-targeted donations; per-region FinalizeDistribution with 90/10 victim-pool/reserve split.
+
+\subsection{MVCC-Safe Accounting}
+% Append-only `donation:` keys; range-query sum avoids shared-counter write conflicts (Section 5 detail in MVCC evaluation).
+
+\subsection{ML Fraud Detection Gate}
+% IsolationForest integrated at registration time; results persisted on-chain (fraudStatus); admin review workflow.
+
+\subsection{Cross-Chain Anchoring}
+% Real Fabric txid anchored to Ethereum Sepolia; honest framing: lightweight proof-of-record, not Merkle proof of Fabric block.
+
+%% ----------------------------------------------------------------
+\section{Implementation}
+\label{sec:implementation}
+
+% Chaincode: 1604 lines Go, 28 functions.
+% Dataset: data/generate_dataset.py, 420 victims, score-weighted allocation.
+% API: fabric_api_v2.py (Flask, port 5001).
+% Frontend: React (CDN) + offline-safe variant.
+
+%% ----------------------------------------------------------------
+\section{Security Analysis}
+\label{sec:security}
+
+% TODO: Migrate from docs/security_analysis.md
+% Threat model (actor/asset table), STRIDE per-component table, 5 attack scenarios.
+
+%% ----------------------------------------------------------------
+\section{Performance Evaluation}
+\label{sec:performance}
+
+%TODO: Replace target figures with measured values after Caliper/custom harness runs.
+
+\subsection{Benchmark Setup}
+% Single-node Fabric 2.5 test-network, 2-org endorsement.
+
+\subsection{R1: Registration Throughput}
+% 420-victim sequential registration: wall time.
+
+\subsection{R2: Donation Load Ramp}
+% DonateToRegion TPS ramp.
+
+\subsection{R3: Endorsement Policy Comparison}
+% AND(Org1,Org2) vs single-org.
+
+\subsection{R4: Multi-Sig E2E Latency}
+% Proposal -> 2 approvals -> execute: wall time.
+
+\subsection{R5: MVCC Conflict Study}
+% Shared-counter vs range-query (R6): conflict rate.
+
+\subsection{Feature Ablation (ML)}
+% From ml/evaluation/metrics.json: F1 with/without each feature.
+
+%% ----------------------------------------------------------------
+\section{Case Study: Bangladesh Flood Relief}
+\label{sec:casestudy}
+
+% 420 synthetic victims, 5 regions, 1M BDT target.
+%TODO: Insert actual flagged/valid count from register_all.py run-01 log.
+%TODO: Insert donation anchor screenshots (once Sepolia deploy complete, Phase 3 bridge).
+
+%% ----------------------------------------------------------------
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\begin{itemize}
+    \item Synthetic dataset — honest framing; real-world deployment requires validated vulnerability data.
+    \item Single-node Fabric — endorsement latency measured, but multi-peer ordering not evaluated.
+    \item Multi-channel architecture implemented but not benchmarked — left to future work.
+    \item Ethereum anchoring is proof-of-record — no on-chain Merkle proof from Fabric block.
+    \item ML fraud detector synthetic benchmark — in production, requires labeled real-fraud data.
+    \item ZK / homomorphic encryption — out of scope (future work).
+\end{itemize}
+
+%% ----------------------------------------------------------------
+\section{Conclusion}
+\label{sec:conclusion}
+
+%TODO: Summarize contributions; restate measured findings; future work summary.
+
+%% ----------------------------------------------------------------
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

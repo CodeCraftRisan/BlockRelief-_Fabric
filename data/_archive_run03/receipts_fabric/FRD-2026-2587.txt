@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2587
+  Victim ID       : V067
+  NID             : caa568c9368ac6cf277f8fa8ebbed6a8ef666c5e476660feea5148dd5673374f
+  Account Holder  : Zahura Mondal
+  Account Number  : ACC00067
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 4,447.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x671b756ecb36feceee0361c9c4ae924c33bb3a224da7552b6a3f43b2a6edbfee
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

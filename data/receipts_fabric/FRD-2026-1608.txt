@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1608
+  Victim ID       : V1238
+  NID             : 730383f2744ae4b668339d5290e2691cc93ef6677359247fc9b36e050b54dacb
+  Account Holder  : Hasan Biswas
+  Account Number  : ACC01238
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 487.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:31
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb09e0505e3f99f292efbab6d8f6e1e7289af36e1ab294af89dd5428dc40b0b08
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

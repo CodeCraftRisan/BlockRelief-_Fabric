@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2881
+  Victim ID       : V361
+  NID             : e4e9811b1914d66c488aed85155ec40612249cc4959612516e96c7b8325bad98
+  Account Holder  : Rekha Talukder
+  Account Number  : ACC00361
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 750.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3bde90258b94c571a625ed687f4a60810d55559f51e42ebb25403bec82bab766
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

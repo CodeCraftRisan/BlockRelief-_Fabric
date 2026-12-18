@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2352
+  Victim ID       : V2009
+  NID             : e6daf86886927fed0b7e8048d36186bd96dc0b1bf54007e7a3b515a73a2f6cba
+  Account Holder  : Nargis Sheikh
+  Account Number  : ACC02009
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 245.13 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd9de4d0fd8b5356f0a9fe11c247c963b302bf8963279d22d44673025bdcd7c12
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

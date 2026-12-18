@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0725
+  Victim ID       : V317
+  NID             : f80c38ac5151df36bc78ab744ccb12ba423c9adf42637429d3589a9b19de8440
+  Account Holder  : Jalal Biswas
+  Account Number  : ACC00317
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 723.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xaf71f47982f078188b910e5530714502ae228f9cdad4af2a46a1578e0652c5ba
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0848
+  Victim ID       : V449
+  NID             : 1cfde293f2659293e18c5d708d4598e7922d5a8fe7e924f225cee2981debb745
+  Account Holder  : Nazrul Khandaker
+  Account Number  : ACC00449
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 708.26 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x397d6c9d8cfbe7a63e5e75172e5daec7afbcb6140584c638cad036883954b245
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

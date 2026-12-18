@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2442
+  Victim ID       : 342
+  NID             : 4c9f6466a7c934f20a983d92b3db03981f60b03c2bef6c90945871a002350076
+  Account Holder  : Momena Ali
+  Account Number  : ACC00342
+  MFS Linked      : MFS-P00298
+  Mobile          : +88018
+
+  Amount Paid     : 1,652.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3cb4b722e22ccc6b02a61506d4cb3090f709c1d00e229807d4a4a8ab9d145e56
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1645
+  Victim ID       : V1275
+  NID             : 2b932799170299b189f2a59e7ee11c8ad9dd7d06cf0df39d31f2dab15cff402e
+  Account Holder  : Rashida Islam
+  Account Number  : ACC01275
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 451.05 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:40
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x91cf46b55574d7db20d1eae414dd52e6f8b99820123762a5ea5fab2d72ab892f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

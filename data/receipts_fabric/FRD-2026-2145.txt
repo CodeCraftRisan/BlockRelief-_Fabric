@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2145
+  Victim ID       : V1787
+  NID             : 926a52460aa1e6d98c55bfeafbf83af3fc890beef27598034ef3e0a79a9a07c2
+  Account Holder  : Ruble Sarker
+  Account Number  : ACC01787
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 271.21 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0dc4f172f6f6be51f7333037955ee14b118dcf9afa7b9b126b2473e6c0b6b982
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

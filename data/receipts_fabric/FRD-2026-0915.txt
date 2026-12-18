@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0915
+  Victim ID       : V516
+  NID             : 7caaa866f7fc75a2d624d8fa9c7b01a921b94cd090dcc06a64844dbc7511f9a2
+  Account Holder  : Fahim Mondal
+  Account Number  : ACC00516
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 780.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8ff6a6b97222e8c17e68d2bce6cfaa56fe3270fb09146f7bcab839845a02e473
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

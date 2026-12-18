@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0130
+  Victim ID       : V131
+  NID             : 6f9dd9a2f0745e705dc9e21e07b863e54a25498cfb1542822c66598ab6cea533
+  Account Holder  : Mahbub Khan
+  Account Number  : ACC00131
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 501.19 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x22b283160ddaa5d91c35813b21f8af8be02bbf8ed03f36a247beefb4ce88bdfb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

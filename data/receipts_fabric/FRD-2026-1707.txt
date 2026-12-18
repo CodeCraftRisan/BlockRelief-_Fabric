@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1707
+  Victim ID       : V1340
+  NID             : b3384a179fabb120a7692e2b70e68cdf7e113bbe2fc2785f6dcadb600a0e8987
+  Account Holder  : Selina Sarker
+  Account Number  : ACC01340
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 399.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7c9658c3b4f447b782c6768b0bfaa78ddf925f7884ff5eb2af5b70910edcc6d1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0247
+  Victim ID       : V248
+  NID             : 7772e3c4bdaf97a81eef5f1cd3083844330b92d63944e6be384462788c5deefa
+  Account Holder  : Rakib Aktar
+  Account Number  : ACC00248
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,155.12 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:50
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x119cc99abd36eeca0be5cfbdae2283aa89df8443033a43920f5ab5be55541dd7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

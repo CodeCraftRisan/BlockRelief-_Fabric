@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2386
+  Victim ID       : V2043
+  NID             : f8015e5851398f9ddfe6e485977793a3e9fabe264e6d47417a262a1dacc44943
+  Account Holder  : Anwara Gazi
+  Account Number  : ACC02043
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 256.55 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe03737f96e1a086b1651bf424fc6069c7495c7a7ef1e526e54b2dfd928d6bfd6
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

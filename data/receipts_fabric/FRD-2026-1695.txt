@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1695
+  Victim ID       : V1326
+  NID             : ed132504fb0a3594017e911dbc1e8beb8cf398014ebd2462137df258858f8532
+  Account Holder  : Ayesha Molla
+  Account Number  : ACC01326
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 362.06 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:54
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xc816b76f0d973496f22821b779458cb4f521b0d6b6c4f10cc79ab6e31a81f527
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0952
+  Victim ID       : V554
+  NID             : 737dc154d47629c3bd8c89b10f04b74d84e52fddcf53d9112fab0527c567a227
+  Account Holder  : Milon Talukder
+  Account Number  : ACC00554
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 517.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1d2fd10365d44e1d774f1c99522ba69d5a038d7add7073b591f44302467a1ce3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0866
+  Victim ID       : V467
+  NID             : ed0b99349840250d2c190d9ef2e56c1741886e2a56c522268bb977d3a131873a
+  Account Holder  : Hasan Haldar
+  Account Number  : ACC00467
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 493.83 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xdd4dcc566fdcfb77cdc253f3b3c46bbc61b7bdf4b80960d1f4afddf0b6f805a1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0958
+  Victim ID       : V560
+  NID             : 86b6a832564d7dfa76914d34678354dbf281c2f6640af96c46fc28f47f94106a
+  Account Holder  : Rashida Gazi
+  Account Number  : ACC00560
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 616.86 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x33c5ec54f050d2c107d3cfb79e71fa29af8ebd0daa23bae2a80cf977cd86ff5a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

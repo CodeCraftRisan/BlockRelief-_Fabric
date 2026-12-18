@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1516
+  Victim ID       : V1136
+  NID             : 6c979adb0953c8fc7ecfae1b5ff36b05c7b177802a8b2f7736540edb3cc8a5f2
+  Account Holder  : Mizanur Sarker
+  Account Number  : ACC01136
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 371.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe28ae0589e1de377dd7e3cfe2c4aeb28711b990a2407057f418a397c47925a3b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

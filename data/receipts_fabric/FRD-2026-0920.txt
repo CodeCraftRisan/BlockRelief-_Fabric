@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0920
+  Victim ID       : V521
+  NID             : 8706e34744be8c938fbda31105cfe1eab95eff2e02a1adc6adc95152678fd20c
+  Account Holder  : Saiful Mondal
+  Account Number  : ACC00521
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 611.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x80a7e96b1bfdcb5ecef2575913e040fffa7298188e4688def2f1c02453a11069
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

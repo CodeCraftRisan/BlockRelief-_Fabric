@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1441
+  Victim ID       : V1057
+  NID             : 0a9b943f220e8780718d57dbbc7c31866000eb64808a15f9dcac085ad80b15db
+  Account Holder  : Jahangir Alam
+  Account Number  : ACC01057
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 480.99 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4a544bd288f1799ea78a27a7d942406a613efa9b042f4d57df9572dd14fe7ce8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

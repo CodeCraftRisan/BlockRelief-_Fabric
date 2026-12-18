@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1117
+  Victim ID       : V723
+  NID             : 1c878dd8bfda8e1164cc666e6066fe33f7bf689e9fc75d8c802d3b03f26e0e55
+  Account Holder  : Shirin Haldar
+  Account Number  : ACC00723
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 392.41 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:02
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x68541748869ccfc05ed079a46dfaf412cba540b4369ffb199c4d925f02dabd1b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

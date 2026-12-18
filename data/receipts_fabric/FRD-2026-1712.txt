@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1712
+  Victim ID       : V1345
+  NID             : 67c64f3507e68c09e6b0a49629bc492d27501807868f311b016a19252ccb64da
+  Account Holder  : Kamal Talukder
+  Account Number  : ACC01345
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 261.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x14da703d792d307e0d5816a5cfb1c8e8d3a223772245c87771f819e5be67ddc4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

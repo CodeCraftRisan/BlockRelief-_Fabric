@@ -1,0 +1,19 @@
+⚠️  BLOCKRELIEF_ADMIN_PASSWORD not set — using DEFAULT demo password. Set it before any non-local deployment.
+============================================================
+  BlockRelief-Fabric v2 API (Enhanced)
+  http://127.0.0.1:5001
+============================================================
+
+✅ FEATURES:
+  - Multi-region support
+  - Multi-org payment approval
+  - ML fraud detection integration
+  - Ethereum bridge (if configured)
+  - SMS gateway (FREE email-to-SMS)
+  - Multi-channel architecture
+  - Backward compatible with index_fabric.html
+
+============================================================
+
+ * Serving Flask app 'fabric_api_v2'
+ * Debug mode: off

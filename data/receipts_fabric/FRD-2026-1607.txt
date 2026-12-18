@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1607
+  Victim ID       : V1237
+  NID             : e949b8cf46af39d0d31a28198ead24dcdc0200c271aacfeb998b4673dca048fb
+  Account Holder  : Nargis Uddin
+  Account Number  : ACC01237
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 418.18 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf950ec11b8761c4b837f0f9a60ffdb0b50aacbfb9dfbcb80742da809d2a2b5f3
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

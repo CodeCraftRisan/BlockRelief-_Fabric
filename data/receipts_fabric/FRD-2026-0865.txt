@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0865
+  Victim ID       : V466
+  NID             : d91978eb45d31c23724114e2e7d639f841dec7d7d80f63a4f60dc8d1262ab9db
+  Account Holder  : Abdul Biswas
+  Account Number  : ACC00466
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 335.33 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:57
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x7d4ed84f7d014c1adc8e46dc5e7b728744944f869a95bff70ace2e53136642f1
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

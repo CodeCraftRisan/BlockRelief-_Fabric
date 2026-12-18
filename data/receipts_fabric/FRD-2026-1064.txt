@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1064
+  Victim ID       : V669
+  NID             : 9fc87cf75003b363828007858b03c2dac3e587acf79c41d74149ee42e6f737ed
+  Account Holder  : Zahura Talukder
+  Account Number  : ACC00669
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 569.43 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x00038b32c8f9b521ae5102ebb3271118e1057b1cc8ef422403f631b63c693f87
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

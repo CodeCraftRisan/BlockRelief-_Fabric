@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0050
+  Victim ID       : V051
+  NID             : 102ec1a19956acaabda5dadb1644d34aed1b13abddb895e9a5cc6a1cade9ec20
+  Account Holder  : Karim Uddin
+  Account Number  : ACC00051
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,389.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe9b52f4211864125564f41e3a3ef3576de3bc6632be4c25d51da890587858dad
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

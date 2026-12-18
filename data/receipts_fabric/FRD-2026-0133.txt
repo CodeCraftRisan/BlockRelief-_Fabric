@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0133
+  Victim ID       : V134
+  NID             : c222cc78ad320b5754372a9769064cc61b68dc92627f7b76512aaa4aae7a0665
+  Account Holder  : Arif Haldar
+  Account Number  : ACC00134
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,564.77 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3ea30cdb0920e0542febaea71de5e16e66d7faeb15aa76feb9905115549d8dfc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

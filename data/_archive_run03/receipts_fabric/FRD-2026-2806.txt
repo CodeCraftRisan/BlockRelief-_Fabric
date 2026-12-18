@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2806
+  Victim ID       : V286
+  NID             : 6ad3307528065edccf64f69e434786a18f708970990a7eab4062c74b408e4251
+  Account Holder  : Sabbir Salim
+  Account Number  : ACC00286
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,853.83 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x18737eaf6a896f035e8330b27d3b5258d7e79224bec869b7bb140438bd07f197
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

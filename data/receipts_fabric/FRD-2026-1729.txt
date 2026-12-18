@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1729
+  Victim ID       : V1362
+  NID             : 000ad18150d75f379c468053a73e69d57ecda25323427929230e5137598e2526
+  Account Holder  : Milon Mondal
+  Account Number  : ACC01362
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 146.22 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x923eb5bba6984b891742712e4e98f688af013bfeceed062ed7a40ceec1b9fe86
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

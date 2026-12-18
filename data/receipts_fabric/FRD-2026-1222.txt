@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1222
+  Victim ID       : V836
+  NID             : 57702feb9110a939cea83b975179c24529ebf3b10bb3cdae843c7387c45032b8
+  Account Holder  : Shafiq Salim
+  Account Number  : ACC00836
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 644.81 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x58eb398d5978ccdea2fc19927cc821ff67872a9b2f6ef285bb598491ace59096
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

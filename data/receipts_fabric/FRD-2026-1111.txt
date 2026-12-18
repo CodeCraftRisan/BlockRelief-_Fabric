@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1111
+  Victim ID       : V717
+  NID             : 5e4cd448b9925507b13adaa5ea031a55b58497494d4d05a1205a9e84ec268e67
+  Account Holder  : Shahin Gazi
+  Account Number  : ACC00717
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 592.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb6301a68a0d835abf73c748954f76ba0e5d24101eb604ec0a04635a3d37d07e8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

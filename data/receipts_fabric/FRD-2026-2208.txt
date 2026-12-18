@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2208
+  Victim ID       : V1852
+  NID             : cd315c42a6cabbe4e432e835c30019c4549f1ca2d35f3789f02fa40989ffb938
+  Account Holder  : Jubayer Khandaker
+  Account Number  : ACC01852
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 329.67 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0cf7e4fabf57334191f039fdca86487558e4b6dfea7cee781e8b951d26cdc928
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

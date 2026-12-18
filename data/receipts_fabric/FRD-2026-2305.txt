@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2305
+  Victim ID       : V1950
+  NID             : 6cc4fa752c0a46ecbbcd8e86fa640b990929f9b7f63672ea331a597de2955ac4
+  Account Holder  : Parvin Biswas
+  Account Number  : ACC01950
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 157.07 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5b94f333697d5b676c38d0192aa574487362c7008f22beaa38649cf8eacb4d13
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

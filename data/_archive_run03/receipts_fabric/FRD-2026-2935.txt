@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2935
+  Victim ID       : V415
+  NID             : 7cbe996ae91b65504b6a6b50005b0db305ce9e07525f5c566784623ded4b9852
+  Account Holder  : Rokeya Khan
+  Account Number  : ACC00415
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,138.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:06:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x14bbbd6eedc8ea9e1ba922795025d92da96415d8db7c04a277cdbbd66321b7ef
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0908
+  Victim ID       : V509
+  NID             : 56b0aa2c9f59eb5ec35d958b8463f83413c720fe630f5e0a14b0a46453f0c978
+  Account Holder  : Jahangir Haque
+  Account Number  : ACC00509
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 746.92 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x368d7fbea6eb17e25cd91e581c6bdee2c6e75ce24bcaf6dd5992dd16c5cd2385
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

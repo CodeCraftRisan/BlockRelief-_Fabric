@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1230
+  Victim ID       : V844
+  NID             : 341a60e9735b292c54792e59ca9115fc3777ef7a68638f0e84975fd04cd31e9b
+  Account Holder  : Naim Gazi
+  Account Number  : ACC00844
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 347.52 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:40
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x01318fc74a48a94df50a0cb68063ca51f7d8da888382f50ab9e7aad31c057322
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

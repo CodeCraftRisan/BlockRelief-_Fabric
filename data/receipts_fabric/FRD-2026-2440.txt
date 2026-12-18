@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2440
+  Victim ID       : V2097
+  NID             : 4ae839af1f2afacfba58ded476d92314423301791886e5b67b08ce2e1c3ef3b4
+  Account Holder  : Rekha Aktar
+  Account Number  : ACC02097
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 181.30 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:54:00
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x477eeb598e4098be6998509a6799aa905bdd173ff4f8084e1fb9f0c823188037
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1097
+  Victim ID       : V703
+  NID             : af46a8c2309806c9feb23cff11bd26c6f99500dc0b4156dda33643f5cc105641
+  Account Holder  : Rasel Khandaker
+  Account Number  : ACC00703
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 409.58 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x436586e7247ca18399ea0921edca0869881878650928d04df677ca60e2c015bc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

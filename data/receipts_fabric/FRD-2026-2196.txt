@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2196
+  Victim ID       : V1840
+  NID             : 0d9a5dd7c64299f7f47e9606424a382d2c4c4ed2a8e20a91c794b340d8c3ca2b
+  Account Holder  : Imran Bhuiyan
+  Account Number  : ACC01840
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 264.91 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:43
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x125b45d99678e28756179bb060876d56757b219a46cfa153c8532b459de984dd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

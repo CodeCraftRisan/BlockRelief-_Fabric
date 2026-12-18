@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0031
+  Victim ID       : V032
+  NID             : d58a7a3c73b0378c8d8b1cd46e366300b0afc5ef04cd2232a454f35372d930de
+  Account Holder  : Anwara Kabir
+  Account Number  : ACC00032
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,569.05 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x459714d89e4732c8a8c62212ba1e77f2c07a87aa3e4d6609686ed31447ff6f9a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

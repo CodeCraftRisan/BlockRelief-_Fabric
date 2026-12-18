@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0112
+  Victim ID       : V113
+  NID             : 953434e4054c27e86252b63fe28f685cc6fdbba61af189fe80cf83e8f3b0d75b
+  Account Holder  : Shirin Khandaker
+  Account Number  : ACC00113
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,132.96 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:22
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x24b2aadf3f01194fe110c57c28a434cde2cfad0bfd6fc6fe29ca307606515e34
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

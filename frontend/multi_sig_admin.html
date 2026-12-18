@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlockRelief — Multi-Org Payment Approval | Hyperledger Fabric</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Monsoon Ledger shell — identical to index_fabric.html ===== */
+  :root {
+    --ink:#0c2226; --ink-2:#122f34; --ink-3:#173a40;
+    --line:#28494c; --line-soft:#1c3a3e;
+    --paper:#eef1e6; --muted:#9bb2ac; --faint:#5f7d78;
+    --gold:#caa04a; --gold-soft:rgba(202,160,74,.14);
+    --river:#3f9c93; --river-soft:rgba(63,156,147,.14);
+    --rust:#b1573c; --rust-soft:rgba(177,87,60,.16);
+    --verified:#5da77c; --verified-soft:rgba(93,167,124,.14);
+    --indigo:#7683b0;
+    --font-display:'Noto Serif Bengali','Fraunces',Georgia,serif;
+    --font-body:'Hind Siliguri','Inter',system-ui,sans-serif;
+    --font-mono:'JetBrains Mono','Noto Sans Mono',monospace;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family:var(--font-body); background:var(--ink); color:var(--paper);
+    min-height:100vh; line-height:1.65; font-size:15px;
+    background-image:
+      radial-gradient(circle at 12% -8%, rgba(63,156,147,.10), transparent 40%),
+      radial-gradient(circle at 92% 6%, rgba(202,160,74,.08), transparent 38%),
+      linear-gradient(180deg, var(--ink) 0%, #0a1c1f 100%);
+    position:relative;
+  }
+  body::before {
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  }
+  ::selection { background:var(--gold-soft); color:var(--paper); }
+  h1,h2,h3,h4 { font-family:var(--font-display); font-weight:700; letter-spacing:.1px; }
+  ::-webkit-scrollbar{width:10px;height:10px;} ::-webkit-scrollbar-track{background:var(--ink-2);}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;}
+  a, button { font-family:inherit; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+
+  .lg-topbar { background:rgba(12,34,38,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);
+    padding:14px 28px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; gap:16px; }
+  .lg-brand { display:flex; align-items:center; gap:11px; text-decoration:none; color:inherit; }
+  .lg-seal-mark { width:34px; height:34px; border-radius:50%; border:1.5px solid var(--gold); display:flex; align-items:center;
+    justify-content:center; flex-shrink:0; background:radial-gradient(circle at 35% 30%, rgba(202,160,74,.18), transparent 70%); }
+  .lg-brand-name { font-family:var(--font-display); font-weight:800; font-size:18.5px; letter-spacing:.2px; line-height:1.1; }
+  .lg-brand-name .dot { color:var(--gold); }
+  .lg-brand-tag { font-family:var(--font-mono); font-size:9.5px; color:var(--muted); letter-spacing:1.6px; text-transform:uppercase; margin-top:2px; }
+  .lg-nav { display:flex; gap:2px; align-items:center; }
+  .lg-tab { background:transparent; border:none; border-bottom:2px solid transparent; color:var(--muted); padding:9px 15px 12px;
+    cursor:pointer; font-weight:600; font-size:13.5px; font-family:var(--font-body); transition:color .18s, border-color .18s;
+    text-decoration:none; display:inline-block; }
+  .lg-tab:hover { color:var(--paper); }
+  .lg-tab.active { color:var(--gold); border-bottom-color:var(--gold); }
+  .lg-container { max-width:1220px; margin:0 auto; padding:26px 24px 10px; position:relative; z-index:1; }
+  .lg-footer { text-align:center; color:var(--faint); font-size:11.5px; padding:34px 0 24px; border-top:1px solid var(--line);
+    margin-top:46px; font-family:var(--font-mono); letter-spacing:.3px; }
+
+  .lg-section { margin:22px 0; }
+  .lg-section-title { font-size:17px; margin-bottom:5px; }
+  .lg-rule { height:1px; background:linear-gradient(90deg, var(--line), transparent); margin:6px 0 18px; }
+
+  .lg-stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:13px; }
+  .lg-stat { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:16px 17px; }
+  .lg-stat .label { color:var(--faint); font-size:10.5px; text-transform:uppercase; letter-spacing:.7px; font-family:var(--font-mono); }
+  .lg-stat .value { font-size:21px; font-weight:700; margin-top:7px; color:var(--river); font-family:var(--font-mono); }
+  .lg-stat .value.gold{color:var(--gold);} .lg-stat .value.verified{color:var(--verified);} .lg-stat .value.rust{color:var(--rust);} .lg-stat .value.indigo{color:var(--indigo);}
+  .lg-card { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .lg-card h3 { font-size:14.5px; margin-bottom:14px; color:var(--gold); font-family:var(--font-display); display:flex; align-items:center; gap:8px; }
+
+  .lg-btn { border:none; padding:11px 22px; border-radius:8px; cursor:pointer; font-weight:700; font-size:13.5px;
+    font-family:var(--font-body); transition:transform .15s, box-shadow .15s, background .15s; display:inline-flex; align-items:center; gap:8px; }
+  .lg-btn.primary { background:var(--gold); color:#1c1204; box-shadow:0 4px 18px rgba(202,160,74,.22); }
+  .lg-btn.primary:hover { transform:translateY(-1px); }
+  .lg-btn.river { background:var(--river); color:#062522; box-shadow:0 4px 18px rgba(63,156,147,.22); }
+  .lg-btn.approve { background:var(--verified); color:#07130d; box-shadow:0 4px 18px rgba(93,167,124,.2); }
+  .lg-btn.approve:hover { transform:translateY(-1px); }
+  .lg-btn.reject { background:transparent; border:1px solid var(--rust); color:var(--rust); }
+  .lg-btn.reject:hover { background:var(--rust-soft); }
+  .lg-btn.ghost { background:transparent; border:1px solid var(--line); color:var(--paper); }
+  .lg-btn.ghost:hover { border-color:var(--gold); color:var(--gold); }
+  .lg-btn:disabled { opacity:.45; cursor:not-allowed; transform:none !important; box-shadow:none !important; }
+  .lg-badge-chain { display:inline-flex; align-items:center; gap:7px; background:var(--verified-soft); color:var(--verified);
+    border:1px solid rgba(93,167,124,.35); padding:5px 13px; border-radius:20px; font-size:11px; font-weight:700; font-family:var(--font-mono); }
+  .lg-badge-chain .dotlive { width:6px; height:6px; border-radius:50%; background:var(--verified); animation:lgpulse 1.8s infinite; }
+  @keyframes lgpulse { 0%,100%{opacity:1;} 50%{opacity:.25;} }
+
+  .lg-row { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--line-soft); font-size:13px; }
+  .lg-row .k { color:var(--faint); }
+  .lg-form-row { margin-bottom:18px; }
+  label { display:block; color:var(--faint); font-size:11.5px; margin-bottom:7px; font-weight:600; font-family:var(--font-mono);
+    text-transform:uppercase; letter-spacing:.4px; }
+  input, select { background:var(--ink-3); border:1px solid var(--line); color:var(--paper); padding:10px 12px;
+    width:100%; font-size:14px; font-family:var(--font-body); border-radius:6px; }
+  input:focus, select:focus { outline:none; border-color:var(--gold); }
+  select option { background:var(--ink-2); }
+  .lg-msg { font-size:12.5px; margin-top:10px; padding:8px 12px; border-radius:6px; }
+  .lg-msg.err { color:var(--rust); background:var(--rust-soft); }
+  .lg-msg.ok { color:var(--verified); background:var(--verified-soft); }
+  .muted { color:var(--muted); }
+  .mono { font-family:var(--font-mono); font-size:11px; color:var(--muted); }
+
+  /* proposal cards */
+  .proposal-card { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:14px;
+    transition:border-color .2s; }
+  .proposal-card:hover { border-color:var(--gold); }
+  .proposal-card .head { display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; }
+  .proposal-card .meta { color:var(--muted); font-size:13px; margin:4px 0 10px; }
+  .proposal-card .meta strong { color:var(--paper); }
+  .lg-pill { padding:2px 10px; border-radius:12px; font-size:10.5px; font-weight:700; font-family:var(--font-mono); }
+  .lg-pill.yes { background:var(--verified-soft); color:var(--verified); }
+  .lg-pill.no { background:var(--rust-soft); color:var(--rust); }
+  .lg-pill.warn { background:rgba(245,180,80,.18); color:#f5b450; }
+  .lg-pill.info { background:rgba(118,131,176,.18); color:var(--indigo); }
+  .lg-pill.gold { background:var(--gold-soft); color:var(--gold); }
+
+  .org-approval { display:inline-flex; align-items:center; gap:6px; padding:3px 12px; border-radius:999px; font-size:11.5px;
+    margin-right:8px; margin-bottom:6px; font-family:var(--font-mono); font-weight:700; border:1px solid; }
+  .org-approved { background:var(--verified-soft); color:var(--verified); border-color:rgba(93,167,124,.4); }
+  .org-pending { background:rgba(245,180,80,.12); color:#f5b450; border-color:rgba(245,180,80,.35); }
+  .org-rejected { background:var(--rust-soft); color:var(--rust); border-color:rgba(177,87,60,.4); }
+  .org-actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+
+  /* login card */
+  .lg-login-card { background:var(--ink-2); border:1px solid var(--line); border-radius:12px; padding:28px; max-width:420px;
+    margin:48px auto; position:relative; }
+  .lg-login-card::before { content:""; position:absolute; top:0; left:20px; width:46px; height:6px; background:var(--gold);
+    border-radius:0 0 4px 4px; }
+  .lg-login-card h3 { font-size:17px; margin-bottom:18px; color:var(--paper); text-align:center; }
+
+  @media(max-width:900px){
+    .lg-nav{ display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="lg-topbar">
+  <a class="lg-brand" href="/">
+    <div class="lg-seal-mark" style="color:var(--gold)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M9 15L15 9"/></svg>
+    </div>
+    <div>
+      <div class="lg-brand-name">BlockRelief<span class="dot">.</span></div>
+      <div class="lg-brand-tag">HYPERLEDGER FABRIC LEDGER</div>
+    </div>
+  </a>
+  <div class="lg-nav">
+    <a class="lg-tab" href="/">হোম</a>
+    <a class="lg-tab" href="dashboard_v2.html">Region Dashboard</a>
+    <a class="lg-tab active" href="multi_sig_admin.html">Multi-Sig Admin</a>
+    <a class="lg-tab" href="explorer.html">Public Explorer</a>
+  </div>
+  <span class="lg-badge-chain"><span class="dotlive"></span>LIVE</span>
+</div>
+
+<!-- Login Screen -->
+<div id="login-screen">
+  <div class="lg-login-card">
+    <h3>🔐 Multi-Org Admin Login</h3>
+    <div class="lg-form-row">
+      <label>Organization / সংস্থা</label>
+      <select id="login-org">
+        <option value="Org1">Org1 — Government / সরকার</option>
+        <option value="Org2">Org2 — NGO / এনজিও</option>
+        <option value="Org3">Org3 — Bank / ব্যাংক</option>
+      </select>
+    </div>
+    <div class="lg-form-row">
+      <label>Username</label>
+      <input type="text" id="login-username" placeholder="admin">
+    </div>
+    <div class="lg-form-row">
+      <label>Password</label>
+      <input type="password" id="login-password" placeholder="••••••••">
+    </div>
+    <button class="lg-btn primary" style="width:100%;justify-content:center;" onclick="login()">Login</button>
+    <div id="login-error" class="lg-msg err" style="display:none;"></div>
+  </div>
+</div>
+
+<!-- Admin Dashboard -->
+<div id="admin-screen" style="display:none;">
+  <div class="lg-container">
+    <!-- Page header -->
+    <div class="lg-section" style="margin-top:6px;">
+      <h1 style="font-size:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+        <span style="display:flex;align-items:center;gap:9px;">
+          <span style="color:var(--gold)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 3.5v5.5c0 5.5-3.4 9-8 11-4.6-2-8-5.5-8-11V5.5L12 2z"/></svg>
+          </span>
+          Multi-Org Payment Approval
+        </span>
+        <button class="lg-btn ghost" onclick="logout()" style="padding:8px 16px;font-size:12.5px;">Logout</button>
+      </h1>
+      <div class="lg-section-sub">৩-সংস্থা অনুমোদন ব্যবস্থা (2-of-3) | Logged in as: <span class="mono" id="current-org" style="color:var(--gold);">—</span></div>
+      <div class="lg-rule"></div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="lg-stat-grid" style="margin-bottom:20px;">
+      <div class="lg-stat"><div class="label">Pending Proposals</div><div class="value gold" id="stat-pending">—</div></div>
+      <div class="lg-stat"><div class="label">Approved</div><div class="value verified" id="stat-approved">—</div></div>
+      <div class="lg-stat"><div class="label">Rejected</div><div class="value rust" id="stat-rejected">—</div></div>
+      <div class="lg-stat"><div class="label">Executed</div><div class="value indigo" id="stat-executed">—</div></div>
+      <div class="lg-stat"><div class="label">FLAGGED Holds</div><div class="value rust" id="stat-flagged">—</div></div>
+    </div>
+
+    <!-- ML Fraud Review Queue -->
+    <div class="lg-card" style="border-color:var(--rust);">
+      <h3>🚩 ML Fraud Review Queue</h3>
+      <div class="lg-section-sub">FLAGGED beneficiaries cannot enter the payment flow until an admin reviews them. Approving requires a written note (stored on-chain).</div>
+      <div id="flagged-container">
+        <div class="muted" style="text-align:center;padding:18px;">Loading flagged victims...</div>
+      </div>
+      <div id="review-result" class="lg-msg" style="display:none;"></div>
+    </div>
+
+    <!-- Create New Proposal -->
+    <div class="lg-card">
+      <h3>➕ Create New Payment Proposal</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end;">
+        <div class="lg-form-row" style="margin-bottom:0;">
+          <label>Victim ID</label>
+          <input type="text" id="new-victim-id" placeholder="e.g., V001">
+        </div>
+        <div class="lg-form-row" style="margin-bottom:0;">
+          <label>Amount (BDT)</label>
+          <input type="number" id="new-amount" placeholder="e.g., 3500">
+        </div>
+        <button class="lg-btn primary" onclick="createProposal()">Create Proposal</button>
+      </div>
+      <div id="create-result" class="lg-msg" style="display:none;"></div>
+    </div>
+
+    <!-- Proposals List -->
+    <div class="lg-section">
+      <div class="lg-section-title">📋 Payment Proposals <span class="muted" style="font-size:12px;">(full audit trail — all states)</span></div>
+      <div class="lg-rule"></div>
+      <div id="proposals-container">
+        <div class="empty muted" style="text-align:center;padding:30px;">Loading proposals...</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lg-footer">BlockRelief — বাংলাদেশের জন্য হাইপারলেজার ফ্যাব্রিক ভিত্তিক বন্যা ত্রাণ বিতরণ</div>
+</div>
+
+<script>
+const API = "http://127.0.0.1:5001";
+let authToken = null;
+let currentOrg = null;      // display label, e.g. 'Org1'
+let currentOrgNum = 1;      // FIX: numeric org for the API — the old code sent
+                            // the string 'Org1' and the backend did int('Org1')
+                            // → ValueError → 500 on EVERY proposal action.
+
+async function login() {
+    const username = document.getElementById('login-username').value;
+    const password = document.getElementById('login-password').value;
+    const org = document.getElementById('login-org').value;
+
+    try {
+        const result = await (await fetch(`${API}/api/login`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ username, password })
+        })).json();
+
+        if (result.success) {
+            authToken = result.token;
+            currentOrg = org;
+            currentOrgNum = parseInt(String(org).replace(/[^0-9]/g, ''), 10) || 1;
+            document.getElementById('current-org').textContent = org;
+            document.getElementById('login-screen').style.display = 'none';
+            document.getElementById('admin-screen').style.display = 'block';
+            loadProposals();
+            loadFlagged();
+        } else {
+            showError('login-error', result.error || 'Login failed');
+        }
+    } catch (err) {
+        showError('login-error', 'Connection failed: ' + err.message);
+    }
+}
+
+function logout() {
+    authToken = null;
+    currentOrg = null;
+    document.getElementById('login-screen').style.display = 'block';
+    document.getElementById('admin-screen').style.display = 'none';
+}
+
+// FIX: admin tokens expire after 1h. When any admin API returns 401, drop the
+// user back to the login screen instead of showing raw errors forever.
+function sessionExpired(result) {
+    if (result && result.error && /admin authentication required/i.test(result.error)) {
+        logout();
+        showError('login-error', 'Session expired — please log in again');
+        return true;
+    }
+    return false;
+}
+
+async function createProposal() {
+    const victimId = document.getElementById('new-victim-id').value.trim();
+    const amount = parseFloat(document.getElementById('new-amount').value);
+
+    if (!victimId || !amount || amount <= 0) {
+        showError('create-result', 'Please enter valid victim ID and amount', 'err');
+        return;
+    }
+
+    try {
+        const result = await (await fetch(`${API}/api/proposals`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${authToken}`
+            },
+            body: JSON.stringify({
+                victim_id: victimId,
+                amount_bdt: amount,
+                org: currentOrgNum
+            })
+        })).json();
+
+        if (result.success) {
+            showError('create-result', '✓ Proposal created successfully!', 'ok');
+            document.getElementById('new-victim-id').value = '';
+            document.getElementById('new-amount').value = '';
+            setTimeout(loadProposals, 1000);
+        } else {
+            showError('create-result', result.error || 'Failed to create proposal', 'err');
+        }
+    } catch (err) {
+        showError('create-result', 'Error: ' + err.message, 'err');
+    }
+}
+
+async function loadProposals() {
+    try {
+        const proposals = await (await fetch(`${API}/api/proposals/all`, {
+            headers: { 'Authorization': `Bearer ${authToken}` }
+        })).json();
+
+        if (proposals.error) {
+            if (sessionExpired(proposals)) return;
+            document.getElementById('proposals-container').innerHTML =
+                `<div class="lg-msg err">Error: ${proposals.error}</div>`;
+            return;
+        }
+
+        // Update statistics
+        document.getElementById('stat-pending').textContent =
+            proposals.filter(p => p.status === 'PENDING').length;
+        document.getElementById('stat-approved').textContent =
+            proposals.filter(p => p.status === 'APPROVED').length;
+        document.getElementById('stat-rejected').textContent =
+            proposals.filter(p => p.status === 'REJECTED').length;
+        document.getElementById('stat-executed').textContent =
+            proposals.filter(p => p.status === 'EXECUTED').length;
+
+        if (proposals.length === 0) {
+            document.getElementById('proposals-container').innerHTML =
+                '<div class="muted" style="text-align:center;padding:30px;">No proposals yet</div>';
+            return;
+        }
+
+        document.getElementById('proposals-container').innerHTML =
+            proposals.map(p => renderProposal(p)).join('');
+    } catch (err) {
+        document.getElementById('proposals-container').innerHTML =
+            `<div class="lg-msg err">Failed to load proposals: ${err.message}</div>`;
+    }
+}
+
+function renderProposal(p) {
+    const statusClass = {
+        'PENDING': 'warn',
+        'APPROVED': 'yes',
+        'REJECTED': 'no',
+        'EXECUTED': 'info'
+    }[p.status] || 'warn';
+
+    // Org approval badges
+    const orgs = ['Org1MSP', 'Org2MSP', 'Org3MSP'];
+    const orgBadges = orgs.map(org => {
+        const approved = p.approvals && p.approvals[org];
+        const orgClass = approved ? 'org-approved' : 'org-pending';
+        const icon = approved ? '✓' : '○';
+        const orgName = org.replace('MSP', '');
+        return `<span class="org-approval ${orgClass}">${icon} ${orgName}</span>`;
+    }).join('');
+
+    // Action buttons
+    let actions = '';
+    if (p.status === 'PENDING') {
+        const myOrg = currentOrg + 'MSP';
+        const alreadyApproved = p.approvals && p.approvals[myOrg];
+
+        if (!alreadyApproved) {
+            actions = `
+                <button class="lg-btn approve" onclick="approveProposal('${p.proposalID}')">✓ Approve</button>
+                <button class="lg-btn reject" onclick="rejectProposal('${p.proposalID}')">✗ Reject</button>`;
+        } else {
+            actions = '<span class="lg-pill yes">✓ You already approved this</span>';
+        }
+    } else if (p.status === 'APPROVED') {
+        actions = `<button class="lg-btn primary" onclick="executeProposal('${p.proposalID}')">⚡ Execute Payment</button>`;
+    } else if (p.status === 'REJECTED') {
+        actions = `<span class="lg-pill no">Rejected: ${p.rejectionReason || 'No reason'}</span>`;
+    } else if (p.status === 'EXECUTED') {
+        actions = '<span class="lg-pill yes">✓ Payment Executed</span>';
+    }
+
+    return `
+        <div class="proposal-card">
+            <div class="head">
+                <div>
+                    <h3 style="margin-bottom:2px;font-size:15px;">${p.proposalID}</h3>
+                    <div class="meta">
+                        Victim: <strong class="mono">${p.victimID}</strong> ·
+                        Region: <strong class="mono">${p.regionID || '—'}</strong> ·
+                        Amount: <strong class="mono" style="color:var(--gold);">৳${Number(p.amountBDT || 0).toLocaleString('en-IN')}</strong>
+                    </div>
+                    <div>${orgBadges}</div>
+                    <div style="margin-top:8px;"><span class="lg-pill ${statusClass}">${p.status}</span></div>
+                </div>
+                <div class="org-actions">${actions}</div>
+            </div>
+        </div>`;
+}
+
+async function approveProposal(proposalId) {
+    if (!confirm('Are you sure you want to approve this payment?')) return;
+
+    try {
+        const result = await (await fetch(`${API}/api/proposals/${proposalId}/approve`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${authToken}`
+            },
+            body: JSON.stringify({ org: currentOrgNum })
+        })).json();
+
+        if (sessionExpired(result)) return;
+
+        if (result.success) {
+            alert('✓ Proposal approved successfully!');
+            loadProposals();
+        } else {
+            alert('Error: ' + (result.error || 'Approval failed'));
+        }
+    } catch (err) {
+        alert('Error: ' + err.message);
+    }
+}
+
+async function rejectProposal(proposalId) {
+    const reason = prompt('Enter rejection reason:');
+    if (!reason) return;
+
+    try {
+        const result = await (await fetch(`${API}/api/proposals/${proposalId}/reject`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${authToken}`
+            },
+            body: JSON.stringify({ reason, org: currentOrgNum })
+        })).json();
+
+        if (sessionExpired(result)) return;
+
+        if (result.success) {
+            alert('✓ Proposal rejected');
+            loadProposals();
+        } else {
+            alert('Error: ' + (result.error || 'Rejection failed'));
+        }
+    } catch (err) {
+        alert('Error: ' + err.message);
+    }
+}
+
+async function executeProposal(proposalId) {
+    const receiptHash = prompt('Enter payment receipt hash:');
+    if (!receiptHash) return;
+
+    try {
+        const result = await (await fetch(`${API}/api/proposals/${proposalId}/execute`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${authToken}`
+            },
+            body: JSON.stringify({ receipt_hash: receiptHash, org: currentOrgNum })
+        })).json();
+
+        if (sessionExpired(result)) return;
+
+        if (result.success) {
+            alert('✓ Payment executed successfully!');
+            loadProposals();
+        } else {
+            alert('Error: ' + (result.error || 'Execution failed'));
+        }
+    } catch (err) {
+        alert('Error: ' + err.message);
+    }
+}
+
+// ---------------- ML fraud review queue ----------------
+async function loadFlagged() {
+    try {
+        const flagged = await (await fetch(`${API}/api/victims/flagged`, {
+            headers: { 'Authorization': `Bearer ${authToken}` }
+        })).json();
+
+        const el = document.getElementById('flagged-container');
+        const stat = document.getElementById('stat-flagged');
+        if (!Array.isArray(flagged)) {
+            sessionExpired(flagged);
+            el.innerHTML = `<div class="lg-msg err">Failed to load flagged victims</div>`;
+            stat.textContent = '—';
+            return;
+        }
+        stat.textContent = flagged.length;
+
+        if (flagged.length === 0) {
+            el.innerHTML = '<div class="lg-pill yes">✓ No FLAGGED victims awaiting review</div>';
+            return;
+        }
+
+        el.innerHTML = flagged.map(v => `
+            <div class="proposal-card" style="border-left:3px solid var(--rust);">
+                <div class="head">
+                    <div>
+                        <div class="meta" style="margin-bottom:4px;">
+                            <strong class="mono">${v.victimID}</strong> · ${v.name || '—'} ·
+                            Region: <strong class="mono">${v.regionID || '—'}</strong> ·
+                            Allocation: <strong class="mono" style="color:var(--gold);">৳${Number(v.allocatedAmountBDT || 0).toLocaleString('en-IN')}</strong>
+                        </div>
+                        <span class="lg-pill no">FLAGGED — payment blocked until review</span>
+                    </div>
+                    <div class="org-actions">
+                        <button class="lg-btn approve" onclick="reviewVictim('${v.victimID}', true)">✓ Approve to Pay</button>
+                        <button class="lg-btn ghost" onclick="reviewVictim('${v.victimID}', false)">✗ Hold</button>
+                    </div>
+                </div>
+            </div>`).join('');
+    } catch (err) {
+        document.getElementById('flagged-container').innerHTML =
+            `<div class="lg-msg err">Failed to load: ${err.message}</div>`;
+    }
+}
+
+async function reviewVictim(victimId, approve) {
+    let note = '';
+    if (approve) {
+        note = prompt('Review note (REQUIRED to approve — stored on-chain):');
+        if (!note || !note.trim()) { alert('A review note is required to approve a flagged victim.'); return; }
+    } else {
+        note = prompt('Hold note (optional):') || '';
+    }
+    try {
+        const result = await (await fetch(`${API}/api/victims/${victimId}/review`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${authToken}`
+            },
+            body: JSON.stringify({ approve, note })
+        })).json();
+
+        if (result.success) {
+            showError('review-result', '✓ ' + result.message, 'ok');
+            loadFlagged();
+        } else {
+            showError('review-result', result.error || 'Review failed', 'err');
+        }
+    } catch (err) {
+        showError('review-result', 'Error: ' + err.message, 'err');
+    }
+}
+
+function showError(elementId, message, type = 'err') {
+    const el = document.getElementById(elementId);
+    el.className = `lg-msg ${type}`;
+    el.textContent = message;
+    el.style.display = 'block';
+    setTimeout(() => { el.style.display = 'none'; }, 5000);
+}
+
+// Auto-refresh proposals + flagged queue every 30 seconds
+setInterval(() => {
+    if (authToken) {
+        loadProposals();
+        loadFlagged();
+    }
+}, 30000);
+</script>
+</body>
+</html>

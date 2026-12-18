@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1261
+  Victim ID       : V875
+  NID             : 87d66acc1ce4ba709a8c02c79950bdd6bcc28f0eed787b3199081379e4c2f480
+  Account Holder  : Parvin Chowdhury
+  Account Number  : ACC00875
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 497.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0777864901e37903ad7f359b3329cb4d4468dc534cdd34dc5476a20e73bdf617
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

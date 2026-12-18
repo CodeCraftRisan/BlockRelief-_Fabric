@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1061
+  Victim ID       : V666
+  NID             : 038cdf38ff47874f92942ec1405512dbba1c1c3d3d614aa7f4c895a06bd2d53a
+  Account Holder  : Hasina Das
+  Account Number  : ACC00666
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 536.51 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd1bbbb527f35b1d5775e8c97ba0050a432ce9b2b30ab03e662cdcac4b0dec4e7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

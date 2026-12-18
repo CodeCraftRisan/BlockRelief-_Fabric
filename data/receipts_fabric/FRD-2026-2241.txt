@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2241
+  Victim ID       : V1885
+  NID             : ff96a638aa40f256f3eccb4db50440a2d42728521a8df9b0a35a63df02558bf4
+  Account Holder  : Nazrul Chowdhury
+  Account Number  : ACC01885
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 252.63 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:58
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf691c7ff593cc4955dbce049efba78f68ca6e95669a4131a695c97ab824605e2
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

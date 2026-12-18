@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0339
+  Victim ID       : V340
+  NID             : 97dacd63442fded8953001b9f3b15f802d15056843a985b4d856a41abb9244b1
+  Account Holder  : Parvin Molla
+  Account Number  : ACC00340
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 969.68 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x03fa8955ece635b2e96f20b1c21440f011c1cd6a332dd967a21a8e28fecbe0eb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0316
+  Victim ID       : V317
+  NID             : f80c38ac5151df36bc78ab744ccb12ba423c9adf42637429d3589a9b19de8440
+  Account Holder  : Khadija Mondal
+  Account Number  : ACC00317
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,257.92 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xecfb0e301ad10f5f6565d391348e8b50ee0a562b77ced452ecd4ed7aa1e2629c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

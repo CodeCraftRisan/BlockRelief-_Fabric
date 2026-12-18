@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1884
+  Victim ID       : V1519
+  NID             : 515e1b158e48c99e440405001aa263b33b31715464f132f338a8f7c6334bfbe9
+  Account Holder  : Saleha Sarker
+  Account Number  : ACC01519
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 144.65 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa2848707a28878ef665ca8304eaa630df34cf8d75e5c2374404f6e206b027d5b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

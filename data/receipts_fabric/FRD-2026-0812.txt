@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0812
+  Victim ID       : V413
+  NID             : 7b7e160c6964a7a09102cc925dd1ce0f18415715af2c02d52eb8c4b563e762fb
+  Account Holder  : Ruble Ahmed
+  Account Number  : ACC00413
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 886.12 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xeeeceb79d7794a5c059c22299707738b78fc061ecf624cfc5afe085ef7dc9a7f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

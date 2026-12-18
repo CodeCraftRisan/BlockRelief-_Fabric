@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2317
+  Victim ID       : V1964
+  NID             : d5f49ecbd5a18777ee5f2c736ac4c85c3d7c8177d4634b03d40abe593effb510
+  Account Holder  : Shahin Khan
+  Account Number  : ACC01964
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 106.52 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb8ecd8d687c4b5e627a1e2552e9c720ab969ab1c5ce735301d79a40671bf5393
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2316
+  Victim ID       : V1963
+  NID             : 7e5fcfa7cfc2ac92a46cdf611f67a88b14d0199b0afe4aa9902c95bac885524d
+  Account Holder  : Sabina Bhuiyan
+  Account Number  : ACC01963
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 241.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4df3d23dcb37669299d64162da7842b73bff9b0e7964b30a0987a4675c650435
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

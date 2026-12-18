@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2289
+  Victim ID       : 189
+  NID             : 5e20f709f9a5c2a13236579a77ed65c5085fb39bf4af8798ed99ae716e613e5f
+  Account Holder  : Fatema Ahmed
+  Account Number  : ACC00189
+  MFS Linked      : MFS-P00247
+  Mobile          : +88017
+
+  Amount Paid     : 2,200.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:51:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x930e1e63c2474ef7584d1a2f10b6eb0a533ce768300ab2b0754d7a0dd76d83dc
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

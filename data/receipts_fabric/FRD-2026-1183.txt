@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1183
+  Victim ID       : V793
+  NID             : 24ebd7d484561361b838d974f10c4cecceb802e95ca7d2a03b17108cabdee992
+  Account Holder  : Runa Talukder
+  Account Number  : ACC00793
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 574.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:20
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x3833fef6d69ea47d1619f2bb8faa7d49e9baa475ae9a59b30bb131a647ee9cd5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1964
+  Victim ID       : V1606
+  NID             : 4bc8217ac06097aa6770a071eccda05d8497199c521dcf657dfe6719c9e517c8
+  Account Holder  : Naim Salim
+  Account Number  : ACC01606
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 259.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:25
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf3c626187d62c72537ea3c66ebb24849a05a024b0cb5b5daaa7f1ba577763338
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

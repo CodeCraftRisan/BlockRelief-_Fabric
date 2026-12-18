@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1788
+  Victim ID       : V1421
+  NID             : d9e188d09cd536e093dae97a3b12aca2b6299ac8ab6054fdaf2a2a1c43ad55fe
+  Account Holder  : Tanvir Kabir
+  Account Number  : ACC01421
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 394.65 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd3e36734ee294b96e720634097f5fa6751f71097cefba65de89b83278a3658c8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

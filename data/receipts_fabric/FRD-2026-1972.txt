@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1972
+  Victim ID       : V1614
+  NID             : 60443d6b601b234ea9ad49ac192c375ae8d2136faec47ac2e3146651eed7da55
+  Account Holder  : Imran Uddin
+  Account Number  : ACC01614
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 139.32 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd010e3b470494ad2acbc4f0d6ce5965c3d2a8867380de14bcafe0a257d935a27
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

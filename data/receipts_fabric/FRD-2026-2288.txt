@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2288
+  Victim ID       : V1933
+  NID             : 15a3104c4d2ec7594ebde5371fd3089c45e04bc74081861fc93f5ca179d4467f
+  Account Holder  : Mariam Biswas
+  Account Number  : ACC01933
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 269.59 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb65490dc26f19d61d3cb1948a2fa2bada3b2a25103476cbc54d5bfe07ece988e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

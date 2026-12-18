@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2277
+  Victim ID       : V1921
+  NID             : 1a94d03eccc78bcf68dffd2cefaeffcf225ab87c6f2cc9d4728b99e823e25b7d
+  Account Holder  : Kamal Haque
+  Account Number  : ACC01921
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 298.53 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x88fe256f2fd9c64d7ab650cb19c96c937ea9c0687137e898e48b3b86118567d8
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

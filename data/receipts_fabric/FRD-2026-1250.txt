@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1250
+  Victim ID       : V864
+  NID             : 8b2d2e1587196de715c189e332e21cb36e7fcf2d8211ffe9d533313f1fc55997
+  Account Holder  : Nazrul Mondal
+  Account Number  : ACC00864
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 455.37 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:45
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xa006c8f7bafc59860402179903a02300eb31519472591825b59d97ae552fbb95
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

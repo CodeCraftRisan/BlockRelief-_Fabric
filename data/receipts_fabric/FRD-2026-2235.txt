@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2235
+  Victim ID       : V1879
+  NID             : 7affab32c6eced555428fee03e1b2a05c6db95fe67e87ca436875038d6128963
+  Account Holder  : Asif Khandaker
+  Account Number  : ACC01879
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 299.12 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:56
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5137c5e13e7aa6e42924ee66f76769bdb18e3472fc44726fe913a7742c679a33
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

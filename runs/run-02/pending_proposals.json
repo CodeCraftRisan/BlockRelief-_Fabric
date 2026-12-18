@@ -1,0 +1,17 @@
+[
+  {
+    "proposalID": "PAY-V003-1789017531",
+    "victimID": "V003",
+    "regionID": "SYLHET",
+    "amountBDT": 1500,
+    "approvals": {
+      "Org1MSP": true
+    },
+    "approvalCount": 1,
+    "status": "PENDING",
+    "proposedAt": "2026-09-10T05:18:51Z",
+    "proposedBy": "eDUwOTo6Q049QWRtaW5Ab3JnMS5leGFtcGxlLmNvbSxPVT1hZG1pbixMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVTOjpDTj1jYS5vcmcxLmV4YW1wbGUuY29tLE89b3JnMS5leGFtcGxlLmNvbSxMPVNhbiBGcmFuY2lzY28sU1Q9Q2FsaWZvcm5pYSxDPVVT",
+    "executedAt": "",
+    "rejectionReason": ""
+  }
+]

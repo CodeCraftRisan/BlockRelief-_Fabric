@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2791
+  Victim ID       : V271
+  NID             : 1c28878e9ecaeaa1f488d6140476e09ef58bc4bd96a6b3f534cc4c578cc41a30
+  Account Holder  : Mahbub Sarker
+  Account Number  : ACC00271
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,727.09 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:30
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf4b58add2c1c62acc7708bced869d83dcf4b10f94c33f1eff8c55698d0288309
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

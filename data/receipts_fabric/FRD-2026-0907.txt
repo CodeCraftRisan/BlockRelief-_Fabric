@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0907
+  Victim ID       : V508
+  NID             : 05e9dbc71c86d91e35be8f353db90d2833a1ea3c4220693f8cdbfd156f01bb65
+  Account Holder  : Rokeya Talukder
+  Account Number  : ACC00508
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 428.16 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0b20e55d74b1bed47099f44ea5900456de5e624097b0dac00f82562e842ed321
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

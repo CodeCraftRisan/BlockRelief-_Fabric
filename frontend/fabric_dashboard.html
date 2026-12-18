@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlockRelief — Hyperledger Fabric Dashboard (Offline-safe)</title>
+<style>
+  /*
+    NOTE: This dashboard intentionally has ZERO external dependencies —
+    no CDN scripts, no Google Fonts. It only needs the local Flask API
+    (fabric_api.py) to be running. Keep it this way: it is the backup
+    that still works if index_fabric.html can't load React/fonts from
+    the internet (e.g. no wifi during a defense/demo).
+  */
+  :root {
+    --ink:#0c2226; --ink-2:#122f34; --ink-3:#173a40;
+    --line:#28494c; --line-soft:#1c3a3e;
+    --paper:#eef1e6; --muted:#9bb2ac; --faint:#5f7d78;
+    --gold:#caa04a; --gold-soft:rgba(202,160,74,.14);
+    --river:#3f9c93; --rust:#b1573c; --rust-soft:rgba(177,87,60,.16);
+    --verified:#5da77c; --verified-soft:rgba(93,167,124,.14);
+    --font-body:Georgia,'Noto Serif Bengali','Kalpurush',serif;
+    --font-ui:'Segoe UI','Hind Siliguri',Tahoma,sans-serif;
+    --font-mono:Consolas,'Courier New',monospace;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family:var(--font-ui); background:var(--ink); color:var(--paper);
+    padding:26px; min-height:100vh; line-height:1.6; font-size:14.5px;
+    background-image:linear-gradient(180deg, var(--ink) 0%, #0a1c1f 100%);
+  }
+  .offline-note { font-family:var(--font-mono); font-size:10.5px; color:var(--faint); letter-spacing:.5px;
+    border:1px dashed var(--line); border-radius:6px; padding:6px 12px; display:inline-block; margin-bottom:16px; }
+  h1 { font-family:var(--font-body); font-size:22px; margin-bottom:4px; font-weight:700; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .sub { color:var(--faint); font-size:12.5px; margin-bottom:22px; font-family:var(--font-mono); letter-spacing:.3px; }
+  .badge { display:inline-block; padding:3px 12px; border-radius:14px; font-size:11px; font-family:var(--font-mono); font-weight:700; letter-spacing:.4px; }
+  .badge-ok { background:var(--verified-soft); color:var(--verified); border:1px solid rgba(93,167,124,.35); }
+  .badge-warn { background:var(--rust-soft); color:var(--rust); border:1px solid rgba(177,87,60,.35); }
+  .grid-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(165px,1fr)); gap:13px; margin-bottom:22px; }
+  .stat { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:16px 17px; }
+  .stat .label { color:var(--faint); font-size:10.5px; text-transform:uppercase; letter-spacing:.7px; font-family:var(--font-mono); }
+  .stat .value { font-size:21px; font-weight:700; margin-top:7px; color:var(--river); font-family:var(--font-mono); }
+  .stat .value.gold { color:var(--gold); }
+  .stat .value.verified { color:var(--verified); }
+  .card { background:var(--ink-2); border:1px solid var(--line); border-radius:10px; padding:20px; margin-bottom:18px; }
+  .card h3 { font-size:14.5px; margin-bottom:14px; color:var(--gold); font-family:var(--font-body); font-weight:700; }
+
+  /* ---- water-level gauge, pure CSS, no external image/svg dependency ---- */
+  .gauge-wrap { display:flex; gap:18px; align-items:flex-end; margin-bottom:6px; }
+  .gauge { width:44px; height:130px; border:1px solid var(--line); border-radius:7px; position:relative; overflow:hidden;
+    background:repeating-linear-gradient(180deg, transparent, transparent 13px, var(--line-soft) 13px, var(--line-soft) 14px); flex-shrink:0; }
+  .gauge-fill { position:absolute; bottom:0; left:0; right:0; background:linear-gradient(180deg, var(--river), #276b64);
+    transition:height .8s ease; }
+  .gauge-fill::before { content:""; position:absolute; top:0; left:0; right:0; height:3px; background:rgba(255,255,255,.25); }
+  .gauge-info .pct { font-family:var(--font-mono); font-size:24px; font-weight:700; color:var(--river); }
+  .gauge-info .lbl { font-family:var(--font-mono); font-size:10px; letter-spacing:1.2px; color:var(--faint); text-transform:uppercase; margin-top:4px; }
+
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th { text-align:left; color:var(--faint); font-weight:600; padding:8px 10px; border-bottom:1px solid var(--line);
+    font-family:var(--font-mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.3px; }
+  td { padding:8px 10px; border-bottom:1px solid var(--line-soft); }
+  .mono { font-family:var(--font-mono); font-size:11px; color:var(--muted); }
+  .search-row { display:flex; gap:10px; margin-bottom:16px; flex-wrap:wrap; }
+  input { background:transparent; border:none; border-bottom:1.5px solid var(--line); color:var(--paper); padding:9px 2px;
+    flex:1; min-width:200px; font-size:14px; font-family:var(--font-ui); }
+  input:focus { outline:none; border-bottom-color:var(--gold); }
+  button { background:var(--gold); color:#1c1204; border:none; padding:10px 20px; border-radius:8px; cursor:pointer;
+    font-weight:700; font-family:var(--font-ui); font-size:13px; }
+  button:hover { filter:brightness(1.08); }
+  .err { color:var(--rust); font-size:12.5px; margin-top:10px; background:var(--rust-soft); padding:8px 12px; border-radius:6px; }
+  .ok { color:var(--verified); font-size:12.5px; margin-top:10px; }
+  .pill { padding:2px 10px; border-radius:12px; font-size:10.5px; font-family:var(--font-mono); font-weight:700; }
+  .pill-yes { background:var(--verified-soft); color:var(--verified); }
+  .pill-no { background:var(--rust-soft); color:var(--rust); }
+  .row { display:flex; justify-content:space-between; padding:7px 0; border-bottom:1px solid var(--line-soft); font-size:13px; }
+  .row .k { color:var(--faint); }
+  #victimResult { margin-top:12px; }
+  @media(max-width:600px){ .grid-stats{ grid-template-columns:1fr 1fr; } .gauge-wrap{ flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body>
+
+<div class="offline-note">⛓ OFFLINE-SAFE MODE — no CDN / no internet required, only local Fabric API</div>
+<h1>BlockRelief <span style="color:var(--river);font-weight:400;font-size:16px">| Hyperledger Fabric</span>
+  <span class="badge badge-ok" id="chainStatus">...</span></h1>
+<div class="sub">PERMISSIONED BLOCKCHAIN · CHANNEL: MYCHANNEL · CHAINCODE: BLOCKRELIEF · ORG1 + ORG2 ENDORSEMENT</div>
+
+<div class="grid-stats">
+  <div class="stat"><div class="label">On-Chain Victims</div><div class="value" id="sVictims">—</div></div>
+  <div class="stat"><div class="label">Total Allocated</div><div class="value" id="sAllocated">—</div></div>
+  <div class="stat"><div class="label">Total Donated</div><div class="value verified" id="sDonated">—</div></div>
+  <div class="stat"><div class="label">Reserve Pool</div><div class="value gold" id="sReserve">—</div></div>
+  <div class="stat"><div class="label">Distribution</div><div class="value" id="sDistributed">—</div></div>
+</div>
+
+<div class="card">
+  <h3>Fund Collection — Water Level</h3>
+  <div class="gauge-wrap">
+    <div class="gauge"><div class="gauge-fill" id="fundGaugeFill" style="height:0%"></div></div>
+    <div class="gauge-info">
+      <div class="pct" id="fundGaugePct">0%</div>
+      <div class="lbl">OF TARGET COLLECTED</div>
+    </div>
+  </div>
+  <div style="margin-top:14px">
+    <div class="row"><span class="k">Distribution Finalized</span><span id="rFinalized">—</span></div>
+    <div class="row"><span class="k">Total Distributed (victim pool)</span><span id="rDistributed">—</span></div>
+    <div class="row"><span class="k">Average Score</span><span id="rAvgScore">—</span></div>
+    <div class="row"><span class="k">Verification Rate</span><span id="rVerify">—</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Victim Lookup (on-chain)</h3>
+  <div class="search-row">
+    <input id="vidInput" placeholder="Enter Victim ID (e.g. 1) or Identity Hash prefix">
+    <button onclick="lookupVictim()">Search</button>
+  </div>
+  <div id="victimResult"></div>
+</div>
+
+<div class="card">
+  <h3>All Registered Beneficiaries <span style="color:var(--faint);font-weight:400;font-family:var(--font-mono);font-size:11px" id="listCount"></span></h3>
+  <div style="max-height:420px;overflow:auto">
+    <table>
+      <thead><tr><th>ID</th><th>Name</th><th>Score</th><th>Allocated (BDT)</th><th>Paid</th><th>Identity Hash</th></tr></thead>
+      <tbody id="victimTable"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const API = "http://127.0.0.1:5001";
+const fmtBDT = n => "৳" + Number(n||0).toLocaleString('en-IN');
+
+async function loadStats() {
+  try {
+    const s = await (await fetch(`${API}/api/summary`)).json();
+    document.getElementById("sVictims").textContent = s.affected_people;
+    document.getElementById("sAllocated").textContent = fmtBDT(s.total_allocated_bdt);
+    document.getElementById("sDonated").textContent = fmtBDT(s.total_donated_bdt);
+    document.getElementById("sReserve").textContent = fmtBDT(s.reserve_pool_bdt);
+    const dist = document.getElementById("sDistributed");
+    dist.textContent = s.distributed ? "FINALIZED" : "PENDING";
+    dist.style.color = s.distributed ? "var(--verified)" : "var(--gold)";
+    document.getElementById("chainStatus").textContent = "CONNECTED";
+    document.getElementById("chainStatus").className = "badge badge-ok";
+    const pct = Math.max(0, Math.min(100, s.fund_progress_pct || 0));
+    document.getElementById("fundGaugeFill").style.height = pct + "%";
+    document.getElementById("fundGaugePct").textContent = pct.toFixed(0) + "%";
+    document.getElementById("rFinalized").textContent = s.finalized ? "YES" : "NO";
+    document.getElementById("rDistributed").textContent = fmtBDT(s.total_distributed_bdt);
+    document.getElementById("rAvgScore").textContent = s.avg_score;
+    document.getElementById("rVerify").textContent = s.verification_rate + "%";
+  } catch(e) {
+    document.getElementById("chainStatus").textContent = "OFFLINE";
+    document.getElementById("chainStatus").className = "badge badge-warn";
+    console.error(e);
+  }
+}
+
+async function loadVictims() {
+  try {
+    const list = await (await fetch(`${API}/api/victims`)).json();
+    if (!Array.isArray(list)) throw new Error(list.error || "Unexpected response");
+    document.getElementById("listCount").textContent = `(${list.length} total)`;
+    const tbody = document.getElementById("victimTable");
+    tbody.innerHTML = "";
+    // show first 100
+    list.slice(0, 100).forEach(v => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td class="mono">${v.victimID}</td>
+        <td>${v.name || '—'}</td>
+        <td class="mono">${Number(v.score).toFixed(2)}</td>
+        <td>${fmtBDT(v.allocatedAmountBDT)}</td>
+        <td><span class="pill ${v.paid ? 'pill-yes' : 'pill-no'}">${v.paid ? 'YES' : 'NO'}</span></td>
+        <td class="mono">${(v.identityHash||'').substring(0,18)}...</td>`;
+      tbody.appendChild(tr);
+    });
+  } catch(e) {
+    console.error(e);
+    // FIX: on failure the table used to stay on the initial state forever.
+    document.getElementById("victimTable").innerHTML =
+      '<tr><td colspan="6" style="text-align:center;padding:16px;color:var(--rust)">Failed to load victims — is the API running?</td></tr>';
+  }
+}
+
+async function lookupVictim() {
+  const q = document.getElementById("vidInput").value.trim();
+  const out = document.getElementById("victimResult");
+  if (!q) { out.innerHTML = ""; return; }
+  out.innerHTML = "Searching...";
+  try {
+    const v = await (await fetch(`${API}/api/victim?id=${encodeURIComponent(q)}`)).json();
+    if (!v.found) { out.innerHTML = '<div class="err">Not found on-chain</div>'; return; }
+    // FIX: v.score can be missing/empty on some records — Number(undefined).toFixed(2) crashed the whole lookup render.
+    const score = Number(v.score || 0).toFixed(2);
+    out.innerHTML = `
+      <div class="card" style="margin-bottom:0">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div class="row"><span class="k">Victim ID</span><span class="mono">${v.victimID}</span></div>
+          <div class="row"><span class="k">Name</span><span>${v.name || '—'}</span></div>
+          <div class="row"><span class="k">Score</span><span class="mono">${score}</span></div>
+          <div class="row"><span class="k">Allocated</span><span class="mono">${fmtBDT(v.allocatedAmountBDT)}</span></div>
+          <div class="row"><span class="k">Relief Paid</span><span class="mono">${fmtBDT(v.reliefAmountBDT)}</span></div>
+          <div class="row"><span class="k">Paid</span><span><span class="pill ${v.paid?'pill-yes':'pill-no'}">${v.paid?'YES':'NO'}</span></span></div>
+          <div class="row"><span class="k">Registered</span><span><span class="pill ${v.registered?'pill-yes':'pill-no'}">${v.registered?'YES':'NO'}</span></span></div>
+        </div>
+        <div style="margin-top:10px" class="mono">Identity Hash: ${v.identityHash}</div>
+      </div>`;
+  } catch(e) { out.innerHTML = `<div class="err">Error: ${e.message}</div>`; }
+}
+
+loadStats();
+loadVictims();
+setInterval(loadStats, 5000);
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1300
+  Victim ID       : V914
+  NID             : 3cfdfa4c915d38e2a736125879b059fa83e46e66576b2053089022e22c0821c2
+  Account Holder  : Mahbub Das
+  Account Number  : ACC00914
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 365.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:59
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xe2446cf32f680ff7c25a7d29cc18090b074b06a9c0188373c79ddeb8155acaf0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

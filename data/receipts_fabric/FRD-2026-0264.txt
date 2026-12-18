@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0264
+  Victim ID       : V265
+  NID             : 7b4e14a91f8283bfd0d1ce6499d4bd7808e5618416953da50ef6584b356ce411
+  Account Holder  : Selina Das
+  Account Number  : ACC00265
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,045.55 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:52:53
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x81f4a346fc1923413252292cc17743cbb4a7e174bafc693894ff1237e156f467
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

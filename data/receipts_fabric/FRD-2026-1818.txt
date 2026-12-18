@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1818
+  Victim ID       : V1451
+  NID             : a2cbe821a5ecd9418d0b85b07a67433946c36ff2d2312c860bc654d53171718e
+  Account Holder  : Farida Haldar
+  Account Number  : ACC01451
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 477.71 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xca6ef02f3561fc588b52198b8d53a1aacb8d0a06d872fccf007c2735badef1c0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

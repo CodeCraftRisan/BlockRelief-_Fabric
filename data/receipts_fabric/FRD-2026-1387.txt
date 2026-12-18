@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1387
+  Victim ID       : V1003
+  NID             : 8c189ca318947c37a3377213ba229f193f26536456bd3e5469e04059e1fb9bf3
+  Account Holder  : Rafi Talukder
+  Account Number  : ACC01003
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 387.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:24
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb62574356499dab32b89065bb0211920aa5a449ddae5fdfc87825d7cb868ee13
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

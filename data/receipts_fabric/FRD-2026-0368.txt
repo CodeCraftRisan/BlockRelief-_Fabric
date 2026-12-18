@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0368
+  Victim ID       : V369
+  NID             : ffa50fa6dda3f32a5759dfb2a1e4541f669603985316349a146ce44d976b7b72
+  Account Holder  : Nargis Sheikh
+  Account Number  : ACC00369
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 888.68 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 12:53:15
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb12b021d97a31c1eabb307716800bc747188d182e93125cdab529f3a4db3964f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

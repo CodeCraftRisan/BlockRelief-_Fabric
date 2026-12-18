@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1536
+  Victim ID       : V1159
+  NID             : 15bfe5d344238448112469c0dcc444175304dac04420c6dc600e54cc3935bea1
+  Account Holder  : Nargis Rahman
+  Account Number  : ACC01159
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 273.42 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x1f514147c09c7a8239d196c0f9c50c4dca7d336e71734ccc4bd99e1fa61ff529
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

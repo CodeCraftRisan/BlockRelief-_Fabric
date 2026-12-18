@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2774
+  Victim ID       : V254
+  NID             : fca05575da05fc645d0f2d94c0b17c104a2f4cfef029d9cbc6a6b39e76cc8b86
+  Account Holder  : Nasrin Sarker
+  Account Number  : ACC00254
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,101.46 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:26
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x299892b02aac5fa191a83b0da9fe22dcb4e26ceaf0fd4de8f08d4bd84a859ecb
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

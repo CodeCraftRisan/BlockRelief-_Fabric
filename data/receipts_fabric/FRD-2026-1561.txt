@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1561
+  Victim ID       : V1184
+  NID             : 6ec92d5859419a3b36b18656c865e9607a3163ca0065c92305bc3ac762bbd798
+  Account Holder  : Rakib Gazi
+  Account Number  : ACC01184
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 544.21 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:11
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x107202baca5174b33b76c1ea13b45f7aef45386dd9e719fead3737bb6d70c55e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

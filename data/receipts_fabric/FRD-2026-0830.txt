@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0830
+  Victim ID       : V431
+  NID             : adb9d1bff070babc4ad7120c5d08e59b08a721bbe43d95a9e879185787873a6d
+  Account Holder  : Roksana Mondal
+  Account Number  : ACC00431
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 670.48 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x5ed48d11ba6c1583f33d79cbad5e6bf4ca46fda4a4874c9365d372faf861922f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

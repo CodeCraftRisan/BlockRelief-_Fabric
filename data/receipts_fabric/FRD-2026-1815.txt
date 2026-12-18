@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1815
+  Victim ID       : V1448
+  NID             : bf9d38622e50cf9621ee5d805c0a86232233157abf2f9644d33c7f8b2fe76a00
+  Account Holder  : Shohag Bhuiyan
+  Account Number  : ACC01448
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 301.21 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:32
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8f276889d2db560f539d41b65bbba127b3932259a77a66abcac5b00b2297e262
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

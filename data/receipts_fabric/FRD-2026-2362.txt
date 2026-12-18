@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2362
+  Victim ID       : V2019
+  NID             : c1b9e7d4b2b919cd953c1ad5f401492ef25aaaf768cf3872bbb91109ea75965d
+  Account Holder  : Hasina Haldar
+  Account Number  : ACC02019
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 263.69 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:37
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xfb1b768f842deafd644c34a961a080f48c585603df6d6db1f42b8c86004e5c6a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2232
+  Victim ID       : V1876
+  NID             : 4da50f97e4955f786af2e3a356c628f1db12f101b5cd9625b57057f1a6acb2dc
+  Account Holder  : Shirin Alam
+  Account Number  : ACC01876
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 268.39 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8cdde7bcba45463c27a5794875ee1ff2643b8d6b823707b1fb69e3ed5b5dd16a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2719
+  Victim ID       : V199
+  NID             : 4d48e150204f1c89652e01d614f9571c92024104f2b1fa3deb7ab9472f1a5dc2
+  Account Holder  : Nargis Talukder
+  Account Number  : ACC00199
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,913.45 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd701931fa263d48ed5123106b878a6d8262e343d0df56aa660993476a7e6215b
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

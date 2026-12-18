@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1881
+  Victim ID       : V1515
+  NID             : 4ab362a5f6228c7fbdb3e946e89772d1f4aca043963fa6c4749cd8135198d7ae
+  Account Holder  : Sabina Salim
+  Account Number  : ACC01515
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 384.01 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:51
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4a056435ef3f79c73577ed2ea3ba29e7c24976962afeb8590fd45799904f859e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

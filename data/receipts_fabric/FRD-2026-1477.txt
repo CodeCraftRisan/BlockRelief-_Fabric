@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1477
+  Victim ID       : V1094
+  NID             : a2e82c67ea4d72cde8a9c6d8cb3a7ac6db7001b740c27d231197a6c7d8c7354e
+  Account Holder  : Parvin Salim
+  Account Number  : ACC01094
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 385.79 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2d0ed43f78af77d5eedbc063a8532c279e5a1aba3dc9fb83095063234e99721e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2270
+  Victim ID       : V1914
+  NID             : aa50fc97299fe6e36c9df4dda8b66bd55c4483c9fbfd638549ea5a822ed9a47e
+  Account Holder  : Rokeya Haldar
+  Account Number  : ACC01914
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 239.87 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x02a3e5ebaced68518ec2ae947dbf0afd49eb533c5b56207befc8c709a0239049
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

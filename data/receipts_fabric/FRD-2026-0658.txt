@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0658
+  Victim ID       : V249
+  NID             : 80a34e4351fd59cddfd8181e5ec03404622afc5bd039d04c5e7ab76d5439faff
+  Account Holder  : Nazrul Gazi
+  Account Number  : ACC00249
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 446.97 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6b1bc0c9284e7f13c2f0d37e2b416375a7062cd4d403f3814988b9289db16510
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1423
+  Victim ID       : V1039
+  NID             : e426e3127f406c0bdb2b436932819c56eb5a455d451d398d71892ff32307d2cb
+  Account Holder  : Tarek Das
+  Account Number  : ACC01039
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 443.49 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:34
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x2362aa2657c9726081c91eaaeb4a965ee3161b7fe720aab25f59e7badf83fc1e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

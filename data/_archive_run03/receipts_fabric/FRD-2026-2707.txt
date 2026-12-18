@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2707
+  Victim ID       : V187
+  NID             : dd317ee3b0d145df5fd365fb1abf2bbd36a5e24358d7ce0b22270f8530ebd116
+  Account Holder  : Momena Das
+  Account Number  : ACC00187
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,071.82 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x4148e8afad6883a49b9c4f39a5b95ef1ae30e87227ba468b85d3bd28c17d2b12
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

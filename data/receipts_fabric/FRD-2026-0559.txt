@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0559
+  Victim ID       : V144
+  NID             : 51b06ed1413cb916d56b7225011849ce547ae97c8a19bbddef26c96a374faf44
+  Account Holder  : Farida Hossain
+  Account Number  : ACC00144
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 671.85 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:44:14
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x897480b1e728fc3645b532523ead4a1a555d1b2966bf93839ad9d959211c6016
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

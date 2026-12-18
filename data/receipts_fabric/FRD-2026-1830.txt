@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1830
+  Victim ID       : V1463
+  NID             : 9f811a03d3c383756e2d74a2a851b3e550c28b6744ccf5ddb4b9d94f4c508ace
+  Account Holder  : Tanvir Khandaker
+  Account Number  : ACC01463
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 382.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:36
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x80218afee3f810c2d56c8d84d1c204a17edce5d7c4aea90ffc222334c49e1ee5
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

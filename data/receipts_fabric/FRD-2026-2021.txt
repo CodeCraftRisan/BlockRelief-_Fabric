@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2021
+  Victim ID       : V1663
+  NID             : 55e719b2ec272f4eb62eb6aea93cad1628ec00eb937139ce8f8fd2409fa39135
+  Account Holder  : Hasan Haque
+  Account Number  : ACC01663
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 158.61 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x8b43d6f1ca0e1470246a291039401b1923f5f8d19c1aea95c98474c6e15a7093
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

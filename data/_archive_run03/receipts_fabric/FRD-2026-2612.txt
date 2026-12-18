@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2612
+  Victim ID       : V092
+  NID             : a4c23a125153ae945cdfea608caf17e1dd6bc31692859b47ed52855c4d0a4e77
+  Account Holder  : Selina Aktar
+  Account Number  : ACC00092
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 3,208.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:48
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6cfb435fe558d484267ee12cc6a81f783127e2fcc9f8c667c2d7761690324d05
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

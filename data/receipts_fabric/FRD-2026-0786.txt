@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0786
+  Victim ID       : V383
+  NID             : fcdd0d390ac3acf3e52ee13e143388707a7024cfc7cf31ea8a75d23395dbd8cf
+  Account Holder  : Shafiq Islam
+  Account Number  : ACC00383
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 749.36 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:10
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6ed7271c397eda78ea182037beceec6bd325b34b4f7db59681d4403696fa4c01
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

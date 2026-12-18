@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2186
+  Victim ID       : V1830
+  NID             : 7f0637b27a434e6eab44b248942bdb063f02595de625ff485ac165d7e438926d
+  Account Holder  : Nargis Molla
+  Account Number  : ACC01830
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 211.38 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:52:38
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd8275ddf97eea53474eada8a6348ad4d934e51d858b81f4b53e9d6e47d97d0a7
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0906
+  Victim ID       : V507
+  NID             : c35293e0476c901e49cf701b936f9486c36d7a522c41fc64e6f1887d7bf93455
+  Account Holder  : Nargis Ahmed
+  Account Number  : ACC00507
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 439.24 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x95fc2f310ed08ce02ef01b19d195cc39d855b5f6754b36edce15b88849918818
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

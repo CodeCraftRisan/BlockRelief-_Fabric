@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1977
+  Victim ID       : V1619
+  NID             : ba1e69e559dfba6875bc1c145c00c297b4603d9d85056bcfaaa6dbac24fb3578
+  Account Holder  : Sabina Gazi
+  Account Number  : ACC01619
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 477.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:51:29
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x6a0789456a1825b09a5dc29842734f7375ef5ac6f7f983ad3fb9c90790a3a52c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

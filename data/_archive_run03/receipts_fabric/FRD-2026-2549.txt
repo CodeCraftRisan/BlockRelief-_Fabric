@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2549
+  Victim ID       : V029
+  NID             : 8a89574ae5e01a9aafd28804a4c0ab31fb376e7ae4337aa73cb5004af6328c6a
+  Account Holder  : Saiful Gazi
+  Account Number  : ACC00029
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 2,617.40 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:33
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xca7ed4975c6d7a1e2774fc97be18da7cf91c2f7e4d729905fac06a9d335b6d97
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2515
+  Victim ID       : 415
+  NID             : fe06fe78802a87e0f3601b048a294b4717e52bbc8cee77872e8465e06dcd36a7
+  Account Holder  : Hasan Begum
+  Account Number  : ACC00415
+  MFS Linked      : MFS-P00695
+  Mobile          : +88015
+
+  Amount Paid     : 1,045.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:35
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xbcd2a28aa490d65f1d7c6fe1f7fd44a33628e0341a55dccebb145a473d4e9b40
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

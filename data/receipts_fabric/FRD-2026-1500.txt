@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1500
+  Victim ID       : V1117
+  NID             : 8ef83b5cf4eee8d777e4834896d99c4a71f024a4d163ab4f280e864c1129cf83
+  Account Holder  : Rahim Molla
+  Account Number  : ACC01117
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 265.76 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:55
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x757dc1997c963d1244375542998d1b98d1cca5dba6d062dbec44aa73b492ea17
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

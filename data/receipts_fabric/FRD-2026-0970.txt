@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0970
+  Victim ID       : V574
+  NID             : 13b38e364f2c2eea473b9970b976b0a53d8599558da49b344f85fa6c2fc69350
+  Account Holder  : Jubayer Hossain
+  Account Number  : ACC00574
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 457.60 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:23
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x9b373d93fc29bb2b12edfc8a7551f156cdd5e91ebc0647f37a6d1757eb5be3de
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

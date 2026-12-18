@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0760
+  Victim ID       : V355
+  NID             : 013023e607697811a19b70bdd822e1daa645bc79e0d255afc65d6758f08c8f15
+  Account Holder  : Tanvir Hossain
+  Account Number  : ACC00355
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 809.55 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:04
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb314462b111864150820d84435d3efc3714ccdf2ad04c133dc396e0947ce089c
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

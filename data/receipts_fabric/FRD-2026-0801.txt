@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-0801
+  Victim ID       : V402
+  NID             : 4045a1030be188295d77c25f887d0ebae2986014cf31364d7340a353d8dfeb26
+  Account Holder  : Zahura Uddin
+  Account Number  : ACC00402
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 526.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:45:42
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x49c4ea88eb05defbc7d23a9ee71f042afbd4d5eaa2df4233d6cbea742d1fd959
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2922
+  Victim ID       : V402
+  NID             : 4045a1030be188295d77c25f887d0ebae2986014cf31364d7340a353d8dfeb26
+  Account Holder  : Nazrul Haque
+  Account Number  : ACC00402
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 576.44 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:06:01
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb7e2c6e96336c3a9d674c45501cdbf2c6730646cc7ad2bb7bfad1f43b4075b9f
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

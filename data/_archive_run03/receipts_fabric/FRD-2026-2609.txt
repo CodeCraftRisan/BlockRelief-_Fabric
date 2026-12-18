@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2609
+  Victim ID       : V089
+  NID             : a33e79c27e26b44ecf4379c236d500e2f46d6d53ba306fda862758af5f3fdbe4
+  Account Holder  : Farida Bhuiyan
+  Account Number  : ACC00089
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,766.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:04:47
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf92d86bf123ca9f2c852deaf1a2043b75b50d656514cb272a8b3c76a1da08ddd
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1595
+  Victim ID       : V1225
+  NID             : b06ae18e9f1beb5d6ca0689286df5adada2fdb3c660faf47d2c6a3781f7ac245
+  Account Holder  : Rafi Molla
+  Account Number  : ACC01225
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 426.84 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:27
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xf88aad239654416cdab0e4989ffbeacea67d6074a6a4919cca2087ab1564dead
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

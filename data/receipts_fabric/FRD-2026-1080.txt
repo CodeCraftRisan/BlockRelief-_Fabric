@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1080
+  Victim ID       : V686
+  NID             : 2725ca7bd273468079d4197827b8f369a5f2c0e7ae0daa80093a5e2c35519dfb
+  Account Holder  : Kamal Chowdhury
+  Account Number  : ACC00686
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 689.04 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:46:52
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x22f77d44776bb73bc25590fa2d1a2463c2a6866f687709983527982ec6716bda
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

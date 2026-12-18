@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1136
+  Victim ID       : V742
+  NID             : a9355f6b3f263e8217675f62ac6577ab087de42978e7db811909a701e2ebe05d
+  Account Holder  : Nargis Salim
+  Account Number  : ACC00742
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 572.93 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:07
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xda3b82b6637ec0435476d67f64d4b083ef61c68d5599b3852db5ce11945cb698
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

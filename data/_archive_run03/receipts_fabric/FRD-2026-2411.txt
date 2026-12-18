@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2411
+  Victim ID       : 311
+  NID             : 0c3f30249733f0e4b3fa2b977e05d12b6b1795d328a63ca27189319619bfbe8e
+  Account Holder  : Salma Uddin
+  Account Number  : ACC00311
+  MFS Linked      : MFS-P00982
+  Mobile          : +88012
+
+  Amount Paid     : 1,780.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-31 23:52:13
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x13a15de1b6b6c2a31025851eff4ab6005637e811a182938891a35cbb45515049
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

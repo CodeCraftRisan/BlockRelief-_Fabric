@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1875
+  Victim ID       : V1508
+  NID             : 42eb0d1dc1360ae405936245c553c021246f1fde532b31bc4eca05e309fcf492
+  Account Holder  : Mahbub Kabir
+  Account Number  : ACC01508
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 347.50 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:49
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xb0ddc58ff512857a31250938e889da042b2c11f355963d942fb1101a3ef01af4
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

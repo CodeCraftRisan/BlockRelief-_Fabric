@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1540
+  Victim ID       : V1163
+  NID             : 930f896780f00e6e8ae1cf3c9fb051e6f9b2ae763a65d67958fbc61157a5c67d
+  Account Holder  : Ruble Biswas
+  Account Number  : ACC01163
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 512.80 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:05
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xcb468893c8ef988e067f912a7efe840abfe61df038bb921ae00f4bc62ec85643
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

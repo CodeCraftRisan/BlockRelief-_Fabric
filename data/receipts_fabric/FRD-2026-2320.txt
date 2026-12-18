@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2320
+  Victim ID       : V1967
+  NID             : deca7bd427a7353b26df3b07e2ab0a68918dd8c61a114c5e43fd585e1e7dd7cf
+  Account Holder  : Anwara Salim
+  Account Number  : ACC01967
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 195.08 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:53:19
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x65f49139cc31736c4ae416628602b11e7b413f0f2495fae3cda5c025d40af37d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

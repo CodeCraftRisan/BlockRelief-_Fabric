@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1565
+  Victim ID       : V1191
+  NID             : fd1423a508ca51c4d1f5ff639e58c82b96e5ace86d2d8bed6d8b1509fdfac671
+  Account Holder  : Saiful Khandaker
+  Account Number  : ACC01191
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 302.47 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:49:12
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x44b33eed1b2147997645aaacea9b165e6e180f7d61d81b04ee2e804ebde6ad95
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

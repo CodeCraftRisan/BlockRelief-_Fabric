@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-2830
+  Victim ID       : V310
+  NID             : 9454c64fd543d3367f2014e3077e09e9c76d09560f595b32b5b34319be8f7ae8
+  Account Holder  : Zahura Haldar
+  Account Number  : ACC00310
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 1,590.74 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-10 11:05:39
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x0f1d2bb76bcbef995cdfc2d043c3a2300192962d73eba09191214d343f54e65a
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

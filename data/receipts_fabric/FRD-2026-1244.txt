@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1244
+  Victim ID       : V858
+  NID             : 3b85274fb2f22fbf9c824e87df5175deb0f05e31d25dce8a524fc8b463522fc7
+  Account Holder  : Anwara Khandaker
+  Account Number  : ACC00858
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 592.35 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:47:44
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x97206bb9bdaeee8b82b5fc6a952ef655d64d1372baea34267fa08696e2446b5d
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1744
+  Victim ID       : V1377
+  NID             : 217256ccd9c9c704929944690e87f86217e56af9145252b4cf1fb0d83b4a8148
+  Account Holder  : Shafiq Bhuiyan
+  Account Number  : ACC01377
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 312.94 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:50:09
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0xd57afdabc904d3e1f2dcfef82b5894f84110c255accfc46ca59a50db6ec5635e
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

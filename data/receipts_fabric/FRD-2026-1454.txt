@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1454
+  Victim ID       : V1070
+  NID             : eec1205661b1bd912b2696af52e5eecd621cef61b765486881fbf5cc4dde29ef
+  Account Holder  : Selina Haque
+  Account Number  : ACC01070
+  MFS Linked      : 
+  Mobile          : 
+
+  Amount Paid     : 375.11 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-09-12 16:48:41
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x02f5d721753d3834fde15208b0a90d3bb0665ea8abf5fbe97063e315a83307d0
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================

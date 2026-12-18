@@ -1,0 +1,27 @@
+
+==============================================
+       BLOCK-RELIEF PAYMENT RECEIPT
+==============================================
+
+  Receipt ID      : FRD-2026-1963
+  Victim ID       : 283
+  NID             : 9d7b67ada7760e96c6bc28d7ed9986a4466cb3844a95bb242465e4a35be90f33
+  Account Holder  : Kamal Ali
+  Account Number  : ACC00283
+  MFS Linked      : MFS-P00812
+  Mobile          : +88012
+
+  Amount Paid     : 1,876.00 BDT
+                    (0.000000 ETH)
+
+  TX Hash         : FABRIC-DISTRIBUTION
+  Timestamp       : 2026-08-11 19:39:18
+
+  ----------------------------------------------
+  Receipt Hash (SHA-256):
+  0x991e8c456a4663565ee0fab1b2054cac81e656f2bfb499482aaa9fd87cbde9df
+  ----------------------------------------------
+
+  This receipt is cryptographically signed and
+  cannot be altered without detection.
+==============================================
