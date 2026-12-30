@@ -177,6 +177,22 @@ func (s *SmartContract) saveDistribution(ctx contractapi.TransactionContextInter
 	return ctx.GetStub().PutState(keyDistribution(rec.RegionID), bytes)
 }
 
+// transactionTime uses the proposal timestamp shared by all endorsers.
+// It records the submitted time, not a trusted wall clock or commit time.
+func transactionTime(ctx contractapi.TransactionContextInterface) (time.Time, error) {
+	ts, err := ctx.GetStub().GetTxTimestamp()
+	if err != nil {
+		return time.Time{}, fmt.Errorf("read transaction timestamp: %w", err)
+	}
+	if ts == nil {
+		return time.Time{}, fmt.Errorf("missing transaction timestamp")
+	}
+	if err := ts.CheckValid(); err != nil {
+		return time.Time{}, fmt.Errorf("invalid transaction timestamp: %w", err)
+	}
+	return ts.AsTime().UTC(), nil
+}
+
 // emit is a small helper for chaincode events
 func (s *SmartContract) emit(ctx contractapi.TransactionContextInterface, name string, payload interface{}) {
 	bytes, err := json.Marshal(payload)
@@ -684,13 +700,17 @@ func (s *SmartContract) DonateWithReference(ctx contractapi.TransactionContextIn
 		return err
 	}
 
+	at, err := transactionTime(ctx)
+	if err != nil {
+		return err
+	}
 	donation := Donation{
 		DonationID: unique,
 		RegionID:   regionID,
 		DonorID:    donorID,
 		AmountBDT:  amountBDT,
 		MethodCode: paymentMethod,
-		DonatedAt:  time.Now().Format(time.RFC3339),
+		DonatedAt:  at.Format(time.RFC3339),
 	}
 	bytes, err := json.Marshal(donation)
 	if err != nil {
@@ -868,8 +888,12 @@ func (s *SmartContract) ProposeVictimPayment(ctx contractapi.TransactionContextI
 		return fmt.Errorf("Distribution not finalized for region %s", victim.RegionID)
 	}
 
-	// Generate unique proposal ID
-	proposalID := fmt.Sprintf("PAY-%s-%d", victimID, time.Now().Unix())
+	at, err := transactionTime(ctx)
+	if err != nil {
+		return err
+	}
+	// Preserve the existing PAY-<victim>-<seconds> client contract.
+	proposalID := fmt.Sprintf("PAY-%s-%d", victimID, at.Unix())
 
 	// Check if proposal already exists
 	existing, err := ctx.GetStub().GetState(keyProposal(proposalID))
@@ -893,7 +917,7 @@ func (s *SmartContract) ProposeVictimPayment(ctx contractapi.TransactionContextI
 		Approvals:       make(map[string]bool),
 		ApprovalCount:   0,
 		Status:          "PENDING",
-		ProposedAt:      time.Now().Format(time.RFC3339),
+		ProposedAt:      at.Format(time.RFC3339),
 		ProposedBy:      proposerID,
 		ExecutedAt:      "",
 		RejectionReason: "",
@@ -1079,8 +1103,12 @@ func (s *SmartContract) ExecutePayment(ctx contractapi.TransactionContextInterfa
 	// an MVCC conflict — so the victim can never be paid twice. (The old
 	// order marked the victim paid first, so the losing tx would abort AFTER
 	// the payment already appeared committed to clients.)
+	at, err := transactionTime(ctx)
+	if err != nil {
+		return err
+	}
 	proposal.Status = "EXECUTED"
-	proposal.ExecutedAt = time.Now().Format(time.RFC3339)
+	proposal.ExecutedAt = at.Format(time.RFC3339)
 
 	proposalBytes, err = json.Marshal(proposal)
 	if err != nil {
