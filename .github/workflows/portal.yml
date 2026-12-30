@@ -1,0 +1,35 @@
+name: Relief demo
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['demo/**', 'Dockerfile', '.dockerignore', 'chaincode/blockrelief/**', 'frontend/bangladesh-boundary.geojson', '.github/workflows/portal.yml']
+permissions:
+  contents: read
+jobs:
+  portal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /demo/
+            /chaincode/blockrelief/
+            /frontend/bangladesh-boundary.geojson
+            /.dockerignore
+            /Dockerfile
+      - name: Test Go demo and build container
+        run: docker build -t relief .
+      - name: Exercise the five roles in Chrome
+        run: |
+          docker run --name relief -d --memory=512m -p 127.0.0.1:10000:10000 relief
+          trap 'docker logs relief | tail -25' EXIT
+          python3 -m venv "$RUNNER_TEMP/browser"
+          "$RUNNER_TEMP/browser/bin/pip" install --quiet playwright==1.55.0
+          curl --retry 20 --retry-all-errors --retry-delay 1 -fsS http://127.0.0.1:10000/health
+          "$RUNNER_TEMP/browser/bin/python" demo/browser.py

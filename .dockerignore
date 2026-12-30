@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!demo/*.go
+!demo/stage.sh
+!demo/web/*
+!chaincode/blockrelief/go.mod
+!chaincode/blockrelief/go.sum
+!chaincode/blockrelief/blockrelief_v2.go
+!frontend/bangladesh-boundary.geojson

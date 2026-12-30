@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+/backend_live_stderr.log
+/backend_live_stdout.log
+/backend_server.log
+/backend_server_err.log
+/server_pid.txt
+.env
+/demo-build/
