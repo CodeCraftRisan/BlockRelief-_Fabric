@@ -1,5 +1,7 @@
 # BlockRelief Fabric
 
+[![Fabric contract](https://github.com/CodeCraftRisan/BlockRelief-_Fabric/actions/workflows/contract.yml/badge.svg?branch=main)](https://github.com/CodeCraftRisan/BlockRelief-_Fabric/actions/workflows/contract.yml) · [Run contract tests](#testing) · [Architecture](#architecture) · [Demo workflow](#manual-demo-workflow)
+
 BlockRelief Fabric is a permissioned blockchain application for managing disaster relief operations on Hyperledger Fabric. It combines a Go smart-contract network, a Python/Flask backend, and a browser-based dashboard to demonstrate beneficiary registration, vulnerability-based allocation, donations, multi-signature payments, distribution receipts, SMS notifications, and auditable campaign reporting.
 
 The project is designed as an academic and technical demonstration. It uses Fabric wallet identities and test-network configuration, simulated banking and wallet operations, CSV-based datasets, and public third-party flood and weather APIs.
@@ -339,7 +341,21 @@ The available workload scenarios include beneficiary registration, regional dona
 
 ## Testing
 
-Run the available Python test:
+### Go contract tests
+
+From the repository root, use Go 1.25 (the CI version) to run the contract against an in-memory Fabric stub. This requires no Docker, enrolled identities, donor CSVs or running peers. The first run downloads Go modules.
+
+```sh
+cd chaincode/blockrelief
+go test -mod=readonly -count=1 -v ./...
+cd ../..
+```
+
+[These tests](chaincode/blockrelief/blockrelief_test.go) compare donation records across two independent stubs, check progress after a duplicate reference, reject malformed timestamps and follow a payout through two organizations. Timestamps come from the transaction proposal in UTC. They do not establish the ledger commit time. The mock tests do not exercise real endorsement or ordering.
+
+### Python wallet tests
+
+From the repository root:
 
 ```powershell
 python -m pytest tests/test_donor_wallets.py -v
