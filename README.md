@@ -2,6 +2,35 @@
 
 [![Fabric contract](https://github.com/CodeCraftRisan/BlockRelief-_Fabric/actions/workflows/contract.yml/badge.svg?branch=main)](https://github.com/CodeCraftRisan/BlockRelief-_Fabric/actions/workflows/contract.yml) · [Run contract tests](#testing) · [Architecture](#architecture) · [Demo workflow](#manual-demo-workflow)
 
+[**Open the interactive demo →**](https://blockrelief-risan.onrender.com) · [![Relief demo](https://github.com/CodeCraftRisan/BlockRelief-_Fabric/actions/workflows/portal.yml/badge.svg?branch=main)](https://github.com/CodeCraftRisan/BlockRelief-_Fabric/actions/workflows/portal.yml)
+
+## Try a relief payment
+
+Choose a demo account without a password. Use **Switch role** in the same tab to follow one payment across organizations. The free host may take a minute to wake up.
+
+1. **NGO** — review the pending Feni proposal and select **Approve**.
+2. **Bank** — approve the same proposal to record a second organization’s vote.
+3. **Admin** — open **Approvals**, select **Release payment**, then **View receipt**. Download the JSON record or search for `PaymentExecuted` in **Explorer**.
+
+For a new case, submit a **Volunteer** report in Sylhet. As **Admin**, select Sylhet and register the report under **Households**. As **Donor**, simulate the remaining ৳5,000. Switch back to **Admin** to finalize the region and propose a household payment.
+
+### What runs online
+
+The [demo](demo/) calls the [original Go contract](chaincode/blockrelief/blockrelief_v2.go) using Fabric’s in-memory `shimtest.MockStub`. Each session starts with five fictional campaigns and 15 households. The map shows approximate campaign locations. Volunteer reports use sample priority weights. The explorer displays contract events and simulated transaction IDs.
+
+All identities, votes and funds are for demonstration. The public service runs without live Fabric peers, real payment rails, SMS, personal records or the research training data. Sessions expire after one hour or when the service restarts. **End session** clears the current demo immediately.
+
+### Run the public demo locally
+
+```sh
+docker build -t blockrelief-demo .
+docker run --rm -p 127.0.0.1:10000:10000 blockrelief-demo
+```
+
+Open [localhost:10000](http://localhost:10000). The image build runs the demo Go tests. [Portal CI](.github/workflows/portal.yml) exercises the container in Chrome at desktop and mobile widths. The staging script renames the peer entry point only in a temporary build copy.
+
+## Full thesis system
+
 BlockRelief Fabric is a permissioned blockchain application for managing disaster relief operations on Hyperledger Fabric. It combines a Go smart-contract network, a Python/Flask backend, and a browser-based dashboard to demonstrate beneficiary registration, vulnerability-based allocation, donations, multi-signature payments, distribution receipts, SMS notifications, and auditable campaign reporting.
 
 The project is designed as an academic and technical demonstration. It uses Fabric wallet identities and test-network configuration, simulated banking and wallet operations, CSV-based datasets, and public third-party flood and weather APIs.
