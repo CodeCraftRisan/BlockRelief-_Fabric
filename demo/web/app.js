@@ -105,9 +105,10 @@ function map(landing = false) {
    .join("")}</svg>`;
 }
 function welcome() {
-  root.innerHTML = `<main class="welcome"><div class="poster">${brand}<div class="intro"><small>FLOOD RESPONSE / BANGLADESH</small><h1>Follow the funds.<br><em>See who signs.</em></h1><p>Explore five regional campaigns from the first donation to the final household payment.</p></div>
- <div class="introMap">${map(true)}<div class="mapkey">${roster.map((s, i) => `<span><b>0${i + 1}</b> ${s.Name}</span>`).join("")}</div></div>
- </div><section class="profiles"><div class="box">${badge("Interactive demo")}<h2>Choose your role</h2><p>Switch between accounts in one private demo session. No sign-up required.</p>${notice()}
+  root.innerHTML = `<main class="welcome"><div class="poster">${brand}<div class="intro"><small>BANGLADESH &nbsp; / &nbsp; FLOOD RESPONSE</small><h1>Relief across<br>the <em>river delta.</em></h1></div>
+<figure class="art"><img src="/scene.webp" alt="Rescue boat approaching a riverside settlement"></figure>
+<p class="delta-note">Track relief from donation to delivery across five districts.</p>
+</div><section class="profiles"><div class="box"><small>FABRIC &nbsp; / &nbsp; INTERACTIVE DEMO</small><h2>Choose your role</h2><p>Switch roles in one session to follow a payment through both approvals.</p>${notice()}
  ${Object.entries(profiles)
    .map(([role, [initial, name, task]]) =>
      btn(
