@@ -947,10 +947,19 @@ button i {
 .poster .art {
   height: clamp(320px, 51vh, 640px);
   margin: -2vh -3vw;
-  mix-blend-mode: multiply;
+  display: grid;
+  place-items: center;
 }
 .poster .art img {
-  mask-image: linear-gradient(transparent, #000 16% 88%, transparent);
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  position: absolute;
+  mask-image:
+    linear-gradient(transparent, #000 13% 87%, transparent),
+    linear-gradient(90deg, transparent, #000 1.7% 98%, transparent);
+  mask-composite: intersect;
 }
 .delta-note {
   font-size: 15px;
